@@ -7,11 +7,13 @@ the repair loop can send the model one complete error list.
 from collections import defaultdict
 from typing import Any
 
+from pivot.airlift import airlift_waves
 from pivot.schemas.common import EntityKind
 from pivot.schemas.events import FacilityStatus, RoadStatus
 from pivot.schemas.quality import Issue, IssueCode, QualityReport, Severity
 from pivot.schemas.strategy import (
     OPERATORS,
+    AirliftZone,
     DeployResource,
     EvacuateZone,
     IssueAlert,
@@ -21,7 +23,9 @@ from pivot.schemas.strategy import (
     RoadRule,
     SetRoadRule,
 )
-from pivot.schemas.world import MISSING, WorldState
+from pivot.schemas.world import MISSING, ResourceType, WorldState
+
+AIRLIFT_HORIZON_MIN = 480.0  # matches the simulator's default horizon
 
 CHECKS = (
     "world_state_current",
@@ -41,6 +45,12 @@ def _err(code: IssueCode, path: str, msg: str, entity: str | None = None, sev: S
 def validate_proposal(
     proposal: PlanProposal, world: WorldState, *, plan_id: str | None = None, expected_hash: str | None = None
 ) -> QualityReport:
+    issues = proposal_issues(proposal, world, expected_hash=expected_hash)
+    return QualityReport(plan_id=plan_id, world_state_hash=world.content_hash, checks_run=CHECKS, issues=tuple(issues))
+
+
+def proposal_issues(proposal: PlanProposal, world: WorldState, *, expected_hash: str | None = None) -> list[Issue]:
+    """The checks alone. Search loops call this to avoid hashing the whole world for every plan."""
     issues: list[Issue] = []
     ids = {k: set(v) for k, v in world.entity_ids().items()}
 
@@ -64,6 +74,10 @@ def validate_proposal(
         elif isinstance(a, DeployResource):
             need(EntityKind.RESOURCE, a.resource_id, f"{p}/resource_id")
             need(EntityKind.ZONE, a.target_zone_id, f"{p}/target_zone_id")
+        elif isinstance(a, AirliftZone):
+            need(EntityKind.ZONE, a.zone_id, f"{p}/zone_id")
+            need(EntityKind.SHELTER, a.shelter_id, f"{p}/shelter_id")
+            need(EntityKind.RESOURCE, a.resource_id, f"{p}/resource_id")
         elif isinstance(a, OpenShelter):
             need(EntityKind.SHELTER, a.shelter_id, f"{p}/shelter_id")
         elif isinstance(a, IssueAlert):
@@ -73,7 +87,7 @@ def validate_proposal(
     # 2. resources are not overbooked
     booked: dict[str, int] = defaultdict(int)
     for a in proposal.actions:
-        if isinstance(a, DeployResource):
+        if isinstance(a, (DeployResource, AirliftZone)):  # one helicopter cannot drop water and carry people
             booked[a.resource_id] += a.quantity
     for rid, qty in booked.items():
         res = world.get_entity(EntityKind.RESOURCE, rid)
@@ -96,6 +110,19 @@ def validate_proposal(
         if zone is not MISSING and a.zone_id not in seen_zone:
             incoming[a.shelter_id] += zone.population
         seen_zone.add(a.zone_id)
+    road_shelter = {a.zone_id: a.shelter_id for a in proposal.actions if isinstance(a, EvacuateZone)}
+    for i, a in enumerate(proposal.actions):
+        if not isinstance(a, AirliftZone):
+            continue
+        zone = world.get_entity(EntityKind.ZONE, a.zone_id)
+        shelter = world.get_entity(EntityKind.SHELTER, a.shelter_id)
+        if shelter is MISSING:
+            continue
+        if shelter.status is not FacilityStatus.OPEN and a.shelter_id not in opened:
+            issues.append(_err(IssueCode.SHELTER_UNAVAILABLE, f"/actions/{i}/shelter_id", f"{a.shelter_id} is {shelter.status.value}", a.shelter_id))
+        # people already assigned to this shelter by road are not counted twice
+        if zone is not MISSING and road_shelter.get(a.zone_id) != a.shelter_id:
+            incoming[a.shelter_id] += min(zone.population, sum(v.seats for v in airlift_waves(world, a, AIRLIFT_HORIZON_MIN)))
     for sid, n in incoming.items():
         s = world.get_entity(EntityKind.SHELTER, sid)
         free = s.capacity - s.occupancy
@@ -140,6 +167,19 @@ def validate_proposal(
             if a.zone_id in evacuated:
                 issues.append(_err(IssueCode.CONFLICTING_ACTIONS, f"/actions/{i}", f"zone {a.zone_id} is evacuated twice (also action {evacuated[a.zone_id]})", a.zone_id))
             evacuated[a.zone_id] = i
+    lifted: dict[str, int] = {}
+    for i, a in enumerate(proposal.actions):
+        if not isinstance(a, AirliftZone):
+            continue
+        if a.zone_id in lifted:
+            issues.append(_err(IssueCode.CONFLICTING_ACTIONS, f"/actions/{i}", f"zone {a.zone_id} is airlifted twice (also action {lifted[a.zone_id]})", a.zone_id))
+        lifted[a.zone_id] = i
+        res = world.get_entity(EntityKind.RESOURCE, a.resource_id)
+        if res is not MISSING and res.resource_type is not ResourceType.HELICOPTER:
+            issues.append(_err(IssueCode.CONFLICTING_ACTIONS, f"/actions/{i}/resource_id", f"{a.resource_id} is a {res.resource_type.value}, only helicopters can airlift people", a.resource_id))
+        shelter = world.get_entity(EntityKind.SHELTER, a.shelter_id)
+        if shelter is not MISSING and shelter.zone_id == a.zone_id:
+            issues.append(_err(IssueCode.CONFLICTING_ACTIONS, f"/actions/{i}/shelter_id", f"{a.shelter_id} is inside {a.zone_id}, the zone being airlifted out", a.shelter_id))
     for x in range(len(rules)):
         for y in range(x + 1, len(rules)):
             a, b = rules[x], rules[y]
@@ -166,7 +206,7 @@ def validate_proposal(
         if not holds:
             issues.append(_err(IssueCode.ASSUMPTION_VIOLATED, path, f"{pred.entity_id}.{pred.attribute} is {actual!r}, plan assumes {pred.op.value} {pred.value!r}", pred.entity_id))
 
-    return QualityReport(plan_id=plan_id, world_state_hash=world.content_hash, checks_run=CHECKS, issues=tuple(issues))
+    return issues
 
 
 def validate_plan(plan: Plan, world: WorldState) -> QualityReport:

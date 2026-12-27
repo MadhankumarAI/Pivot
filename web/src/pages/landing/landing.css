@@ -10,7 +10,7 @@
   --line: rgba(239, 230, 211, 0.18);
   --f-display: "Big Shoulders Display", "Arial Narrow", sans-serif;
   --f-serif: "Instrument Serif", Georgia, serif;
-  --f-mono: "Martian Mono", ui-monospace, monospace;
+  --f-mono: "Martian Mono", "Martian Mono Variable", ui-monospace, monospace;
   position: relative;
   background: var(--ink);
   color: var(--bone);

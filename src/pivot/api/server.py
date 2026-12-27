@@ -22,28 +22,30 @@ os.environ.setdefault("PIVOT_REAL_OFFLINE", "1")
 import numpy as np
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
+from pivot.api.geo import router as geo_router
+from pivot.api.council import router as council_router
+from pivot.api.council import run_sim
 from pivot.api.live import router as live_router
 from pivot.baselines import _eta, alert_only, eta_staged, nearest_shelter_all_now
+from pivot.council import block_roads, check
 from pivot.eval.episodes import worlds_for
 from pivot.hypotheses import initial_set, update
 from pivot.nlp import Gazetteer, extract
 from pivot.nlp.gate import decide
 from pivot.scenarios.provider import get_scenario
-from pivot.schemas.strategy import EvacuateZone, IssueAlert, PlanProposal, ReplanResponse
-from pivot.sim import SimVariant, evaluate_robust
-from pivot.sim.engine import simulate
-from pivot.sim.evaluator import DEFAULT_WEIGHTS, score_outcome
+from pivot.schemas.strategy import PlanProposal, ReplanResponse
 from pivot.tasks.common import rank_candidates
 from pivot.tasks.perturb import render_changes
-from pivot.validation import validate_proposal
 
 ROOT = Path(__file__).resolve().parents[3]
 EVAL = ROOT / "out" / "eval"
 app = FastAPI(title="Pivot API")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 app.include_router(live_router)
+app.include_router(council_router)
+app.include_router(geo_router)
 
 
 def _jsonl(path: Path) -> list[dict[str, Any]]:
@@ -95,11 +97,10 @@ def world_json(world, params) -> dict[str, Any]:
     }
 
 
-def _issues(plan: PlanProposal | None, world) -> list[dict[str, Any]]:
+def _issues(plan: PlanProposal | None, world, blocked: tuple[str, ...] = ()) -> list[dict[str, Any]]:
     if plan is None:
         return []
-    rep = validate_proposal(plan, world)
-    return [{"code": i.code.value, "severity": i.severity.value, "path": i.path, "message": i.message, "entity": i.entity_id} for i in rep.issues]
+    return [{"code": i.code.value, "severity": i.severity.value, "path": i.path, "message": i.message, "entity": i.entity_id} for i in check(plan, world, blocked)]
 
 
 def _plan_json(plan: PlanProposal | None) -> dict[str, Any] | None:
@@ -156,14 +157,22 @@ class PlanReq(BaseModel):
     plan: dict[str, Any]
     step: int = 0  # >0: validate against the world after this many episode changes
     episode: str | None = None
+    blocked: list[str] = Field(default_factory=list, max_length=20)  # roads the viewer has blocked
 
 
 def _world_for(req: PlanReq):
     if req.episode:
         sc, worlds, _ = worlds_for(_specs()[req.episode])
-        return sc, worlds[req.step]
+        return sc, _blocked(worlds[req.step], req.blocked)
     sc = _sc(req.family, req.seed)
-    return sc, sc.world
+    return sc, _blocked(sc.world, req.blocked)
+
+
+def _blocked(w, roads: list[str]):
+    try:
+        return block_roads(w, roads)
+    except ValueError as e:
+        raise HTTPException(422, str(e)) from e
 
 
 @app.post("/api/validate")
@@ -173,57 +182,17 @@ def validate(req: PlanReq) -> dict[str, Any]:
         plan = PlanProposal.model_validate(req.plan)
     except Exception as e:  # noqa: BLE001
         return {"ok": False, "stage": "schema", "issues": [{"code": "schema", "severity": "error", "path": "", "message": str(e)[:600], "entity": None}]}
-    issues = _issues(plan, w)
+    issues = _issues(plan, w, tuple(req.blocked))
     return {"ok": not any(i["severity"] == "error" for i in issues), "stage": "semantic", "issues": issues, "n_actions": len(plan.actions)}
 
 
 @app.post("/api/simulate")
 def simulate_plan(req: PlanReq) -> dict[str, Any]:
     sc, w = _world_for(req)
-    p = sc.params
     plan = PlanProposal.model_validate(req.plan)
-    if not validate_proposal(plan, w).ok:
+    if any(i.severity.value == "error" for i in check(plan, w, tuple(req.blocked))):
         raise HTTPException(422, "plan failed validation; the simulator only runs validated plans")
-    scores = {}
-    for v in SimVariant:
-        r = evaluate_robust(w, plan, plan_id="ui", params=p.model_copy(update={"variant": v}), n_runs=6, base_seed=4242)
-        scores[v.value] = {"robust": round(r.robust_score, 4), "mean": round(r.mean_score, 4), "worst": round(r.worst_score, 4), "casualties": round(r.mean_casualties, 1), "protected": round(r.mean_protected, 1)}
-    out = simulate(w, plan, p, 4242)
-    metrics, score, flags = score_outcome(w, out, p, DEFAULT_WEIGHTS)
-    zs = _xy(w)
-    roads = {r.road_id: r for r in w.roads}
-    shelters = {s.shelter_id: s for s in w.shelters}
-    speed = p.free_speed_kmh * 1000.0 / 60.0 * {"A": 1.0, "B": 0.8, "C": 0.7}[p.variant.value]
-    alerted = {z for a in plan.actions if isinstance(a, IssueAlert) for z in a.zone_ids}
-    cohorts = []
-    for a in plan.actions:
-        if not isinstance(a, EvacuateZone) or a.zone_id not in zs:
-            continue
-        cur, t = a.zone_id, a.start_min + (p.alert_delay_min if a.zone_id in alerted else p.no_alert_delay_min)
-        legs = []
-        for rid in a.route_road_ids:
-            r = roads.get(rid)
-            if r is None:
-                continue
-            nxt = r.to_zone_id if r.from_zone_id == cur else r.from_zone_id
-            if nxt is None or nxt not in zs:
-                continue
-            dt = r.length_m / speed
-            legs.append({"road": rid, "from": cur, "to": nxt, "t0": round(t, 1), "t1": round(t + dt, 1)})
-            cur, t = nxt, t + dt
-        sz = shelters[a.shelter_id].zone_id if a.shelter_id in shelters else cur
-        if cur != sz and sz in zs:
-            dt = math.dist(zs[cur], zs[sz]) / speed
-            legs.append({"road": None, "from": cur, "to": sz, "t0": round(t, 1), "t1": round(t + dt, 1)})
-        cohorts.append({"zone": a.zone_id, "shelter": a.shelter_id, "start": round(a.start_min + (p.alert_delay_min if a.zone_id in alerted else p.no_alert_delay_min), 1), "legs": legs, "people": next((z.population for z in w.zones if z.zone_id == a.zone_id), 0)})
-    return {
-        "scores": scores,
-        "single_run": {"score": round(score, 4), "flags": [f.value for f in flags], "metrics": metrics.model_dump(mode="json"), "outcome": {k: (round(v, 2) if isinstance(v, float) else v) for k, v in out.model_dump(mode="json").items() if k != "fire_eta_min"}},
-        "fire_eta_min": {z: (None if not math.isfinite(t) else round(t, 1)) for z, t in out.fire_eta_min.items()},
-        "cohorts": cohorts,
-        "horizon_min": p.horizon_min,
-        "note": "Outcome numbers come from simulate(); the replay positions are derived from its fire arrival times and the plan's schedule.",
-    }
+    return run_sim(w, sc.params, plan)
 
 
 # --------------------------------------------------------------------------- incoming data

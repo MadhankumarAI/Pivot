@@ -121,3 +121,14 @@ scorecard files named in each entry.
 - DEMO.md: 6-minute script, quotable numbers, honest answers to hard questions, known rough edges.
 - Tests: 113 passed. tsc and vite build clean.
 - Live latency depends on GPU load: 4-28 s typical per plan when idle, up to 95 s when all retries run, 74 s observed while the pre-warm job shared the GPU. Do not run the pre-warm during the demo.
+
+## 2026-12-27 - Planner council and the 3D page
+- Why: in 11 of the 19 cached live answers the plan moved no one, 9 of those with open roads, and aircraft were almost never used. No time to retrain.
+- Council (src/pivot/council.py, api/council.py, POST /api/council): the model's plan competes with alert-only, two rule planners, two optimiser plans and a simulator-guided search. Fewest expected casualties on simulators A and B wins, all plans pass the validator, C is reported only. The model's plan is replaced only if another saves at least 1% more.
+- New action airlift_zone (src/pivot/airlift.py), left out of the model's own schema. Seats, speed and start-up time are assumptions. Engine gained trace, airlift log and an arrival cache. Existing plans score the same on all 1,006 compared values.
+- Results over the 19 worlds, model to council: A 28,708 to 16,148, B 42,833 to 25,489, C 69,262 to 42,509 (measured before the 1% rule).
+- 3D page (/live, web/src/pages/live): MapLibre terrain and imagery, OpenStreetMap streets and buildings, three.js layer for smoke, people, plan arcs and helicopter. Four acts: model alone, many futures, two outcomes, break it. The camera moves only on a user action. Tiles are cached for offline use (scripts/cache_tiles.py, api/geo.py).
+- Found on the way: one simulator link near Estes Park (via area Z03) has no mapped through street, so it is drawn dashed. One web build came out blank with two copies of React. The cause was not found; vite now dedupes React and demo.ps1 rebuilds if it sees two copies.
+- demo.ps1: -Offline and -NoBrowser, rebuild when stale, memory warning, council warm-up, opens /live.
+- People and roads: the engine can log who enters each road per step (road_log, observes only). The 3D page draws people leaving homes, escorted convoys timed by the simulated departures, arrivals, a convoy ride, roads coloured by load and a traffic panel per road. Figures, vehicle types and escorts are illustration, and the page says so.
+- An independent check found the 'Close another road' button dead, act 4 stuck after leaving it mid-computation, stale fire at 0h 00m and closed roads drawn under open routes. All four fixed.

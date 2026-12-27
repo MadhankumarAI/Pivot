@@ -91,8 +91,22 @@ class IssueAlert(_ActionBase):
     level: AlertLevel
 
 
+class AirliftZone(_ActionBase):
+    """Helicopters fly people out of a zone, ignoring roads (pivot.airlift has the timetable and its assumptions).
+
+    Planned only by the council so far: the fine-tuned model never saw this action, so `proposal_json_schema`
+    leaves it out unless asked, which keeps the model's decode schema exactly as it was in training.
+    """
+
+    type: Literal["airlift_zone"] = "airlift_zone"
+    zone_id: Id
+    shelter_id: Id
+    resource_id: Id
+    quantity: int = Field(ge=1)
+
+
 Action = Annotated[
-    Union[EvacuateZone, SetRoadRule, DeployResource, OpenShelter, IssueAlert],
+    Union[EvacuateZone, SetRoadRule, DeployResource, OpenShelter, IssueAlert, AirliftZone],
     Field(discriminator="type"),
 ]
 
@@ -196,7 +210,26 @@ def _enum_schema(ids: tuple[str, ...]) -> dict[str, Any]:
     return {"type": "string", "enum": list(ids)} if ids else {"not": {}}
 
 
-def proposal_json_schema(world: Any, *, multiple: bool = False, model: type | None = None) -> dict[str, Any]:
+def _drop_action(schema: dict[str, Any], name: str, tag: str) -> None:
+    """Remove one action type from a generated schema: its definition, union member and discriminator entry."""
+    ref = f"#/$defs/{name}"
+    schema.get("$defs", {}).pop(name, None)
+
+    def walk(node: Any) -> None:
+        if isinstance(node, dict):
+            if isinstance(node.get("oneOf"), list):
+                node["oneOf"] = [x for x in node["oneOf"] if x.get("$ref") != ref]
+                node.get("discriminator", {}).get("mapping", {}).pop(tag, None)
+            for v in node.values():
+                walk(v)
+        elif isinstance(node, list):
+            for v in node:
+                walk(v)
+
+    walk(schema)
+
+
+def proposal_json_schema(world: Any, *, multiple: bool = False, model: type | None = None, airlift: bool = False) -> dict[str, Any]:
     """JSON Schema for constrained decoding, with entity ids restricted to this world.
 
     Feed this to the decoder (vLLM structured outputs, XGrammar, Outlines) so the
@@ -205,6 +238,8 @@ def proposal_json_schema(world: Any, *, multiple: bool = False, model: type | No
     ids = world.entity_ids()
     all_ids = tuple(i for kind in ids.values() for i in kind)
     schema = (model or (ProposalSet if multiple else PlanProposal)).model_json_schema()
+    if not airlift:
+        _drop_action(schema, "AirliftZone", "airlift_zone")
 
     def walk(node: Any) -> None:
         if isinstance(node, dict):

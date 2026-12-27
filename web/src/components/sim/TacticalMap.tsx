@@ -18,7 +18,7 @@ const EMBER = "#ff5a1f"
 const AMBER = "#ffb53d"
 const ROUTE = "#43ffa8"
 const HOT = "#ff4a3a"
-const MONO = '"Martian Mono", ui-monospace, monospace'
+const MONO = '"Martian Mono", "Martian Mono Variable", ui-monospace, monospace'
 
 const clamp = (x: number, a: number, b: number) => Math.min(b, Math.max(a, x))
 

@@ -10,6 +10,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource-variable/martian-mono": "^6.0.1",
+    "@fontsource/big-shoulders-display": "^6.0.1",
+    "@fontsource/instrument-serif": "^6.0.0",
     "@radix-ui/react-progress": "^1.2.1",
     "@radix-ui/react-scroll-area": "^1.4.0",
     "@radix-ui/react-slot": "^1.5.0",
@@ -18,10 +22,12 @@
     "@radix-ui/react-tooltip": "^1.4.1",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
+    "@types/geojson": "^7946.0.16",
     "autoprefixer": "^10.6.2",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^1.67.0",
+    "maplibre-gl": "^6.23.1",
     "motion": "^14.9.0",
     "postcss": "^8.5.32",
     "react": "^19.3.1",

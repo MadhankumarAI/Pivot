@@ -310,7 +310,7 @@ function Orb() {
   const y = useSpring(0, { stiffness: 220, damping: 16 })
   return (
     <Link
-      to="/dashboard"
+      to="/live"
       className="orb"
       onPointerMove={(e) => {
         const r = e.currentTarget.getBoundingClientRect()
@@ -320,7 +320,7 @@ function Orb() {
       onPointerLeave={() => { x.set(0); y.set(0) }}
     >
       <motion.span style={{ x, y, display: "grid", placeItems: "center", gap: "0.5rem" }}>
-        Open the<br />dashboard
+        See it<br />in 3D
         <ArrowUpRight size={22} aria-hidden="true" />
       </motion.span>
     </Link>
@@ -355,7 +355,7 @@ function Decide() {
         </div>
         <div className="foot halo-foot">
           <span>Pivot · research prototype · simulator-verified, not field-validated</span>
-          <nav aria-label="Footer"><Link to="/dashboard/overview">Overview</Link><Link to="/dashboard/simulation">Simulation</Link><Link to="/dashboard/validator">Validator</Link><Link to="/dashboard/evaluation">Evaluation</Link></nav>
+          <nav aria-label="Footer"><Link to="/live">Live in 3D</Link><Link to="/dashboard/overview">Overview</Link><Link to="/dashboard/simulation">Simulation</Link><Link to="/dashboard/validator">Validator</Link><Link to="/dashboard/evaluation">Evaluation</Link></nav>
         </div>
       </section>
     </>

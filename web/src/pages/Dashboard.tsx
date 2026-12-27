@@ -1,7 +1,7 @@
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from "react"
 import { NavLink, Navigate, Route, Routes, useLocation } from "react-router-dom"
 import { useMotionValue } from "motion/react"
-import { Flame, Home, Moon, PanelRightClose, PanelRightOpen, Sun } from "lucide-react"
+import { Flame, Home, Moon, Mountain, PanelRightClose, PanelRightOpen, Sun } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { WorkspaceProvider, useWorkspace } from "@/state/workspace"
 import RightRail from "@/components/dashboard/RightRail"
@@ -84,6 +84,7 @@ function Shell() {
           </nav>
           <div style={{ flex: 1 }} />
           <div className="pvd-foot">
+            <NavLink to="/live"><Mountain />Live in 3D</NavLink>
             <button onClick={() => setInk((x) => !x)}>{ink ? <Sun /> : <Moon />}{ink ? "Paper theme" : "Ink theme"}</button>
             <button onClick={() => setAtmos((x) => !x)} aria-pressed={atmos}><Flame />Atmosphere {atmos ? "on" : "off"}</button>
             <NavLink to="/"><Home />Back to site</NavLink>

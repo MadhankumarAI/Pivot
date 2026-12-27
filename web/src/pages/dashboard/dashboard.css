@@ -8,7 +8,7 @@
   --hot: #ff4a3a;
   --f-display: "Big Shoulders Display", "Arial Narrow", sans-serif;
   --f-serif: "Instrument Serif", Georgia, serif;
-  --f-mono: "Martian Mono", ui-monospace, monospace;
+  --f-mono: "Martian Mono", "Martian Mono Variable", ui-monospace, monospace;
   --radius: 2px;
   --e: cubic-bezier(0.16, 1, 0.3, 1);
   position: relative;
@@ -343,7 +343,7 @@
 
 /* ===== Data & Model: readability pass =====
    Prose in a proper reading face at a comfortable size and contrast; mono stays for numbers, ids and code. */
-.dm { --dm-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; --dm-soft: hsl(var(--foreground) / .82); gap: 80px; }
+.dm { --dm-body: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; --dm-soft: hsl(var(--foreground) / .82); gap: 80px; }
 .dm-hero p, .dm-chapter header p, .dm-take, .dm-fine, .dm-sources span, .dm-walls p, .dm-trust p, .dm-ol, .dm-bars li, .dm-bars li small,
 .dm-donut li, .dm-lane h4 small, .dm-lane figcaption, .dm-specs small, .dm-serve small, .dm-serve div, .dm-tokens small, .dm-sources div { font-family: var(--dm-body); }
 .dm-hero p { font-size: 17px; line-height: 1.7; color: var(--dm-soft); max-width: 62ch; }
