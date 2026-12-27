@@ -1,0 +1,51 @@
+{
+  "config": {
+    "out_dir": "data/v0",
+    "seed": 0,
+    "n_train": 400,
+    "n_dev": 50,
+    "n_test": 50,
+    "n_ood": 50,
+    "train_families": [
+      "grid_town",
+      "valley"
+    ],
+    "ood_family": "wui_sprawl",
+    "n_random_plans": 3,
+    "n_runs": 6,
+    "search_iters": 30,
+    "token_budget": 4096,
+    "pair_margin": 0.02,
+    "workers": 8,
+    "tokenizer": null,
+    "imported_candidates": null
+  },
+  "schema_version": "0.1.0",
+  "sim_version": "0.1.0",
+  "files": {
+    "scenarios.jsonl": {
+      "rows": 550,
+      "sha256": "3389f7b54a2868ea7d3147cf9cc7421edeff984efc6bcdf853056bafdb5776b8"
+    },
+    "prompts.jsonl": {
+      "rows": 550,
+      "sha256": "8ed64d749e1f7089e352b39bb3ab48eddf3576b407daa7cab5ecbc48bc647c2d"
+    },
+    "candidates.jsonl": {
+      "rows": 4400,
+      "sha256": "eed1bd4302400fa2f7738370aac44e2e0c72b03ac6a7b73eac1d4c9007cbe8c1"
+    },
+    "sft.jsonl": {
+      "rows": 450,
+      "sha256": "a19b64c9ef1575038b0db074e234fc35a3b0696c64df6a0e581ae1973040e6fe"
+    },
+    "dpo.jsonl": {
+      "rows": 885,
+      "sha256": "f3960ee35175fcd885412decdfd5b308d9910362e314e969dff404f08803aeb4"
+    },
+    "rl_scenarios.jsonl": {
+      "rows": 550,
+      "sha256": "12e81719b11bca01bd19c24a25725ac7d8c3125091051c9ca94c3a7a173909d3"
+    }
+  }
+}

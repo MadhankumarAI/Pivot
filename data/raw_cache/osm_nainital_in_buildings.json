@@ -1,0 +1,855 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-26T05:33:39Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 683113007,
+  "center": {
+    "lat": 29.3625207,
+    "lon": 79.4603210
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 683113008,
+  "center": {
+    "lat": 29.3626067,
+    "lon": 79.4604107
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 683113009,
+  "center": {
+    "lat": 29.3624650,
+    "lon": 79.4604308
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 683113010,
+  "center": {
+    "lat": 29.3623171,
+    "lon": 79.4602330
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 683113011,
+  "center": {
+    "lat": 29.3625826,
+    "lon": 79.4605027
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 683113012,
+  "center": {
+    "lat": 29.3627362,
+    "lon": 79.4606001
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 683113013,
+  "center": {
+    "lat": 29.3619570,
+    "lon": 79.4589890
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 683113014,
+  "center": {
+    "lat": 29.3620398,
+    "lon": 79.4591288
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 683113015,
+  "center": {
+    "lat": 29.3620958,
+    "lon": 79.4592540
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 737408287,
+  "center": {
+    "lat": 29.3740396,
+    "lon": 79.4570818
+  },
+  "tags": {
+    "building": "yes",
+    "government": "yes",
+    "name": "Raj Bhavan",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 800418502,
+  "center": {
+    "lat": 29.3918406,
+    "lon": 79.4533095
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 800418503,
+  "center": {
+    "lat": 29.3945036,
+    "lon": 79.4499702
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 800418509,
+  "center": {
+    "lat": 29.3905210,
+    "lon": 79.4575315
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 800418510,
+  "center": {
+    "lat": 29.3925958,
+    "lon": 79.4525992
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 800418524,
+  "center": {
+    "lat": 29.3814518,
+    "lon": 79.4645507
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 800418529,
+  "center": {
+    "lat": 29.3901029,
+    "lon": 79.4678323
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 800418530,
+  "center": {
+    "lat": 29.3794889,
+    "lon": 79.4634750
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 800418541,
+  "center": {
+    "lat": 29.3922781,
+    "lon": 79.4527369
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 800418548,
+  "center": {
+    "lat": 29.3811048,
+    "lon": 79.4663061
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 800418553,
+  "center": {
+    "lat": 29.3797830,
+    "lon": 79.4636973
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 800418554,
+  "center": {
+    "lat": 29.3790348,
+    "lon": 79.4637659
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 800418562,
+  "center": {
+    "lat": 29.3820802,
+    "lon": 79.4661414
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 887399478,
+  "center": {
+    "lat": 29.3717491,
+    "lon": 79.4306940
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 890511375,
+  "center": {
+    "lat": 29.3880605,
+    "lon": 79.4329947
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 899727129,
+  "center": {
+    "lat": 29.3909666,
+    "lon": 79.4534229
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "religion": "muslim"
+  }
+},
+{
+  "type": "way",
+  "id": 899750649,
+  "center": {
+    "lat": 29.3911039,
+    "lon": 79.4563093
+  },
+  "tags": {
+    "building": "boathouse",
+    "name": "Boat House Club",
+    "sport": "boat"
+  }
+},
+{
+  "type": "way",
+  "id": 899750650,
+  "center": {
+    "lat": 29.3901390,
+    "lon": 79.4549282
+  },
+  "tags": {
+    "amenity": "cinema",
+    "building": "yes",
+    "name": "Capitol Cinema",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 899750651,
+  "center": {
+    "lat": 29.3926507,
+    "lon": 79.4551152
+  },
+  "tags": {
+    "aerialway": "station",
+    "building": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 899750653,
+  "center": {
+    "lat": 29.3950796,
+    "lon": 79.4610214
+  },
+  "tags": {
+    "aerialway": "station",
+    "building": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 899769343,
+  "center": {
+    "lat": 29.3797022,
+    "lon": 79.4641096
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229728,
+  "center": {
+    "lat": 29.3815612,
+    "lon": 79.4594553
+  },
+  "tags": {
+    "building": "college",
+    "name": "RLB Girl's Hostel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229730,
+  "center": {
+    "lat": 29.3826138,
+    "lon": 79.4597406
+  },
+  "tags": {
+    "building": "university",
+    "name": "Department of Visual Arts and Home Science"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229731,
+  "center": {
+    "lat": 29.3840383,
+    "lon": 79.4593505
+  },
+  "tags": {
+    "building": "college",
+    "name": "KP-A",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229732,
+  "center": {
+    "lat": 29.3837622,
+    "lon": 79.4595667
+  },
+  "tags": {
+    "building": "college",
+    "name": "KP-B",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229733,
+  "center": {
+    "lat": 29.3836449,
+    "lon": 79.4596428
+  },
+  "tags": {
+    "building": "college",
+    "name": "WR",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229734,
+  "center": {
+    "lat": 29.3834505,
+    "lon": 79.4597697
+  },
+  "tags": {
+    "building": "college",
+    "name": "GD",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229735,
+  "center": {
+    "lat": 29.3834179,
+    "lon": 79.4600629
+  },
+  "tags": {
+    "building": "college",
+    "name": "GH",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229736,
+  "center": {
+    "lat": 29.3830379,
+    "lon": 79.4586695
+  },
+  "tags": {
+    "building": "university",
+    "name": "Library"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229737,
+  "center": {
+    "lat": 29.3823806,
+    "lon": 79.4586028
+  },
+  "tags": {
+    "building": "university",
+    "name": "IGNOU Mass Comm Dept Old Arts Seminar Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229738,
+  "center": {
+    "lat": 29.3824029,
+    "lon": 79.4590100
+  },
+  "tags": {
+    "building": "university"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229739,
+  "center": {
+    "lat": 29.3822939,
+    "lon": 79.4588927
+  },
+  "tags": {
+    "building": "university",
+    "name": "Department Of Zoology"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229740,
+  "center": {
+    "lat": 29.3823212,
+    "lon": 79.4586993
+  },
+  "tags": {
+    "building": "university"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229741,
+  "center": {
+    "lat": 29.3824993,
+    "lon": 79.4588543
+  },
+  "tags": {
+    "building": "university",
+    "name": "Yogic Science Department"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229742,
+  "center": {
+    "lat": 29.3827607,
+    "lon": 79.4587107
+  },
+  "tags": {
+    "building": "university",
+    "name": "Department Of Maths"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229743,
+  "center": {
+    "lat": 29.3826272,
+    "lon": 79.4588023
+  },
+  "tags": {
+    "building": "university"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229744,
+  "center": {
+    "lat": 29.3826349,
+    "lon": 79.4583613
+  },
+  "tags": {
+    "amenity": "fast_food",
+    "building": "yes",
+    "fast_food": "cafeteria",
+    "name": "Canteen"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229745,
+  "center": {
+    "lat": 29.3827192,
+    "lon": 79.4594370
+  },
+  "tags": {
+    "building": "university",
+    "name": "Department Of Forestry And Statistics"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229746,
+  "center": {
+    "lat": 29.3828802,
+    "lon": 79.4595730
+  },
+  "tags": {
+    "building": "university"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229747,
+  "center": {
+    "lat": 29.3829501,
+    "lon": 79.4593120
+  },
+  "tags": {
+    "building": "university",
+    "name": "Department Of Botany"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229748,
+  "center": {
+    "lat": 29.3830827,
+    "lon": 79.4593611
+  },
+  "tags": {
+    "building": "university"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229753,
+  "center": {
+    "lat": 29.3831178,
+    "lon": 79.4583394
+  },
+  "tags": {
+    "building": "university",
+    "name": "Department Of Sanskrit"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229754,
+  "center": {
+    "lat": 29.3829583,
+    "lon": 79.4581615
+  },
+  "tags": {
+    "building": "university",
+    "name": "Physics Lectue Theatre And Sports"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229755,
+  "center": {
+    "lat": 29.3831603,
+    "lon": 79.4581655
+  },
+  "tags": {
+    "building": "university",
+    "name": "Commerce Faculty"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229756,
+  "center": {
+    "lat": 29.3833583,
+    "lon": 79.4583502
+  },
+  "tags": {
+    "building": "university",
+    "name": "Department Of Computer Science"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229757,
+  "center": {
+    "lat": 29.3835164,
+    "lon": 79.4583372
+  },
+  "tags": {
+    "building": "university",
+    "name": "Chemistry Lecture Theatre"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229758,
+  "center": {
+    "lat": 29.3836822,
+    "lon": 79.4583502
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Himalayan Museum",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229759,
+  "center": {
+    "lat": 29.3836126,
+    "lon": 79.4580529
+  },
+  "tags": {
+    "building": "university",
+    "name": "A.N. Singh Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229760,
+  "center": {
+    "lat": 29.3840884,
+    "lon": 79.4582750
+  },
+  "tags": {
+    "building": "university",
+    "name": "Department Of Physics"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229761,
+  "center": {
+    "lat": 29.3833930,
+    "lon": 79.4587528
+  },
+  "tags": {
+    "building": "university",
+    "name": "Department Of Chemistry"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229762,
+  "center": {
+    "lat": 29.3835274,
+    "lon": 79.4587371
+  },
+  "tags": {
+    "building": "university"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229763,
+  "center": {
+    "lat": 29.3836682,
+    "lon": 79.4587225
+  },
+  "tags": {
+    "building": "university",
+    "name": "Dean Science & Arts"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229764,
+  "center": {
+    "lat": 29.3843872,
+    "lon": 79.4580761
+  },
+  "tags": {
+    "building": "university",
+    "name": "Office"
+  }
+},
+{
+  "type": "way",
+  "id": 1242229768,
+  "center": {
+    "lat": 29.3832946,
+    "lon": 79.4591340
+  },
+  "tags": {
+    "building": "university",
+    "name": "Music"
+  }
+},
+{
+  "type": "way",
+  "id": 1242231567,
+  "center": {
+    "lat": 29.3811455,
+    "lon": 79.4569546
+  },
+  "tags": {
+    "building": "university",
+    "name": "Department Of Geology"
+  }
+},
+{
+  "type": "way",
+  "id": 1242231568,
+  "center": {
+    "lat": 29.3825922,
+    "lon": 79.4566928
+  },
+  "tags": {
+    "building": "university",
+    "name": "SBS",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 1242231569,
+  "center": {
+    "lat": 29.3820686,
+    "lon": 79.4565784
+  },
+  "tags": {
+    "building": "university",
+    "name": "Nanoscience & Nanotech Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1242231570,
+  "center": {
+    "lat": 29.3830574,
+    "lon": 79.4568145
+  },
+  "tags": {
+    "building": "yes",
+    "name": "CSA",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 1242231571,
+  "center": {
+    "lat": 29.3832092,
+    "lon": 79.4565711
+  },
+  "tags": {
+    "building": "yes",
+    "name": "WR",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 1242231572,
+  "center": {
+    "lat": 29.3838008,
+    "lon": 79.4567968
+  },
+  "tags": {
+    "building": "yes",
+    "name": "KCP",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 1421679425,
+  "center": {
+    "lat": 29.3856549,
+    "lon": 79.4637911
+  },
+  "tags": {
+    "addr:city": "Nainital",
+    "addr:district": "Nainital",
+    "addr:housenumber": "House no 84/7",
+    "addr:postcode": "263002",
+    "addr:street": "Headingly Estate  Upper, Mall Rd, Mallital, ,",
+    "building": "Hotel",
+    "building:levels": "2",
+    "name": "The Oak & Lake View Resort",
+    "operator": "9958325333",
+    "smoking": "outside",
+    "website": "https://oaklakeresorts.com/"
+  }
+}
+
+  ]
+}

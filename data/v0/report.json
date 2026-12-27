@@ -1,0 +1,51 @@
+{
+  "scenarios_by_split": {
+    "train": 400,
+    "dev": 50,
+    "test": 50,
+    "ood": 50
+  },
+  "rows": {
+    "scenarios.jsonl": 550,
+    "prompts.jsonl": 550,
+    "candidates.jsonl": 4400,
+    "sft.jsonl": 450,
+    "dpo.jsonl": 885,
+    "rl_scenarios.jsonl": 550
+  },
+  "candidates": {
+    "total": 4400,
+    "valid": 4400,
+    "valid_rate": 1.0
+  },
+  "tokens": {
+    "budget": 4096,
+    "counter": "estimate(chars/2.8)",
+    "mean": 881.2,
+    "p50": 833.5,
+    "p95": 1327.4999999999995,
+    "max": 1740,
+    "over_budget": 0
+  },
+  "score_headroom": {
+    "mean_best_minus_worst": 0.3571,
+    "mean_best_minus_alert_only": 0.1885
+  },
+  "winning_strategy_counts": {
+    "Nearest shelter, all at once": 181,
+    "Simulator-refined search": 128,
+    "Alert only": 175,
+    "Fire-arrival staged evacuation": 58,
+    "Random valid plan": 8
+  },
+  "simulator_variant_rank_agreement_kendall_tau": {
+    "mean": 0.8416,
+    "n_scenarios": 100,
+    "min": 0.1852
+  },
+  "notes": [
+    "SFT/DPO labels come from baseline heuristics plus any imported teacher plans; headroom above them requires teacher plans (see imported_candidates).",
+    "Rationales on baseline plans are templated; replace with teacher rationales for reasoning quality.",
+    "test and ood candidates are also scored under simulator variant B (never used for training labels)."
+  ]
+}

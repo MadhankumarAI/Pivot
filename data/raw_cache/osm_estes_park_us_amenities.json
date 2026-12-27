@@ -1,0 +1,238 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-26T05:37:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 151646287,
+  "lat": 40.3810948,
+  "lon": -105.5044422,
+  "tags": {
+    "ele": "2299",
+    "gnis:feature_id": "197750",
+    "name": "Stanley Heights Subdivision",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 151693386,
+  "lat": 40.3644001,
+  "lon": -105.5446779,
+  "tags": {
+    "ele": "2332",
+    "gnis:feature_id": "177906",
+    "name": "Beaver Point",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 151727555,
+  "lat": 40.3771926,
+  "lon": -105.5232160,
+  "tags": {
+    "ele": "2300",
+    "gnis:feature_id": "204674",
+    "name": "Estes Park",
+    "place": "town",
+    "population": "6006",
+    "population:date": "2006",
+    "source:population": "US Census",
+    "wikidata": "Q1010533",
+    "wikipedia": "en:Estes Park, Colorado"
+  }
+},
+{
+  "type": "node",
+  "id": 151916204,
+  "lat": 40.3777615,
+  "lon": -105.4838857,
+  "tags": {
+    "ele": "2292",
+    "gnis:feature_id": "177642",
+    "name": "Olympus Heights",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 12856664912,
+  "lat": 40.3810761,
+  "lon": -105.5127020,
+  "tags": {
+    "addr:city": "Estes Park",
+    "addr:housenumber": "420",
+    "addr:postcode": "80517",
+    "addr:state": "CO",
+    "addr:street": "Steamer Drive",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "emergency;physiotherapy",
+    "name": "Estes Park Health Urgent Care Center",
+    "opening_hours": "Mo-Su 08:00-18:00",
+    "operator": "Estes Park Health"
+  }
+},
+{
+  "type": "way",
+  "id": 281755381,
+  "center": {
+    "lat": 40.3775343,
+    "lon": -105.5201267
+  },
+  "tags": {
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "Estes Park Town Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 470078901,
+  "center": {
+    "lat": 40.3715138,
+    "lon": -105.5151965
+  },
+  "tags": {
+    "addr:city": "Estes Park",
+    "addr:housenumber": "555",
+    "addr:postcode": "80517",
+    "addr:state": "CO",
+    "addr:street": "Prospect Avenue",
+    "amenity": "hospital",
+    "beds": "25",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "UCHealth Estes Valley Medical Center",
+    "opening_hours": "24/7",
+    "operator": "University of Colorado Health",
+    "operator:wikidata": "Q30287856",
+    "phone": "+1 970 586 2317",
+    "website": "https://www.uchealth.org/locations/uchealth-estes-valley-medical-center/",
+    "wikidata": "Q49410808"
+  }
+},
+{
+  "type": "way",
+  "id": 1052888974,
+  "center": {
+    "lat": 40.3666660,
+    "lon": -105.5607610
+  },
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "building": "yes",
+    "lit": "yes",
+    "mapillary": "676369293621850",
+    "name": "Shuttle bus shelter",
+    "note": "shuttle bus runs during summer season",
+    "shelter_type": "public_transport"
+  }
+},
+{
+  "type": "way",
+  "id": 1295490928,
+  "center": {
+    "lat": 40.3706327,
+    "lon": -105.5258712
+  },
+  "tags": {
+    "fee": "yes",
+    "leisure": "sports_centre",
+    "name": "Open Air Adventure Park",
+    "phone": "+1-970-586-3066",
+    "sport": "climbing_adventure",
+    "website": "https://www.openairadventurepark.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1435179347,
+  "center": {
+    "lat": 40.3768370,
+    "lon": -105.5213895
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1474949884,
+  "center": {
+    "lat": 40.3693923,
+    "lon": -105.4994399
+  },
+  "tags": {
+    "addr:city": "Estes Park",
+    "addr:housenumber": "660",
+    "addr:postcode": "80517",
+    "addr:state": "CO",
+    "addr:street": "Community Drive",
+    "amenity": "community_centre",
+    "building": "yes",
+    "community_centre": "community_hall",
+    "name": "Estes Valley Community Center",
+    "operator": "Estes Valley Recreation and Parks District",
+    "operator:type": "government",
+    "website": "https://evrpd.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1478478064,
+  "center": {
+    "lat": 40.3728237,
+    "lon": -105.5021560
+  },
+  "tags": {
+    "amenity": "community_centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1486736876,
+  "center": {
+    "lat": 40.3790425,
+    "lon": -105.4911302
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1492960146,
+  "center": {
+    "lat": 40.3696879,
+    "lon": -105.4967693
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1492961192,
+  "center": {
+    "lat": 40.3694850,
+    "lon": -105.4990721
+  },
+  "tags": {
+    "amenity": "community_centre"
+  }
+}
+
+  ]
+}

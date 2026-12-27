@@ -1,0 +1,253 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-26T05:08:15Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1337199512,
+  "lat": 38.0493216,
+  "lon": 23.9924658,
+  "tags": {
+    "name": "Μάτι",
+    "name:el": "Μάτι",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1337199515,
+  "lat": 38.0422616,
+  "lon": 23.9811523,
+  "tags": {
+    "addr:postcode": "19009",
+    "name": "Νέος Βουτζάς",
+    "name:el": "Νέος Βουτζάς",
+    "name:en": "Neos Voutzas",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1337199529,
+  "lat": 38.0693509,
+  "lon": 23.9928927,
+  "tags": {
+    "name": "Ζούμπερι",
+    "name:el": "Ζούμπερι",
+    "place": "suburb",
+    "wikidata": "Q20971226",
+    "wikipedia": "el:Ζούμπερι"
+  }
+},
+{
+  "type": "node",
+  "id": 1337199532,
+  "lat": 38.0623619,
+  "lon": 23.9721154,
+  "tags": {
+    "name": "Αγία Μαρίνα",
+    "name:el": "Αγία Μαρίνα",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 4411670542,
+  "lat": 38.0580590,
+  "lon": 23.9983450,
+  "tags": {
+    "event": "refugee_crisis_EU",
+    "name": "ΚΑΑΥ Αγίου Ανδρέα",
+    "name:el": "ΚΑΑΥ Αγίου Ανδρέα",
+    "name:en": "Agios Andreas KAAY",
+    "name:fr": "Camp Agios Andreas",
+    "place": "suburb",
+    "refugee": "yes",
+    "source": "UNHCR (2016-09-21)"
+  }
+},
+{
+  "type": "node",
+  "id": 6704101386,
+  "lat": 38.0556504,
+  "lon": 23.9835392,
+  "tags": {
+    "addr:city": "Νέα Μάκρη",
+    "addr:housenumber": "1",
+    "addr:postcode": "19005",
+    "addr:street": "Μάνου Κατράκη",
+    "amenity": "fire_station",
+    "name": "ΠΥΡΟΣΒΕΣΤΙΚΟ ΣΩΜΑ ΕΘΕΛΟΝΤΩΝ ΝΕΟΥ ΒΟΥΤΖΑ",
+    "name:de": "FREIWILLIGE FEUERWEHR NEOS VOUTZAS",
+    "name:el": "ΠΥΡΟΣΒΕΣΤΙΚΟ ΣΩΜΑ ΕΘΕΛΟΝΤΩΝ ΝΕΟΥ ΒΟΥΤΖΑ",
+    "name:en": "VOLUNTEER FIRE DEPARTMENT NEOS VOUTZAS",
+    "opening_hours": "24/7",
+    "operator": "ΠΥΣΕΘ - Πυρσβεστικό Σώμα Εθελοντών Ν.Β.",
+    "phone": "+30 2294 091792",
+    "website": "http://Facebook.com/pyseth.gr"
+  }
+},
+{
+  "type": "node",
+  "id": 6704351987,
+  "lat": 38.0411882,
+  "lon": 23.9783971,
+  "tags": {
+    "amenity": "school",
+    "name": "2ο Γυμνάσιο Νέας Μάκρης"
+  }
+},
+{
+  "type": "node",
+  "id": 12831831768,
+  "lat": 38.0273730,
+  "lon": 23.9987775,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Ακαδημία Shotokan Karate Ραφήνας",
+    "sport": "martial_arts",
+    "website": "https://shotokan-karate-rafinas.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 13071232671,
+  "lat": 38.0506285,
+  "lon": 23.9926525,
+  "tags": {
+    "amenity": "shelter"
+  }
+},
+{
+  "type": "node",
+  "id": 13071232672,
+  "lat": 38.0517866,
+  "lon": 23.9934387,
+  "tags": {
+    "amenity": "shelter"
+  }
+},
+{
+  "type": "way",
+  "id": 119428994,
+  "center": {
+    "lat": 38.0292025,
+    "lon": 23.9679367
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 523867905,
+  "center": {
+    "lat": 38.0225265,
+    "lon": 24.0100006
+  },
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "building": "yes",
+    "description": "Waiting area for ferries and taxis\nSeating\n",
+    "shelter_type": "public_transport"
+  }
+},
+{
+  "type": "way",
+  "id": 686650993,
+  "center": {
+    "lat": 38.0327653,
+    "lon": 23.9837967
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Αθλητικό Κέντρο Νέου Βουτζά"
+  }
+},
+{
+  "type": "way",
+  "id": 698958500,
+  "center": {
+    "lat": 38.0556414,
+    "lon": 23.9835438
+  },
+  "tags": {
+    "addr:city": "Νέα Μάκρη",
+    "addr:housenumber": "1",
+    "addr:postcode": "19005",
+    "addr:street": "Μάνου Κατράκη",
+    "amenity": "fire_station",
+    "building": "yes",
+    "name": "Πυροσβεστικό Σώμα Εθελοντών Νέου Βουτζά",
+    "name:de": "Freiwillige Feuerwehr Neos Voutzas",
+    "name:el": "Πυροσβεστικό Σώμα Εθελοντών Νέου Βουτζά",
+    "name:en": "Volunteer Fire Department Neos Voutzas",
+    "operator": "ΠΥΣΕΘ - ΠΥΡΟΣΒΕΣΤΙΚΟ ΣΩΜΑ ΕΘΕΛΟΝΤΩΝ ΝΕΟΥ ΒΟΥΤΖΑ"
+  }
+},
+{
+  "type": "way",
+  "id": 700192938,
+  "center": {
+    "lat": 38.0229185,
+    "lon": 24.0099373
+  },
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "no",
+    "building": "yes",
+    "description": "Waiting area for ferries and taxis Seating USB Charging Station Luggage Lockers",
+    "indoor_seating": "yes",
+    "shelter_type": "public_transport"
+  }
+},
+{
+  "type": "way",
+  "id": 714793804,
+  "center": {
+    "lat": 38.0643586,
+    "lon": 23.9702517
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "building": "fire_station",
+    "name": "Σωματείο Εθελοντών Δασοπυροσβεστών Μαραθωνα"
+  }
+},
+{
+  "type": "way",
+  "id": 830721424,
+  "center": {
+    "lat": 38.0410451,
+    "lon": 23.9786437
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "2nd Gymnasium Nea Makri",
+    "name:de": "2tes Gymnasion Nea Markri"
+  }
+},
+{
+  "type": "way",
+  "id": 1422237827,
+  "center": {
+    "lat": 38.0552628,
+    "lon": 23.9976060
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "shelter_type": "sun_shelter"
+  }
+}
+
+  ]
+}

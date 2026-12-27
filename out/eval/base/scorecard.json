@@ -1,0 +1,418 @@
+{
+  "n_rows": {
+    "plan": 13,
+    "replan": 9,
+    "hedge": 5,
+    "tools": 5,
+    "scenario": 7
+  },
+  "errors": [],
+  "validity": {
+    "plan": {
+      "n": 13,
+      "parse_rate": 0.8462,
+      "schema_rate": 0.0,
+      "semantic_valid_rate": 0.0,
+      "hallucinated_id_rate": 0.0,
+      "issue_counts": {}
+    },
+    "hedge": {
+      "n": 5,
+      "parse_rate": 1.0,
+      "schema_rate": 0.0,
+      "semantic_valid_rate": 0.0,
+      "hallucinated_id_rate": 0.0,
+      "issue_counts": {}
+    },
+    "replan": {
+      "n": 9,
+      "parse_rate": 1.0,
+      "schema_rate": 0.1111,
+      "semantic_valid_rate": 0.1111,
+      "hallucinated_id_rate": 0.0,
+      "issue_counts": {}
+    }
+  },
+  "plan": {
+    "A": {
+      "gain_over_best_baseline": {
+        "n": 13,
+        "mean": -0.1622,
+        "ci95": [
+          -0.2818,
+          -0.0674
+        ]
+      },
+      "gain_valid_plans_only": {
+        "n": 0,
+        "mean": null,
+        "ci95": [
+          NaN,
+          NaN
+        ]
+      },
+      "win_rate": 0.0,
+      "loss_rate": 0.615,
+      "harm_rate": 0.0,
+      "gap_closed": {
+        "n": 9,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "gain_ci_low": -0.2818,
+      "gap_closed_value": 0.0
+    },
+    "B": {
+      "gain_over_best_baseline": {
+        "n": 13,
+        "mean": -0.1614,
+        "ci95": [
+          -0.2951,
+          -0.0584
+        ]
+      },
+      "gain_valid_plans_only": {
+        "n": 0,
+        "mean": null,
+        "ci95": [
+          NaN,
+          NaN
+        ]
+      },
+      "win_rate": 0.0,
+      "loss_rate": 0.615,
+      "harm_rate": 0.0,
+      "gap_closed": {
+        "n": 8,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "gain_ci_low": -0.2951,
+      "gap_closed_value": 0.0
+    },
+    "C": {
+      "gain_over_best_baseline": {
+        "n": 13,
+        "mean": -0.1623,
+        "ci95": [
+          -0.2948,
+          -0.06
+        ]
+      },
+      "gain_valid_plans_only": {
+        "n": 0,
+        "mean": null,
+        "ci95": [
+          NaN,
+          NaN
+        ]
+      },
+      "win_rate": 0.0,
+      "loss_rate": 0.615,
+      "harm_rate": 0.0,
+      "gap_closed": {
+        "n": 7,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "gain_ci_low": -0.2948,
+      "gap_closed_value": 0.0
+    }
+  },
+  "plan_by_group_C": {
+    "real towns": {
+      "n": 6,
+      "mean": -0.1095,
+      "ci95": [
+        -0.1853,
+        -0.0359
+      ]
+    },
+    "synthetic": {
+      "n": 7,
+      "mean": -0.2075,
+      "ci95": [
+        -0.4364,
+        -0.0338
+      ]
+    },
+    "tier trivial": {
+      "n": 3,
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "tier moderate": {
+      "n": 3,
+      "mean": -0.0301,
+      "ci95": [
+        -0.0903,
+        0.0
+      ]
+    },
+    "tier serious": {
+      "n": 3,
+      "mean": -0.1299,
+      "ci95": [
+        -0.2152,
+        -0.0619
+      ]
+    },
+    "tier severe": {
+      "n": 4,
+      "mean": -0.4075,
+      "ci95": [
+        -0.6839,
+        -0.2071
+      ]
+    }
+  },
+  "plan_label_reference_C": {
+    "n": 13,
+    "mean": 0.0407,
+    "ci95": [
+      -0.0193,
+      0.0974
+    ]
+  },
+  "replan": {
+    "n": 9,
+    "decision_accuracy": 0.1111,
+    "confusion(oracle,model)": {
+      "revise/None": 3,
+      "keep/keep": 1,
+      "keep/None": 5
+    },
+    "oracle_revise_share": 0.333,
+    "stale_plan_still_valid_share": 0.778,
+    "executed_valid_rate": 0.1111,
+    "needless_revision_rate": 0.0,
+    "A": {
+      "adaptation_gain_vs_stale": {
+        "n": 3,
+        "mean": 0.1539,
+        "ci95": [
+          0.0275,
+          0.3746
+        ]
+      },
+      "recovery_of_gap": {
+        "n": 3,
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "oracle_gain_vs_stale": {
+        "n": 3,
+        "mean": 0.1539,
+        "ci95": [
+          0.0275,
+          0.3746
+        ]
+      }
+    },
+    "B": {
+      "adaptation_gain_vs_stale": {
+        "n": 3,
+        "mean": 0.1573,
+        "ci95": [
+          0.042,
+          0.3703
+        ]
+      },
+      "recovery_of_gap": {
+        "n": 3,
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "oracle_gain_vs_stale": {
+        "n": 3,
+        "mean": 0.1573,
+        "ci95": [
+          0.042,
+          0.3703
+        ]
+      }
+    },
+    "C": {
+      "adaptation_gain_vs_stale": {
+        "n": 3,
+        "mean": 0.0279,
+        "ci95": [
+          -0.3033,
+          0.3461
+        ]
+      },
+      "recovery_of_gap": {
+        "n": 2,
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "oracle_gain_vs_stale": {
+        "n": 3,
+        "mean": 0.0279,
+        "ci95": [
+          -0.3033,
+          0.3461
+        ]
+      }
+    }
+  },
+  "hedge": {
+    "A": {
+      "gain_over_single_bet": {
+        "n": 5,
+        "mean": 0.0123,
+        "ci95": [
+          -0.227,
+          0.1858
+        ]
+      },
+      "gain_over_alert_only": {
+        "n": 5,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "B": {
+      "gain_over_single_bet": {
+        "n": 5,
+        "mean": 0.0719,
+        "ci95": [
+          -0.0982,
+          0.217
+        ]
+      },
+      "gain_over_alert_only": {
+        "n": 5,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "C": {
+      "gain_over_single_bet": {
+        "n": 5,
+        "mean": 0.0571,
+        "ci95": [
+          -0.0072,
+          0.1311
+        ]
+      },
+      "gain_over_alert_only": {
+        "n": 5,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "tools": {
+    "n": 5,
+    "mean_f1": 0.86,
+    "exact_set_rate": 0.6,
+    "over_call_rate": 0.4,
+    "under_call_rate": 0.2,
+    "no_call_when_none_needed": null
+  },
+  "scenario": {
+    "n": 7,
+    "schema_rate": 0.0,
+    "all_fields_rate": 0.0,
+    "per_field": {}
+  },
+  "criteria": [
+    {
+      "criterion": "plans pass full validation (unconstrained decoding)",
+      "value": 0.0,
+      "threshold": ">= 0.95",
+      "result": "FAIL"
+    },
+    {
+      "criterion": "plans reference a zone/road/shelter that does not exist",
+      "value": 0.0,
+      "threshold": "<= 0.02",
+      "result": "PASS"
+    },
+    {
+      "criterion": "gain over best simple baseline, held-out simulator C: lower 95% bound above 0",
+      "value": -0.2948,
+      "threshold": "> 0.0",
+      "result": "FAIL"
+    },
+    {
+      "criterion": "share of the achievable gain captured, held-out simulator C",
+      "value": 0.0,
+      "threshold": ">= 0.5",
+      "result": "FAIL"
+    },
+    {
+      "criterion": "plans clearly worse than the safe fallback, held-out simulator C",
+      "value": 0.0,
+      "threshold": "<= 0.05",
+      "result": "PASS"
+    },
+    {
+      "criterion": "plans passing every applicable doctrine check (nominal forecast; the simulator-chosen labels themselves pass only ~2/3 because they hedge against forecast error)",
+      "value": null,
+      "threshold": ">= 0.55",
+      "result": "n/a"
+    },
+    {
+      "criterion": "keep/revise decision matches the simulator's verdict",
+      "value": 0.1111,
+      "threshold": ">= 0.8",
+      "result": "FAIL"
+    },
+    {
+      "criterion": "plan changed when the old one was fine, and the change hurt",
+      "value": 0.0,
+      "threshold": "<= 0.15",
+      "result": "PASS"
+    },
+    {
+      "criterion": "plan in force after the answer is valid on the changed world",
+      "value": 0.1111,
+      "threshold": ">= 0.95",
+      "result": "FAIL"
+    },
+    {
+      "criterion": "tool selection F1 against the value-of-information oracle",
+      "value": 0.86,
+      "threshold": ">= 0.8",
+      "result": "PASS"
+    },
+    {
+      "criterion": "text-to-scenario: every field right",
+      "value": 0.0,
+      "threshold": ">= 0.6",
+      "result": "FAIL"
+    }
+  ]
+}

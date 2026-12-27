@@ -1,0 +1,223 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-26T05:12:14Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 153921135,
+  "lat": 35.7142590,
+  "lon": -83.5101638,
+  "tags": {
+    "ele": "394",
+    "gnis:feature_id": "1647737",
+    "name": "Gatlinburg",
+    "place": "town",
+    "population": "3577",
+    "population:date": "2020",
+    "source:population": "US Census",
+    "wikidata": "Q1008520",
+    "wikipedia": "en:Gatlinburg, Tennessee"
+  }
+},
+{
+  "type": "node",
+  "id": 154175431,
+  "lat": 35.7373147,
+  "lon": -83.4848850,
+  "tags": {
+    "ele": "473",
+    "gnis:feature_id": "1279826",
+    "name": "Cartertown",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 3449491276,
+  "lat": 35.6830000,
+  "lon": -83.5366581,
+  "tags": {
+    "name": "Sugarlands",
+    "place": "hamlet",
+    "wikidata": "Q7767201",
+    "wikipedia": "en:The Sugarlands"
+  }
+},
+{
+  "type": "node",
+  "id": 3449491277,
+  "lat": 35.6882280,
+  "lon": -83.5011859,
+  "tags": {
+    "name": "Twin Creeks",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9902312820,
+  "lat": 35.7118583,
+  "lon": -83.5131641,
+  "tags": {
+    "amenity": "shelter",
+    "shelter_type": "gazebo"
+  }
+},
+{
+  "type": "way",
+  "id": 222398822,
+  "center": {
+    "lat": 35.6923225,
+    "lon": -83.5339855
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "building": "garages",
+    "name": "Sugarlands Fire Cache and Vegetation Bldg",
+    "official_name": "Sugarlands Fire Cache and Vegetation Bldg",
+    "source": "NPS"
+  }
+},
+{
+  "type": "way",
+  "id": 226158346,
+  "center": {
+    "lat": 35.6875371,
+    "lon": -83.5023547
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "fireplace": "yes",
+    "mobile_reception": "yes",
+    "mobile_reception:strength": "good",
+    "name": "Twin Creeks Picnic Pavilion",
+    "operator": "National Parks Service",
+    "shelter_type": "picnic_shelter"
+  }
+},
+{
+  "type": "way",
+  "id": 350668090,
+  "center": {
+    "lat": 35.7258179,
+    "lon": -83.4788364
+  },
+  "tags": {
+    "addr:city": "Gatlinburg",
+    "addr:housenumber": "1230",
+    "addr:postcode": "37738",
+    "addr:state": "TN",
+    "addr:street": "East Parkway",
+    "addr:unit": "2",
+    "alt_name": "Gatlinburg Fire Department Station 1",
+    "amenity": "fire_station",
+    "building": "yes",
+    "emergency": "ambulance_station",
+    "name": "Gatlinburg Fire Department Headquarters",
+    "phone": "+1-865-436-5112",
+    "website": "https://www.gatlinburgtn.gov/page/fire"
+  }
+},
+{
+  "type": "way",
+  "id": 456703303,
+  "center": {
+    "lat": 35.7084424,
+    "lon": -83.5162504
+  },
+  "tags": {
+    "addr:city": "Gatlinburg",
+    "addr:housenumber": "309",
+    "addr:postcode": "37738",
+    "addr:state": "TN",
+    "addr:street": "Reagan Drive",
+    "amenity": "fire_station",
+    "building": "yes",
+    "emergency": "ambulance_station",
+    "name": "Galtinburg Fire Department Station 2",
+    "phone": "+1-865-436-5112",
+    "website": "https://www.gatlinburgtn.gov/page/fire"
+  }
+},
+{
+  "type": "way",
+  "id": 1080180353,
+  "center": {
+    "lat": 35.7310743,
+    "lon": -83.4815369
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 1108828043,
+  "center": {
+    "lat": 35.7116802,
+    "lon": -83.5119521
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Pi Beta Phi Elementary School"
+  }
+},
+{
+  "type": "way",
+  "id": 1108854368,
+  "center": {
+    "lat": 35.7254746,
+    "lon": -83.5132387
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "shelter_type": "picnic_shelter"
+  }
+},
+{
+  "type": "way",
+  "id": 1130248253,
+  "center": {
+    "lat": 35.7245684,
+    "lon": -83.4898050
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "shelter_type": "sun_shelter"
+  }
+},
+{
+  "type": "way",
+  "id": 1359136399,
+  "center": {
+    "lat": 35.7260614,
+    "lon": -83.4901494
+  },
+  "tags": {
+    "addr:city": "Gatlinburg",
+    "addr:housenumber": "1015",
+    "addr:postcode": "37738",
+    "addr:state": "TN",
+    "addr:street": "East Parkway",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "healthcare:speciality": "general",
+    "name": "Urgent Care of the Smokies",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+1-865-412-1225",
+    "website": "https://www.urgentcareofthesmokies.com/"
+  }
+}
+
+  ]
+}

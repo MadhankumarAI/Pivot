@@ -1,0 +1,293 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-26T05:15:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 150940053,
+  "lat": 34.2663957,
+  "lon": -116.8925320,
+  "tags": {
+    "ele": "2114",
+    "gnis:feature_id": "1667137",
+    "name": "Minnelusa",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 150954583,
+  "lat": 34.2680621,
+  "lon": -116.9425342,
+  "tags": {
+    "ele": "2081",
+    "gnis:feature_id": "271110",
+    "name": "Fawnskin",
+    "place": "hamlet",
+    "wikidata": "Q5438802",
+    "wikipedia": "en:Fawnskin, California"
+  }
+},
+{
+  "type": "node",
+  "id": 150979302,
+  "lat": 34.2397297,
+  "lon": -116.9464228,
+  "tags": {
+    "ele": "2066",
+    "gnis:feature_id": "269979",
+    "name": "Boulder Bay",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 150980800,
+  "lat": 34.2440587,
+  "lon": -116.9101800,
+  "tags": {
+    "ele": "2058",
+    "gnis:feature_id": "1652673",
+    "name": "Big Bear Lake",
+    "place": "town",
+    "population": "5046",
+    "population:date": "2020",
+    "source:population": "US Census Bureau",
+    "website": "https://citybigbearlake.com/",
+    "wikidata": "Q430708",
+    "wikipedia": "en:Big Bear Lake, California"
+  }
+},
+{
+  "type": "node",
+  "id": 2634328199,
+  "lat": 34.2358721,
+  "lon": -116.8889587,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Snow Summit",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 104223951,
+  "center": {
+    "lat": 34.2615056,
+    "lon": -116.8841727
+  },
+  "tags": {
+    "amenity": "school",
+    "ele": "2065",
+    "gnis:feature_id": "272717",
+    "name": "North Shores Elementary School"
+  }
+},
+{
+  "type": "way",
+  "id": 132506652,
+  "center": {
+    "lat": 34.2416565,
+    "lon": -116.9012980
+  },
+  "tags": {
+    "addr:city": "Big Bear Lake",
+    "addr:housenumber": "41275",
+    "addr:postcode": "92315",
+    "addr:state": "CA",
+    "addr:street": "Big Bear Boulevard",
+    "amenity": "school",
+    "ele": "2076",
+    "gnis:feature_id": "269806",
+    "name": "Big Bear Lake Middle School",
+    "phone": "+1 909-866-4634",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 132507246,
+  "center": {
+    "lat": 34.2409400,
+    "lon": -116.9086343
+  },
+  "tags": {
+    "addr:city": "Big Bear Lake",
+    "addr:housenumber": "40940",
+    "addr:postcode": "92315",
+    "addr:street": "Pennsylvania Avenue",
+    "amenity": "school",
+    "ele": "2075",
+    "gnis:feature_id": "1842033",
+    "name": "Big Bear Elementary School",
+    "phone": "+1-909-866-4638",
+    "source": "Bing",
+    "website": "https://bbes.bearvalleyusd.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 185736587,
+  "center": {
+    "lat": 34.2591457,
+    "lon": -116.8727166
+  },
+  "tags": {
+    "addr:city": "Big Bear Lake",
+    "addr:housenumber": "42651",
+    "addr:postcode": "92315",
+    "addr:state": "CA",
+    "addr:street": "Big Bear Boulevard",
+    "amenity": "community_centre",
+    "building": "yes",
+    "community_centre": "senior_centre",
+    "community_centre:for": "senior",
+    "name": "Big Bear Valley Senior Center",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "operator": "County of San Bernardino",
+    "source": "Bing",
+    "website": "https://specialdistricts.sbcounty.gov/parks-and-recreation/csa-29/senior-center/"
+  }
+},
+{
+  "type": "way",
+  "id": 238820655,
+  "center": {
+    "lat": 34.2443406,
+    "lon": -116.9052928
+  },
+  "tags": {
+    "addr:city": "Big Bear Lake",
+    "addr:housenumber": "41090",
+    "addr:postcode": "92315",
+    "addr:state": "CA",
+    "addr:street": "Big Bear Boulevard",
+    "amenity": "fire_station",
+    "building": "fire_station",
+    "name": "Big Bear Fire Department Headquarters - Station 281",
+    "operator": "Big Bear Fire Authority",
+    "phone": "+1-909-866-7566",
+    "source": "Bing",
+    "website": "http://www.bigbearfire.com"
+  }
+},
+{
+  "type": "way",
+  "id": 280435968,
+  "center": {
+    "lat": 34.2698571,
+    "lon": -116.9470960
+  },
+  "tags": {
+    "addr:city": "Fawnskin",
+    "addr:housenumber": "39188",
+    "addr:postcode": "92333",
+    "addr:state": "CA",
+    "addr:street": "Rim of the World Drive",
+    "amenity": "fire_station",
+    "building": "yes",
+    "name": "Fawnskin - Station 96",
+    "operator": "San Bernardino County Fire Protection District",
+    "operator:short": "SBCoFD",
+    "operator:wikidata": "Q55632465",
+    "source": "Bing",
+    "website": "https://sbcfire.org/contact/"
+  }
+},
+{
+  "type": "way",
+  "id": 330627672,
+  "center": {
+    "lat": 34.2382597,
+    "lon": -116.9508331
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "roof",
+    "shelter_type": "picnic_shelter",
+    "source": "Mapbox Satellite"
+  }
+},
+{
+  "type": "way",
+  "id": 570512573,
+  "center": {
+    "lat": 34.2466605,
+    "lon": -116.8886513
+  },
+  "tags": {
+    "addr:city": "Big Bear Lake",
+    "addr:housenumber": "41870",
+    "addr:postcode": "92315",
+    "addr:street": "Garstin Drive",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "gnis:feature_id": "1842031",
+    "healthcare": "hospital",
+    "name": "Bear Valley Community Hospital",
+    "opening_hours": "24/7",
+    "operator": "Bear Valley Community Healthcare District",
+    "phone": "+1 909 866 6501",
+    "website": "https://bearvalleycommunityhospital.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 845839908,
+  "center": {
+    "lat": 34.2387867,
+    "lon": -116.9360999
+  },
+  "tags": {
+    "addr:city": "Big Bear Lake",
+    "addr:housenumber": "39690",
+    "addr:postcode": "92315",
+    "addr:state": "CA",
+    "addr:street": "Big Bear Boulevard",
+    "amenity": "fire_station",
+    "building": "yes",
+    "description": "Paid Call Station",
+    "name": "Big Bear Fire - Boulder Bay Station",
+    "operator": "Big Bear Fire Authority",
+    "website": "https://bigbearfire.com/about-us/stations"
+  }
+},
+{
+  "type": "way",
+  "id": 1111205771,
+  "center": {
+    "lat": 34.2448667,
+    "lon": -116.9059670
+  },
+  "tags": {
+    "amenity": "shelter"
+  }
+},
+{
+  "type": "way",
+  "id": 1185201239,
+  "center": {
+    "lat": 34.2410483,
+    "lon": -116.8725752
+  },
+  "tags": {
+    "addr:city": "Moonridge",
+    "addr:housenumber": "42610",
+    "addr:postcode": "92315",
+    "addr:state": "CA",
+    "addr:street": "Rathbun Drive",
+    "amenity": "fire_station",
+    "description": "Paid Call Station",
+    "name": "Big Bear Fire - Moonridge Station",
+    "operator": "Big Bear Fire Authority",
+    "website": "https://bigbearfire.com/about-us/stations"
+  }
+}
+
+  ]
+}

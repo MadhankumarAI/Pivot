@@ -1,0 +1,318 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-26T05:05:11Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 91334967,
+  "lat": 20.8738769,
+  "lon": -156.6776780,
+  "tags": {
+    "name": "Lahaina",
+    "name:en": "Lahaina",
+    "name:haw": "Lāhainā",
+    "name:zh": "拉海纳",
+    "place": "town",
+    "population": "12702",
+    "population:date": "2020",
+    "wikidata": "Q1012971",
+    "wikipedia": "en:Lahaina, Hawaii"
+  }
+},
+{
+  "type": "node",
+  "id": 150917250,
+  "lat": 20.8871422,
+  "lon": -156.6661717,
+  "tags": {
+    "ele": "146",
+    "gnis:feature_id": "361682",
+    "name": "Lahainaluna",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 150918984,
+  "lat": 20.8831564,
+  "lon": -156.6713846,
+  "tags": {
+    "ele": "32",
+    "gnis:feature_id": "361101",
+    "name": "Kelawea",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 150919378,
+  "lat": 20.8953183,
+  "lon": -156.6828737,
+  "tags": {
+    "ele": "5",
+    "name": "Kapunakea",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 150920621,
+  "lat": 20.8885322,
+  "lon": -156.6844784,
+  "tags": {
+    "ele": "0",
+    "gnis:feature_id": "362127",
+    "name": "Mala",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 367803894,
+  "lat": 20.9050539,
+  "lon": -156.6838732,
+  "tags": {
+    "addr:state": "HI",
+    "ele": "11",
+    "gnis:feature_id": "1919838",
+    "leisure": "sports_centre",
+    "name": "Lahaina Civic and Recreation Center",
+    "source": "USGS Geonames"
+  }
+},
+{
+  "type": "node",
+  "id": 1907852136,
+  "lat": 20.8710363,
+  "lon": -156.6678825,
+  "tags": {
+    "name": "Waine‘e",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2905748768,
+  "lat": 20.8692358,
+  "lon": -156.6675730,
+  "tags": {
+    "name": "Na Hale O Wainee",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3095209769,
+  "lat": 20.8645384,
+  "lon": -156.6709085,
+  "tags": {
+    "ele": "1",
+    "name": "Pu‘unoa",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5574302776,
+  "lat": 20.9034268,
+  "lon": -156.6851302,
+  "tags": {
+    "amenity": "shelter"
+  }
+},
+{
+  "type": "node",
+  "id": 5574949053,
+  "lat": 20.8982069,
+  "lon": -156.6848468,
+  "tags": {
+    "amenity": "shelter"
+  }
+},
+{
+  "type": "node",
+  "id": 7727247839,
+  "lat": 20.8595072,
+  "lon": -156.6691978,
+  "tags": {
+    "ele": "1",
+    "gnis:feature_id": "1919871",
+    "name": "Mākila",
+    "place": "locality",
+    "source": "GNIS"
+  }
+},
+{
+  "type": "node",
+  "id": 8179073558,
+  "lat": 20.8617994,
+  "lon": -156.6723991,
+  "tags": {
+    "name": "Kauaula Stream",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8179083161,
+  "lat": 20.8853224,
+  "lon": -156.6871458,
+  "tags": {
+    "name": "Mala Historic Wharf",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 11116502038,
+  "lat": 20.8828591,
+  "lon": -156.6773547,
+  "tags": {
+    "amenity": "shelter",
+    "shelter_type": "gazebo",
+    "source": "https://www.tiktok.com/@chefjoshuamarten/video/7266279803500776747"
+  }
+},
+{
+  "type": "node",
+  "id": 11223599783,
+  "lat": 20.8861769,
+  "lon": -156.6623738,
+  "tags": {
+    "addr:city": "Lahaina",
+    "addr:housenumber": "871",
+    "addr:postcode": "96761",
+    "addr:state": "HI",
+    "addr:street": "Lahainaluna Road",
+    "amenity": "school",
+    "grades": "6-8",
+    "name": "Lahaina Intermediate School",
+    "operator": "Hawaii State Department of Education",
+    "operator:type": "public",
+    "website": "https://www.lis.k12.hi.us/"
+  }
+},
+{
+  "type": "node",
+  "id": 11223599784,
+  "lat": 20.8883320,
+  "lon": -156.6636076,
+  "tags": {
+    "addr:city": "Lahaina",
+    "addr:housenumber": "816",
+    "addr:postcode": "96761",
+    "addr:state": "HI",
+    "addr:street": "Niheu Street",
+    "amenity": "school",
+    "grades": "K-5",
+    "name": "Princess Nahienaena Elementary School",
+    "name:etymology:wikidata": "Q7071566",
+    "operator": "Hawaii State Department of Education",
+    "operator:type": "public",
+    "website": "https://www.nahienaena.k12.hi.us/"
+  }
+},
+{
+  "type": "node",
+  "id": 11223599785,
+  "lat": 20.8889585,
+  "lon": -156.6597881,
+  "tags": {
+    "addr:city": "Lahaina",
+    "addr:housenumber": "980",
+    "addr:postcode": "96761",
+    "addr:state": "HI",
+    "addr:street": "Lahainaluna Road",
+    "amenity": "school",
+    "grades": "9-12",
+    "name": "Lahainaluna High School",
+    "operator": "Hawaii State Department of Education",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 304761641,
+  "center": {
+    "lat": 20.8695071,
+    "lon": -156.6754912
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 304761643,
+  "center": {
+    "lat": 20.8696831,
+    "lon": -156.6739079
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 341025330,
+  "center": {
+    "lat": 20.8704403,
+    "lon": -156.6770051
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "King Kamehameha III Elementary School"
+  }
+},
+{
+  "type": "way",
+  "id": 488724193,
+  "center": {
+    "lat": 20.9053422,
+    "lon": -156.6847775
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "building": "public",
+    "gnis:feature_id": "2637975",
+    "name": "Lahaina Fire Station",
+    "website": "https://www.mauicounty.gov/Facilities/Facility/Details/Lahaina-Fire-Station-236"
+  }
+},
+{
+  "type": "way",
+  "id": 671751773,
+  "center": {
+    "lat": 20.8595521,
+    "lon": -156.6691796
+  },
+  "tags": {
+    "amenity": "community_centre",
+    "damage:date": "2023-08",
+    "damage:event": "2023 Hawaii wildfires",
+    "damage:type": "fire",
+    "damaged:building": "yes",
+    "name": "Club House"
+  }
+},
+{
+  "type": "way",
+  "id": 717846145,
+  "center": {
+    "lat": 20.8601521,
+    "lon": -156.6688432
+  },
+  "tags": {
+    "leisure": "sports_centre"
+  }
+}
+
+  ]
+}

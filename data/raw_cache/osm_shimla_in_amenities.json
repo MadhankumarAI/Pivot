@@ -1,0 +1,1199 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-26T05:22:13Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 316417040,
+  "lat": 31.1040393,
+  "lon": 77.1707923,
+  "tags": {
+    "capital": "4",
+    "fixme": "This whole city is a mapping mess and nightmare (not this node but the roads, ways, POIs). Don't try to fix any larger issues—this needs to be done professionally.",
+    "gns:dsg": "ADM2",
+    "gns:uni": "9276818",
+    "is_capital": "state",
+    "name": "Shimla",
+    "name:ar": "شيمل",
+    "name:bn": "শিমলা",
+    "name:bpy": "শিমলা",
+    "name:cs": "Šimla",
+    "name:de": "Shimla",
+    "name:en": "Shimla",
+    "name:es": "Shimla",
+    "name:fa": "شیملا",
+    "name:fr": "Shimla",
+    "name:gu": "શિમલા",
+    "name:he": "שימלה",
+    "name:hi": "शिमला",
+    "name:ja": "シムラー",
+    "name:kn": "ಶಿಮ್ಲಾ",
+    "name:ko": "심라",
+    "name:mai": "शिमला",
+    "name:ml": "ഷിംല",
+    "name:mr": "शिमला",
+    "name:ne": "शिमला",
+    "name:or": "ଶିମଲା",
+    "name:pa": "ਸ਼ਿਮਲਾ",
+    "name:pnb": "شملہ",
+    "name:ru": "Шимла",
+    "name:sa": "शिमला",
+    "name:sat": "ᱥᱤᱢᱞᱟ",
+    "name:ta": "சிம்லா",
+    "name:te": "సిమ్లా",
+    "name:uk": "Шімла",
+    "name:ur": "شملہ",
+    "name:zh": "西姆拉",
+    "old_name": "Simla",
+    "place": "city",
+    "population": "170000",
+    "postal_code": "171001",
+    "source": "GNS",
+    "wikidata": "Q83786",
+    "wikipedia": "en:Shimla"
+  }
+},
+{
+  "type": "node",
+  "id": 956636553,
+  "lat": 31.1028680,
+  "lon": 77.1938729,
+  "tags": {
+    "name": "Sanjauli",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1010695012,
+  "lat": 31.0871011,
+  "lon": 77.1805316,
+  "tags": {
+    "name": "Chota Shimla",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1012079615,
+  "lat": 31.1034743,
+  "lon": 77.1567455,
+  "tags": {
+    "name": "The Retreat",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1012079617,
+  "lat": 31.1030922,
+  "lon": 77.1559078,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "Carton House, Chaura Maidan",
+    "addr:postcode": "171004",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "healthcare:speciality": "Orthopedics; Ophthalmology and Dermatology",
+    "name": "Shimla Sanitarium and Hospital",
+    "note": "of the Seventh Day Adventists",
+    "operator:type": "private",
+    "source": "OpenGovernmentData",
+    "website": "http://www.simlasanitariumandhospital.org"
+  }
+},
+{
+  "type": "node",
+  "id": 1012079620,
+  "lat": 31.1032558,
+  "lon": 77.1536486,
+  "tags": {
+    "name": "Chaura Maidan",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1012095695,
+  "lat": 31.1047679,
+  "lon": 77.1729490,
+  "tags": {
+    "amenity": "fire_station",
+    "name": "Shimla Fire Station",
+    "source": "GPS"
+  }
+},
+{
+  "type": "node",
+  "id": 1012225035,
+  "lat": 31.1049332,
+  "lon": 77.1775715,
+  "tags": {
+    "name": "Dreamland Market",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 1012239810,
+  "lat": 31.1048176,
+  "lon": 77.1778743,
+  "tags": {
+    "amenity": "school",
+    "name": "Auckland House School"
+  }
+},
+{
+  "type": "node",
+  "id": 1012239812,
+  "lat": 31.1093435,
+  "lon": 77.1789131,
+  "tags": {
+    "amenity": "school",
+    "name": "Auckland House School"
+  }
+},
+{
+  "type": "node",
+  "id": 1012249262,
+  "lat": 31.1052217,
+  "lon": 77.1725528,
+  "tags": {
+    "name": "Scandal Point",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 1012268428,
+  "lat": 31.1048554,
+  "lon": 77.1731201,
+  "tags": {
+    "amenity": "townhall",
+    "date": "1908",
+    "name": "Municipal Corporation",
+    "source": "GPS"
+  }
+},
+{
+  "type": "node",
+  "id": 1012579832,
+  "lat": 31.1058655,
+  "lon": 77.1831146,
+  "tags": {
+    "addr:city": "Shimla",
+    "addr:district": "Shimla",
+    "addr:full": "Shimla",
+    "addr:postcode": "171001",
+    "addr:state": "Himachal Pradesh",
+    "addr:street": "Ridge Sanjauli Road",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare:speciality": "multi_speciality",
+    "name": "GovernmentDental Collage",
+    "operator:type": "government",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 1012633932,
+  "lat": 31.1120134,
+  "lon": 77.1601558,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 1329310453,
+  "lat": 31.0954257,
+  "lon": 77.1717495,
+  "tags": {
+    "amenity": "school",
+    "name": "HALL"
+  }
+},
+{
+  "type": "node",
+  "id": 1329310456,
+  "lat": 31.0956173,
+  "lon": 77.1722448,
+  "tags": {
+    "amenity": "school",
+    "name": "MIDDLE BLOCK"
+  }
+},
+{
+  "type": "node",
+  "id": 1329310461,
+  "lat": 31.0954374,
+  "lon": 77.1719425,
+  "tags": {
+    "amenity": "school",
+    "name": "SENIOR BLOCK"
+  }
+},
+{
+  "type": "node",
+  "id": 1329314536,
+  "lat": 31.1106800,
+  "lon": 77.1791508,
+  "tags": {
+    "amenity": "college",
+    "name": "R.K.M.V"
+  }
+},
+{
+  "type": "node",
+  "id": 1834068094,
+  "lat": 31.0927957,
+  "lon": 77.2065374,
+  "tags": {
+    "name": "Bhattakufer",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1834068234,
+  "lat": 31.0959928,
+  "lon": 77.2028466,
+  "tags": {
+    "name": "Jawahar Colony",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1834070461,
+  "lat": 31.0977200,
+  "lon": 77.1945211,
+  "tags": {
+    "name": "Housing Board Colony",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1834071660,
+  "lat": 31.0855924,
+  "lon": 77.1884271,
+  "tags": {
+    "name": "Malyana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1834072156,
+  "lat": 31.0931999,
+  "lon": 77.1938773,
+  "tags": {
+    "name": "Shanan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1834074302,
+  "lat": 31.0761098,
+  "lon": 77.1836206,
+  "tags": {
+    "name": "Kasumpati",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1834075091,
+  "lat": 31.0796016,
+  "lon": 77.1782561,
+  "tags": {
+    "name": "Vikas Nagar",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1834075159,
+  "lat": 31.0845266,
+  "lon": 77.1703168,
+  "tags": {
+    "name": "New Shimla",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1834075377,
+  "lat": 31.0840052,
+  "lon": 77.1738895,
+  "tags": {
+    "amenity": "school",
+    "name": "Bishop Cotton School"
+  }
+},
+{
+  "type": "node",
+  "id": 1834075933,
+  "lat": 31.0875403,
+  "lon": 77.1646520,
+  "tags": {
+    "name": "Khalini",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1834076481,
+  "lat": 31.0961398,
+  "lon": 77.1535369,
+  "tags": {
+    "name": "Tutikandi",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 1834078050,
+  "lat": 31.1120506,
+  "lon": 77.1796294,
+  "tags": {
+    "name": "Longwood",
+    "place": "town",
+    "wikipedia": "en:\"Longwood, Shimla\""
+  }
+},
+{
+  "type": "node",
+  "id": 1834078813,
+  "lat": 31.1237707,
+  "lon": 77.1765395,
+  "tags": {
+    "name": "Bharari",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 1834082008,
+  "lat": 31.0941921,
+  "lon": 77.1871825,
+  "tags": {
+    "name": "Navbhahar",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1834083386,
+  "lat": 31.1066861,
+  "lon": 77.1886417,
+  "tags": {
+    "addr:postcode": "171006",
+    "amenity": "school",
+    "name": "Govt. College Sanjauli"
+  }
+},
+{
+  "type": "node",
+  "id": 1838479423,
+  "lat": 31.1035732,
+  "lon": 77.1716532,
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Ripon Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 3040803166,
+  "lat": 31.1049277,
+  "lon": 77.1758240,
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2025-01-15",
+    "name": "Tara Devi Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 3040804107,
+  "lat": 31.0841412,
+  "lon": 77.1706344,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "18-D Sec-1 New Shimla",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "building": "hospital",
+    "name": "Sri Ram Hospital, Shimla",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 3041370734,
+  "lat": 31.0965206,
+  "lon": 77.1865105,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Indus Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 3042942001,
+  "lat": 31.1079528,
+  "lon": 77.1881577,
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2026-03-21",
+    "name": "Military Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 3043607760,
+  "lat": 31.1049448,
+  "lon": 77.2008432,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Tibetan Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 3047109141,
+  "lat": 31.1056663,
+  "lon": 77.1867445,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Tender Care Hopsital"
+  }
+},
+{
+  "type": "node",
+  "id": 3278227078,
+  "lat": 31.1047906,
+  "lon": 77.1752833,
+  "tags": {
+    "name": "The Ridge",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 3278244476,
+  "lat": 31.1021395,
+  "lon": 77.1764577,
+  "tags": {
+    "name": "The Lift",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 3375682744,
+  "lat": 31.1042805,
+  "lon": 77.2003923,
+  "tags": {
+    "designation": "Tibetan Housing",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3991838248,
+  "lat": 31.1095719,
+  "lon": 77.1652739,
+  "tags": {
+    "amenity": "school",
+    "name": "Tara Hall School"
+  }
+},
+{
+  "type": "node",
+  "id": 5162759600,
+  "lat": 31.1298502,
+  "lon": 77.1684050,
+  "tags": {
+    "amenity": "townhall",
+    "name": "Grameen Jaanchghar Marriage Palace"
+  }
+},
+{
+  "type": "node",
+  "id": 6986135702,
+  "lat": 31.1036679,
+  "lon": 77.1759832,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "Top Floor-63, Lower Bazar",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "clinic",
+    "healthcare:speciality": "Dental Procedures; Periodontics only",
+    "name": "Dr.Lakhanpaul Nursing Home Dental Specialities Centre",
+    "operator:type": "private",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6986149017,
+  "lat": 31.1042639,
+  "lon": 77.1746944,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "The Mall",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "Only Periodontics specialty (no other Dental procedure)",
+    "name": "Grover Dental Clinic",
+    "operator:type": "private",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6988130909,
+  "lat": 31.1045452,
+  "lon": 77.1926531,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "Neel Kunj, North Oak Sanjouli",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "healthcare:speciality": "Catract with IOL; Phaco cataract surgery with IOL; Injury and Trauma Surgery; Glucoma Surgery; Eye Fitting; Reconstructive Surgery etc",
+    "name": "JNS Eye Centre",
+    "operator:type": "private",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6990555871,
+  "lat": 31.1034934,
+  "lon": 77.1710211,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "Old Bus Stand Road, Lower Bazar, Shimla",
+    "addr:postcode": "171003",
+    "addr:state": "Himachal Pradesh",
+    "addr:subdistrict": "Shimla (urban)",
+    "amenity": "hospital",
+    "contact:phone": "1772653649",
+    "healthcare": "hospital",
+    "name": "Deen Dayal Upadhyaya Zonal Hospital",
+    "operator:type": "government",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6990615021,
+  "lat": 31.1037219,
+  "lon": 77.1717010,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "Red Cross SaraiBuilding OppositeDDUZH",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "clinic",
+    "healthcare:speciality": "Orthopedics; X-Ray; Physiotherapy.",
+    "name": "Rana Ortho Care Centre",
+    "operator:type": "private",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6991215476,
+  "lat": 31.0894911,
+  "lon": 77.1701038,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "Khalini Chowk",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "clinic",
+    "healthcare:speciality": "Gyane and Obstetrics Procedure; Lab; USG and Consultation.",
+    "name": "Vijay Clinic",
+    "operator:type": "private",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6993325326,
+  "lat": 31.1067855,
+  "lon": 77.1785970,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "30, Lakkar bazar",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "clinic",
+    "healthcare:speciality": "Eye Clinic; Eye Surgery; Ophthalmology (Day Care Procedures only)",
+    "name": "Goel Eye Clinic",
+    "operator:type": "private",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6993496872,
+  "lat": 31.1040813,
+  "lon": 77.1752778,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "Near Airtel Office (Above Gift Emporium) 74, The Mall",
+    "addr:postcode": "171001",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "healthcare:speciality": "All Eye Procedure; Opthalmology (Day care procedures only)",
+    "name": "Dr.Jatinder Eye Hospital",
+    "operator:type": "private",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6993542874,
+  "lat": 31.1038901,
+  "lon": 77.1745509,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "79/1 Lower Bazar",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "gynaecology; USG; Lab and ECG",
+    "name": "Vidya Clinic",
+    "operator:type": "private",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7012808159,
+  "lat": 31.0900412,
+  "lon": 77.1711244,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "Keyonthal Complex, Khalini",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "healthcare:speciality": "neurosurgery",
+    "name": "Neuro Centre, Shimla",
+    "operator:type": "private",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7012919997,
+  "lat": 31.0844951,
+  "lon": 77.1813677,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "Chotta Shimla Kasumpti Road",
+    "addr:postcode": "171002",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "name": "Regional Ayurvedic Hospital",
+    "operator:type": "government",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7012983363,
+  "lat": 31.0784226,
+  "lon": 77.1817084,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "Shimla",
+    "addr:postcode": "171001",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "name": "Bhartiya Chikitsa And Homeopethic Department",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7012999067,
+  "lat": 31.1020508,
+  "lon": 77.1767158,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "The Mall",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "All Clinic Tests; ECG and X-Rays medicines and Gynea services.",
+    "name": "Maria Clinic",
+    "operator:type": "private",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7013030785,
+  "lat": 31.1063595,
+  "lon": 77.1809560,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "Lakkar Bazar Near IGMC",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "Consultation; Diagnostic and Therapeutic; GI Endoscopy and Colornoscopy.",
+    "name": "Gastroentrology Endoscopy Centre",
+    "operator:type": "private",
+    "pincode": "171001",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7642218112,
+  "lat": 31.0963776,
+  "lon": 77.1749767,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "Milsington Estate",
+    "addr:postcode": "171009",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "name": "Lady Readings Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7642218140,
+  "lat": 31.1038590,
+  "lon": 77.1959640,
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "G.S Tower, Amartax Shoping Mall, Sanjauli",
+    "addr:postcode": "171006",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "name": "Simla Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 8828321222,
+  "lat": 31.1211825,
+  "lon": 77.1703505,
+  "tags": {
+    "name": "Pagog",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8828321224,
+  "lat": 31.1129985,
+  "lon": 77.1632051,
+  "tags": {
+    "name": "Kaithu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8828321225,
+  "lat": 31.1071656,
+  "lon": 77.1819699,
+  "tags": {
+    "name": "Sniwoan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8828321226,
+  "lat": 31.1157082,
+  "lon": 77.1791267,
+  "tags": {
+    "name": "Elysium",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8828321227,
+  "lat": 31.1299718,
+  "lon": 77.1859932,
+  "tags": {
+    "name": "Cheri",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8828321229,
+  "lat": 31.1104036,
+  "lon": 77.1983260,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8828321230,
+  "lat": 31.1149550,
+  "lon": 77.1925270,
+  "tags": {
+    "name": "Banreru",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8828321231,
+  "lat": 31.1230653,
+  "lon": 77.1976554,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8828321232,
+  "lat": 31.1279605,
+  "lon": 77.2079337,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8828321239,
+  "lat": 31.1324239,
+  "lon": 77.2007561,
+  "tags": {
+    "name": "Mungar",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8828343818,
+  "lat": 31.1266931,
+  "lon": 77.1401274,
+  "tags": {
+    "name": "Hun",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8828343824,
+  "lat": 31.1290442,
+  "lon": 77.1554589,
+  "tags": {
+    "name": "Nag",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8830560618,
+  "lat": 31.0756614,
+  "lon": 77.2049403,
+  "tags": {
+    "name": "Shurala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830560625,
+  "lat": 31.0755695,
+  "lon": 77.1753287,
+  "tags": {
+    "name": "Pati",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 8830560634,
+  "lat": 31.0788315,
+  "lon": 77.1581304,
+  "tags": {
+    "name": "Nahra",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8830560635,
+  "lat": 31.0940745,
+  "lon": 77.1419406,
+  "tags": {
+    "name": "Prospect Hill",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 8830560636,
+  "lat": 31.0843447,
+  "lon": 77.1455884,
+  "tags": {
+    "name": "Badhai",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8830560637,
+  "lat": 31.0994007,
+  "lon": 77.1399866,
+  "tags": {
+    "name": "Boilelganj",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 11949639827,
+  "lat": 31.0998149,
+  "lon": 77.1397524,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Health Care Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 12857421564,
+  "lat": 31.0991432,
+  "lon": 77.1759887,
+  "tags": {
+    "amenity": "school",
+    "check_date": "2025-05-23",
+    "name": "ECI Chalet Day School"
+  }
+},
+{
+  "type": "node",
+  "id": 12857563405,
+  "lat": 31.0982543,
+  "lon": 77.1762768,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "operator": "Nagar Nigam Shimla"
+  }
+},
+{
+  "type": "node",
+  "id": 12857643050,
+  "lat": 31.1019626,
+  "lon": 77.1777275,
+  "tags": {
+    "check_date": "2025-05-23",
+    "leisure": "sports_centre"
+  }
+},
+{
+  "type": "node",
+  "id": 12857813862,
+  "lat": 31.1034904,
+  "lon": 77.1767255,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13672648378,
+  "lat": 31.1066506,
+  "lon": 77.1784959,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 13672681417,
+  "lat": 31.1041248,
+  "lon": 77.1754489,
+  "tags": {
+    "amenity": "shelter"
+  }
+},
+{
+  "type": "node",
+  "id": 13672691178,
+  "lat": 31.1040718,
+  "lon": 77.1752893,
+  "tags": {
+    "amenity": "shelter"
+  }
+},
+{
+  "type": "node",
+  "id": 13692315850,
+  "lat": 31.1059336,
+  "lon": 77.1775277,
+  "tags": {
+    "amenity": "school",
+    "name": "D.A.V. Public School, Lakkar Bazar"
+  }
+},
+{
+  "type": "way",
+  "id": 531937027,
+  "center": {
+    "lat": 31.1209785,
+    "lon": 77.1779301
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Chapslee School"
+  }
+},
+{
+  "type": "way",
+  "id": 682949082,
+  "center": {
+    "lat": 31.1054724,
+    "lon": 77.1439559
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 682949107,
+  "center": {
+    "lat": 31.1117724,
+    "lon": 77.1389764
+  },
+  "tags": {
+    "addr:city": "Shimla",
+    "addr:district": "Shimla",
+    "addr:postcode": "171005",
+    "addr:street": "Summer Hill",
+    "amenity": "college",
+    "name": "Himachal Pradesh University",
+    "name:hi": "हिमाचल प्रदेश विश्वविद्यालय",
+    "operator": "Government of Himachal Pradesh",
+    "operator:type": "government",
+    "phone": "0177 2833555",
+    "short_name": "HPU",
+    "website": "https://www.hpuniv.ac.in/",
+    "wikidata": "Q5764876",
+    "wikipedia": "en:Himachal Pradesh University"
+  }
+},
+{
+  "type": "way",
+  "id": 685690045,
+  "center": {
+    "lat": 31.0952824,
+    "lon": 77.1722817
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "ST. EDWARD'S SCHOOL"
+  }
+},
+{
+  "type": "way",
+  "id": 685690054,
+  "center": {
+    "lat": 31.0966093,
+    "lon": 77.1755663
+  },
+  "tags": {
+    "addr:full": "Shimla",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "name": "Kamla Nehru State Hospital For Mother & Child",
+    "name:etymology:wikidata": "Q3633365",
+    "operator:type": "government",
+    "pincode": "171001",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 685690929,
+  "center": {
+    "lat": 31.1020402,
+    "lon": 77.1687059
+  },
+  "tags": {
+    "alt_name": "G S S School",
+    "amenity": "school",
+    "name": "Lalpani School"
+  }
+},
+{
+  "type": "way",
+  "id": 685789336,
+  "center": {
+    "lat": 31.1085079,
+    "lon": 77.1882360
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 734241537,
+  "center": {
+    "lat": 31.1069001,
+    "lon": 77.1822984
+  },
+  "tags": {
+    "addr:district": "Shimla",
+    "addr:full": "Circular Road, Lakkar Bazar",
+    "addr:postcode": "171001",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "clinic",
+    "healthcare:speciality": "multi speciality",
+    "name": "Indira Gandhi Medical College & Hospital",
+    "name:etymology:wikidata": "Q1149",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 1096762341,
+  "center": {
+    "lat": 31.1080053,
+    "lon": 77.1791099
+  },
+  "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "name": "Auckland House School (Boys)"
+  }
+}
+
+  ]
+}

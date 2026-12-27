@@ -1,0 +1,629 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-26T05:19:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 245770206,
+  "lat": 30.4569012,
+  "lon": 78.0782906,
+  "tags": {
+    "AND_a_nosr_p": "10010095",
+    "int_name": "Mussorie",
+    "name": "Mussoorie",
+    "name:ar": "مسوري",
+    "name:en": "Mussoorie",
+    "name:fa": "موسوری",
+    "name:hi": "मसूरी",
+    "name:ja": "マスーリー",
+    "name:ml": "മസൂരി",
+    "name:ta": "முசோரி",
+    "nga:ufi": "-2105202",
+    "place": "town",
+    "population": "26609",
+    "postal_code": "248179",
+    "source": "AND;Bing, USGS, 2013-05-16;NGA",
+    "wikidata": "Q668395",
+    "wikipedia": "en:Mussoorie"
+  }
+},
+{
+  "type": "node",
+  "id": 342115694,
+  "lat": 30.4600494,
+  "lon": 78.0649368,
+  "tags": {
+    "name": "Library Bazaar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 342116211,
+  "lat": 30.4871044,
+  "lon": 78.0361160,
+  "tags": {
+    "name": "Kempty Fall",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 503411032,
+  "lat": 30.4518928,
+  "lon": 78.0790126,
+  "tags": {
+    "name": "Kincraig",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 583884416,
+  "lat": 30.4589803,
+  "lon": 78.0951087,
+  "tags": {
+    "addr:district": "Dehradun",
+    "addr:full": "Mussoorie",
+    "addr:postcode": "248179",
+    "addr:state": "Uttarakhand",
+    "amenity": "hospital",
+    "name": "Landour Community hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 1446757640,
+  "lat": 30.4698150,
+  "lon": 78.0504951,
+  "tags": {
+    "amenity": "school",
+    "name": "Tibetan Homes School"
+  }
+},
+{
+  "type": "node",
+  "id": 1447007033,
+  "lat": 30.4698658,
+  "lon": 78.0544249,
+  "tags": {
+    "addr:district": "Dehradun",
+    "addr:postcode": "248179",
+    "addr:town": "Mussoorie",
+    "amenity": "college",
+    "fax": "0135-2632350;0135-2632720",
+    "name": "Lal Bahadur Shastri National Academy of Administration",
+    "name:en": "Lal Bahadur Shastri National Academy of Administration",
+    "operator": "Department of Personnel & Training, Government of India",
+    "operator:type": "government",
+    "short_name": "LBSNAA",
+    "website": "https://www.lbsnaa.gov.in"
+  }
+},
+{
+  "type": "node",
+  "id": 1538852324,
+  "lat": 30.4595562,
+  "lon": 78.0354695,
+  "tags": {
+    "name": "Haathi Paon",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 2047659896,
+  "lat": 30.4453065,
+  "lon": 78.0893993,
+  "tags": {
+    "addr:postcode": "248179",
+    "addr:street": "Bala Hissar",
+    "amenity": "school",
+    "name": "Wynberg-Allen Senior School"
+  }
+},
+{
+  "type": "node",
+  "id": 2047660248,
+  "lat": 30.4491542,
+  "lon": 78.0892599,
+  "tags": {
+    "addr:street": "Major Hart Road",
+    "amenity": "school",
+    "name": "Wynberg-Allen Junior School"
+  }
+},
+{
+  "type": "node",
+  "id": 2054672116,
+  "lat": 30.4446525,
+  "lon": 78.0900455,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "The Rink"
+  }
+},
+{
+  "type": "node",
+  "id": 2054681813,
+  "lat": 30.4440929,
+  "lon": 78.0896968,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Activity Center",
+    "sport": "basketball"
+  }
+},
+{
+  "type": "node",
+  "id": 2054741736,
+  "lat": 30.4488078,
+  "lon": 78.0901685,
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "no",
+    "name": "Wynberg Health Center"
+  }
+},
+{
+  "type": "node",
+  "id": 4212033321,
+  "lat": 30.4577842,
+  "lon": 78.0762316,
+  "tags": {
+    "amenity": "school",
+    "name": "Mussoorie Public School"
+  }
+},
+{
+  "type": "node",
+  "id": 5933575373,
+  "lat": 30.4694579,
+  "lon": 78.0530728,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Sports Complex"
+  }
+},
+{
+  "type": "node",
+  "id": 5933575374,
+  "lat": 30.4699850,
+  "lon": 78.0522305,
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "sport": "badminton;tennis;volleyball;basketball"
+  }
+},
+{
+  "type": "node",
+  "id": 5933577656,
+  "lat": 30.4692452,
+  "lon": 78.0548645,
+  "tags": {
+    "amenity": "community_centre",
+    "name": "Sardar Patel Hall",
+    "name:etymology:wikidata": "Q9455"
+  }
+},
+{
+  "type": "node",
+  "id": 5933584727,
+  "lat": 30.4690880,
+  "lon": 78.0556584,
+  "tags": {
+    "amenity": "community_centre",
+    "name": "Sampoornanad Auditorium"
+  }
+},
+{
+  "type": "node",
+  "id": 7121752339,
+  "lat": 30.4564283,
+  "lon": 78.0809098,
+  "tags": {
+    "addr:block": "Sahaspur",
+    "addr:district": "Dehradun",
+    "addr:full": "Mussoorie, Maal Road, St. Marry Hosp. Mussoorie",
+    "addr:postcode": "248179",
+    "addr:state": "Uttarakhand",
+    "addr:subdistrict": "Dehradun",
+    "amenity": "hospital",
+    "description": "Sub-District Hospital",
+    "name": "St. Marry Hospital Mussoorie",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7876242252,
+  "lat": 30.4708876,
+  "lon": 78.0338716,
+  "tags": {
+    "name": "dhobighat",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876242255,
+  "lat": 30.4641185,
+  "lon": 78.0371869,
+  "tags": {
+    "name": "vansi estate",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876242258,
+  "lat": 30.4822654,
+  "lon": 78.0315006,
+  "tags": {
+    "name": "banglo ki kandi",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876245435,
+  "lat": 30.4549074,
+  "lon": 78.0361891,
+  "tags": {
+    "name": "snowdon",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 7876278050,
+  "lat": 30.4604564,
+  "lon": 78.0467892,
+  "tags": {
+    "name": "bluchor hill",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7876278051,
+  "lat": 30.4672072,
+  "lon": 78.0583119,
+  "tags": {
+    "name": "charlevila",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7876278052,
+  "lat": 30.4685435,
+  "lon": 78.0676031,
+  "tags": {
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876278053,
+  "lat": 30.4739853,
+  "lon": 78.0826235,
+  "tags": {
+    "name": "khattapani",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876278056,
+  "lat": 30.4801620,
+  "lon": 78.0768996,
+  "tags": {
+    "name": "tuneta",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876278057,
+  "lat": 30.4785624,
+  "lon": 78.0698025,
+  "tags": {
+    "name": "jinsi",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876278058,
+  "lat": 30.4772679,
+  "lon": 78.0602217,
+  "tags": {
+    "name": "biragaon",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876278059,
+  "lat": 30.4841100,
+  "lon": 78.0453300,
+  "tags": {
+    "name": "siyagaon",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876278060,
+  "lat": 30.4842857,
+  "lon": 78.0542457,
+  "tags": {
+    "name": "thalwalgaon",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 7876278061,
+  "lat": 30.4822839,
+  "lon": 78.0556512,
+  "tags": {
+    "name": "ghatudhar",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876278062,
+  "lat": 30.4860655,
+  "lon": 78.0597979,
+  "tags": {
+    "name": "nautha",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876278063,
+  "lat": 30.4864954,
+  "lon": 78.0679679,
+  "tags": {
+    "name": "bamangaon",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876278064,
+  "lat": 30.4888992,
+  "lon": 78.0571317,
+  "tags": {
+    "name": "nawaridhar",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876284003,
+  "lat": 30.4473187,
+  "lon": 78.0643791,
+  "tags": {
+    "name": "dhobighat",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876284004,
+  "lat": 30.4478413,
+  "lon": 78.0534249,
+  "tags": {
+    "name": "nelson point",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876284005,
+  "lat": 30.4492656,
+  "lon": 78.0491280,
+  "tags": {
+    "name": "bansigad",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876284010,
+  "lat": 30.4392160,
+  "lon": 78.0633062,
+  "tags": {
+    "name": "bhatta falls",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876284011,
+  "lat": 30.4368248,
+  "lon": 78.0797481,
+  "tags": {
+    "name": "bhatta",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7876284012,
+  "lat": 30.4432628,
+  "lon": 78.0701244,
+  "tags": {
+    "name": "kharkuli",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876284013,
+  "lat": 30.4725428,
+  "lon": 78.0538916,
+  "tags": {
+    "name": "herneidel",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7876303716,
+  "lat": 30.4816783,
+  "lon": 78.0871081,
+  "tags": {
+    "name": "kaphalta",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876326167,
+  "lat": 30.4306177,
+  "lon": 78.0961418,
+  "tags": {
+    "name": "Semwala",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7876326168,
+  "lat": 30.4400716,
+  "lon": 78.0880952,
+  "tags": {
+    "name": "barlowganj",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7876326170,
+  "lat": 30.4354835,
+  "lon": 78.0973005,
+  "tags": {
+    "name": "Khetwala",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13971703527,
+  "lat": 30.4615490,
+  "lon": 78.0593592,
+  "tags": {
+    "amenity": "fire_station",
+    "name": "Mussoorie Fire Station"
+  }
+},
+{
+  "type": "node",
+  "id": 13971871996,
+  "lat": 30.4810153,
+  "lon": 78.0361366,
+  "tags": {
+    "name": "Bungalow ki Kandli",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13973442121,
+  "lat": 30.4557233,
+  "lon": 78.0804025,
+  "tags": {
+    "name": "Picture Palace",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13977198451,
+  "lat": 30.4697460,
+  "lon": 78.0515246,
+  "tags": {
+    "name": "Happy Valley",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1533381627,
+  "center": {
+    "lat": 30.4515467,
+    "lon": 78.0787592
+  },
+  "tags": {
+    "amenity": "college",
+    "isced:level": "5",
+    "name": "Municipal Post Graduate College"
+  }
+},
+{
+  "type": "way",
+  "id": 1533829781,
+  "center": {
+    "lat": 30.4767421,
+    "lon": 78.0477882
+  },
+  "tags": {
+    "amenity": "college",
+    "isced:level": "7",
+    "name": "Lal Bahadur Shastri National Academy of Administration",
+    "operator:type": "public",
+    "short_name": "LBSNAA",
+    "wikidata": "Q6480021",
+    "wikipedia": "en:Lal Bahadur Shastri National Academy of Administration"
+  }
+},
+{
+  "type": "way",
+  "id": 1533841813,
+  "center": {
+    "lat": 30.4720723,
+    "lon": 78.0508732
+  },
+  "tags": {
+    "addr:housename": "Sambhota Tibetan School, Mussoorie",
+    "addr:place": "Happy Valley",
+    "amenity": "school",
+    "designation": "The First Tibetan School established by Tibetan Government-in-Exile",
+    "email": "stsmussoorie@sambhota.org",
+    "isced:level": "1;2;3",
+    "mobile": "+91 94596 44595",
+    "name": "Sambhota Tibetan School, Mussoorie",
+    "old_name": "Central School for Tibetans, Mussoorie",
+    "operator:type": "religious",
+    "website": "https://sambhota.org/sts-mussoorie/"
+  }
+},
+{
+  "type": "way",
+  "id": 1533846730,
+  "center": {
+    "lat": 30.4737645,
+    "lon": 78.0483191
+  },
+  "tags": {
+    "amenity": "shelter",
+    "name": "Rukman Mahal",
+    "shelter_type": "gazebo"
+  }
+}
+
+  ]
+}

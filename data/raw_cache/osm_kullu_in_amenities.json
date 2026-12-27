@@ -1,0 +1,808 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-26T05:27:24Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 287468687,
+  "lat": 31.9578974,
+  "lon": 77.1089232,
+  "tags": {
+    "capital": "5",
+    "name": "Kullu",
+    "name:en": "Kullu",
+    "name:he": "קולו",
+    "name:hi": "कुल्लू",
+    "name:kn": "ಕುಲ್ಲು",
+    "name:ur": "کُلّو",
+    "name:zh": "古卢",
+    "place": "town",
+    "population": "18000",
+    "postal_code": "175100",
+    "wikidata": "Q83442",
+    "wikipedia": "en:Kullu"
+  }
+},
+{
+  "type": "node",
+  "id": 561104473,
+  "lat": 31.9611252,
+  "lon": 77.0875549,
+  "tags": {
+    "name": "Badhai",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2386651044,
+  "lat": 31.9613933,
+  "lon": 77.1118497,
+  "tags": {
+    "name": "Sarwari Bazaar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3042778856,
+  "lat": 31.9443352,
+  "lon": 77.1093860,
+  "tags": {
+    "addr:district": "Kullu",
+    "addr:full": "Shashtri Nager",
+    "addr:postcode": "175101",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "healthcare:speciality": "Medicine; Paediatrics; Gynaecology and Obstetrics; Surgery; Orthopaedics; Dental; CT-Scan; Radiology; ENT; MRI and Routine Lab Tests",
+    "name": "Kullu Valley Hospital, Kullu",
+    "operator:type": "private",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 3543021714,
+  "lat": 31.9588871,
+  "lon": 77.1089730,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Thakur Healthcare Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 3546955594,
+  "lat": 31.9744508,
+  "lon": 77.1098873,
+  "tags": {
+    "name": "Bhaikhli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3547032582,
+  "lat": 31.9664094,
+  "lon": 77.1319993,
+  "tags": {
+    "name": "Chanogi",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 3549074659,
+  "lat": 31.9438591,
+  "lon": 77.1101270,
+  "tags": {
+    "name": "Shastri Nagar",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3549074660,
+  "lat": 31.9439827,
+  "lon": 77.1102520,
+  "tags": {
+    "amenity": "clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 5059830724,
+  "lat": 31.9535458,
+  "lon": 77.1110358,
+  "tags": {
+    "addr:district": "Kullu",
+    "addr:full": "Lanka Bekar Road, Dhalpur, Kullu",
+    "addr:postcode": "175101",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "name": "City Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 5819654506,
+  "lat": 31.9338081,
+  "lon": 77.1151614,
+  "tags": {
+    "name": "Badah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5819654507,
+  "lat": 31.9521987,
+  "lon": 77.1091747,
+  "tags": {
+    "name": "Gandhi Nagar",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5819654541,
+  "lat": 31.9565682,
+  "lon": 77.1085417,
+  "tags": {
+    "name": "Dhalpur",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5819654542,
+  "lat": 31.9663529,
+  "lon": 77.1105001,
+  "tags": {
+    "name": "Akhara",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5819654551,
+  "lat": 31.9642598,
+  "lon": 77.1151829,
+  "tags": {
+    "name": "Akhara Bazaar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5819654552,
+  "lat": 31.9639503,
+  "lon": 77.1101403,
+  "tags": {
+    "name": "Sultanpur",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 6665742450,
+  "lat": 31.9442626,
+  "lon": 77.1004246,
+  "tags": {
+    "name": "Peej",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 7007294561,
+  "lat": 31.9385620,
+  "lon": 77.1111971,
+  "tags": {
+    "addr:district": "Kullu",
+    "addr:full": "Dhalpur",
+    "addr:postcode": "175101",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "name": "Beas Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7642218098,
+  "lat": 31.9550512,
+  "lon": 77.1119210,
+  "tags": {
+    "addr:district": "Kullu",
+    "addr:full": "Dhalpur, Kullu",
+    "addr:postcode": "175101",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "name": "Kullu Valley Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7642218101,
+  "lat": 31.9451290,
+  "lon": 77.1098080,
+  "tags": {
+    "addr:district": "Kullu",
+    "addr:full": "Shastri Nagar, Kullu",
+    "addr:postcode": "175101",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "clinic",
+    "name": "Laxmi Eye Centre",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7642218116,
+  "lat": 31.9542680,
+  "lon": 77.1113120,
+  "tags": {
+    "addr:district": "Kullu",
+    "addr:full": "Dhalpur, Kullu",
+    "addr:postcode": "175101",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "name": "Bhanoo Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7642218119,
+  "lat": 31.9541068,
+  "lon": 77.1113176,
+  "tags": {
+    "addr:district": "Kullu",
+    "addr:full": "Lanka Bekar, Dhalpur, Kullu",
+    "addr:postcode": "175101",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "name": "Rotary Eye Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7642218134,
+  "lat": 31.9562750,
+  "lon": 77.1128802,
+  "tags": {
+    "addr:district": "Kullu",
+    "addr:full": "Dhalpur, Kullu",
+    "addr:postcode": "175101",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "name": "Hari Har Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7642218150,
+  "lat": 31.9534640,
+  "lon": 77.1097050,
+  "tags": {
+    "addr:district": "Kullu",
+    "addr:full": "Kullu - Ramshila Road, Beasa Mod, Akhara",
+    "addr:postcode": "175101",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "clinic",
+    "name": "Mahajan Ayurvedic Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 9215555292,
+  "lat": 31.9709703,
+  "lon": 77.0786235,
+  "tags": {
+    "name": "Bhaltha",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9689266286,
+  "lat": 31.9780546,
+  "lon": 77.0914528,
+  "tags": {
+    "name": "Bastori",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9689318974,
+  "lat": 31.9840627,
+  "lon": 77.0915145,
+  "tags": {
+    "name": "Nathan",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10666246547,
+  "lat": 31.9371588,
+  "lon": 77.0843911,
+  "tags": {
+    "name": "Bhedhar",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10666246548,
+  "lat": 31.9444059,
+  "lon": 77.0858717,
+  "tags": {
+    "name": "Shilabai",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10666246549,
+  "lat": 31.9436594,
+  "lon": 77.0957422,
+  "tags": {
+    "name": "Shakohar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10666246550,
+  "lat": 31.9512337,
+  "lon": 77.0951736,
+  "tags": {
+    "name": "Bain",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10666246551,
+  "lat": 31.9503280,
+  "lon": 77.0847618,
+  "tags": {
+    "name": "Bagan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10668602134,
+  "lat": 31.9838909,
+  "lon": 77.0782113,
+  "tags": {
+    "name": "Saurli",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10668602135,
+  "lat": 31.9795773,
+  "lon": 77.0848202,
+  "tags": {
+    "name": "Khalara",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10668602136,
+  "lat": 31.9684739,
+  "lon": 77.0810437,
+  "tags": {
+    "name": "Chhurla",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10668602137,
+  "lat": 31.9638411,
+  "lon": 77.0760226,
+  "tags": {
+    "name": "Suman",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10668602139,
+  "lat": 31.9865663,
+  "lon": 77.1217060,
+  "tags": {
+    "name": "Kangti",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10668602140,
+  "lat": 31.9845279,
+  "lon": 77.1149468,
+  "tags": {
+    "name": "Katahar",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10668602141,
+  "lat": 31.9789585,
+  "lon": 77.1085310,
+  "tags": {
+    "name": "Balohni",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10668602142,
+  "lat": 31.9772112,
+  "lon": 77.1040678,
+  "tags": {
+    "name": "Gharmot",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10668602143,
+  "lat": 31.9793953,
+  "lon": 77.1032095,
+  "tags": {
+    "name": "Sari",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669142788,
+  "lat": 31.9276166,
+  "lon": 77.1134190,
+  "tags": {
+    "name": "Kramag",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10669142793,
+  "lat": 31.9290297,
+  "lon": 77.1055775,
+  "tags": {
+    "name": "Ghungra",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669142794,
+  "lat": 31.9361632,
+  "lon": 77.1025563,
+  "tags": {
+    "name": "Shakohar",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669142795,
+  "lat": 31.9656177,
+  "lon": 77.1061986,
+  "tags": {
+    "name": "Sarwari",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717233,
+  "lat": 31.9559624,
+  "lon": 77.1185962,
+  "tags": {
+    "name": "Paurushar",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717234,
+  "lat": 31.9395348,
+  "lon": 77.1219141,
+  "tags": {
+    "name": "Trambli",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717235,
+  "lat": 31.9351952,
+  "lon": 77.1228547,
+  "tags": {
+    "name": "Talogi",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717236,
+  "lat": 31.9334390,
+  "lon": 77.1335437,
+  "tags": {
+    "name": "Tharku",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717237,
+  "lat": 31.9398251,
+  "lon": 77.1310639,
+  "tags": {
+    "name": "Joral",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717238,
+  "lat": 31.9383592,
+  "lon": 77.1361775,
+  "tags": {
+    "name": "Chansari",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717239,
+  "lat": 31.9410442,
+  "lon": 77.1374773,
+  "tags": {
+    "name": "Dharth",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717240,
+  "lat": 31.9435694,
+  "lon": 77.1418213,
+  "tags": {
+    "name": "Goba",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717241,
+  "lat": 31.9469073,
+  "lon": 77.1398888,
+  "tags": {
+    "name": "Dol",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717242,
+  "lat": 31.9417118,
+  "lon": 77.1285840,
+  "tags": {
+    "name": "Siyogi",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717243,
+  "lat": 31.9448465,
+  "lon": 77.1204946,
+  "tags": {
+    "name": "Bari",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717244,
+  "lat": 31.9479957,
+  "lon": 77.1242400,
+  "tags": {
+    "name": "Kinja",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717245,
+  "lat": 31.9498967,
+  "lon": 77.1368787,
+  "tags": {
+    "name": "Haleni",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717246,
+  "lat": 31.9538583,
+  "lon": 77.1352540,
+  "tags": {
+    "name": "Bandal",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717247,
+  "lat": 31.9580374,
+  "lon": 77.1287551,
+  "tags": {
+    "name": "Puid",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717248,
+  "lat": 31.9595319,
+  "lon": 77.1190066,
+  "tags": {
+    "name": "Angudobhi",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717249,
+  "lat": 31.9624919,
+  "lon": 77.1241887,
+  "tags": {
+    "name": "Dobhi",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717250,
+  "lat": 31.9767248,
+  "lon": 77.1286182,
+  "tags": {
+    "name": "Jagot",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717251,
+  "lat": 31.9722709,
+  "lon": 77.1335951,
+  "tags": {
+    "name": "Jalwai",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717252,
+  "lat": 31.9638703,
+  "lon": 77.1438565,
+  "tags": {
+    "name": "Rogi",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717253,
+  "lat": 31.9651762,
+  "lon": 77.1383153,
+  "tags": {
+    "name": "Dainidhar",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717259,
+  "lat": 31.9794667,
+  "lon": 77.1395105,
+  "tags": {
+    "name": "Garahan",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10669717260,
+  "lat": 31.9808694,
+  "lon": 77.1351282,
+  "tags": {
+    "name": "Dhamana",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13808341354,
+  "lat": 31.9526514,
+  "lon": 77.0752407,
+  "tags": {
+    "name": "Bhumteer",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 305891434,
+  "center": {
+    "lat": 31.9567867,
+    "lon": 77.1118449
+  },
+  "tags": {
+    "addr:block": "Jari",
+    "addr:district": "Kullu",
+    "addr:full": "Dhalpur Ground, Kullu",
+    "addr:postcode": "175101",
+    "addr:state": "Himachal Pradesh",
+    "amenity": "hospital",
+    "contact:phone": "1902223077",
+    "description": "Regional Hospital",
+    "name": "Regional Hospital, Kullu",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 420326139,
+  "center": {
+    "lat": 31.9557891,
+    "lon": 77.1094510
+  },
+  "tags": {
+    "addr:city": "Kullu",
+    "addr:postcode": "175101",
+    "addr:street": "Dhalpur",
+    "amenity": "community_centre",
+    "building": "yes",
+    "name": "Lal Chand Prarthi Kala Kendra",
+    "operator": "MC Kullu"
+  }
+},
+{
+  "type": "way",
+  "id": 615429897,
+  "center": {
+    "lat": 31.9538577,
+    "lon": 77.1120930
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government Degree College - Kullu"
+  }
+}
+
+  ]
+}

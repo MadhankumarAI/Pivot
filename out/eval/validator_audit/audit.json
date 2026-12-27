@@ -1,0 +1,300 @@
+{
+  "n_worlds": 40,
+  "seed": 2024,
+  "mutation": {
+    "control": {
+      "valid_plans": 280,
+      "accepted": 280,
+      "false_reject_rate": 0.0
+    },
+    "by_mutation": {
+      "unknown zone id": {
+        "n": 229,
+        "caught_by_schema": 0,
+        "named_right_code": 229,
+        "caught_any_error": 229,
+        "recall_named": 1.0
+      },
+      "unknown shelter id": {
+        "n": 229,
+        "caught_by_schema": 0,
+        "named_right_code": 229,
+        "caught_any_error": 229,
+        "recall_named": 1.0
+      },
+      "unknown road id in route": {
+        "n": 229,
+        "caught_by_schema": 0,
+        "named_right_code": 229,
+        "caught_any_error": 229,
+        "recall_named": 1.0
+      },
+      "unknown resource id": {
+        "n": 40,
+        "caught_by_schema": 0,
+        "named_right_code": 40,
+        "caught_any_error": 40,
+        "recall_named": 1.0
+      },
+      "unknown zone in alert": {
+        "n": 221,
+        "caught_by_schema": 0,
+        "named_right_code": 221,
+        "caught_any_error": 221,
+        "recall_named": 1.0
+      },
+      "resource overbooked": {
+        "n": 40,
+        "caught_by_schema": 0,
+        "named_right_code": 40,
+        "caught_any_error": 40,
+        "recall_named": 1.0
+      },
+      "shelter over capacity": {
+        "n": 50,
+        "caught_by_schema": 0,
+        "named_right_code": 50,
+        "caught_any_error": 50,
+        "recall_named": 1.0
+      },
+      "shelter closed or full": {
+        "n": 229,
+        "caught_by_schema": 0,
+        "named_right_code": 229,
+        "caught_any_error": 229,
+        "recall_named": 1.0
+      },
+      "road blocked on route": {
+        "n": 204,
+        "caught_by_schema": 0,
+        "named_right_code": 204,
+        "caught_any_error": 204,
+        "recall_named": 1.0
+      },
+      "route has a gap": {
+        "n": 219,
+        "caught_by_schema": 0,
+        "named_right_code": 219,
+        "caught_any_error": 219,
+        "recall_named": 1.0
+      },
+      "route ends at wrong zone": {
+        "n": 214,
+        "caught_by_schema": 0,
+        "named_right_code": 214,
+        "caught_any_error": 214,
+        "recall_named": 1.0
+      },
+      "zone evacuated twice": {
+        "n": 229,
+        "caught_by_schema": 0,
+        "named_right_code": 229,
+        "caught_any_error": 229,
+        "recall_named": 1.0
+      },
+      "contradictory road rules": {
+        "n": 280,
+        "caught_by_schema": 0,
+        "named_right_code": 280,
+        "caught_any_error": 280,
+        "recall_named": 1.0
+      },
+      "plan closes its own route": {
+        "n": 229,
+        "caught_by_schema": 0,
+        "named_right_code": 229,
+        "caught_any_error": 229,
+        "recall_named": 1.0
+      },
+      "false assumption": {
+        "n": 280,
+        "caught_by_schema": 0,
+        "named_right_code": 280,
+        "caught_any_error": 280,
+        "recall_named": 1.0
+      },
+      "assumption about unknown entity": {
+        "n": 280,
+        "caught_by_schema": 0,
+        "named_right_code": 280,
+        "caught_any_error": 280,
+        "recall_named": 1.0
+      },
+      "stale world hash": {
+        "n": 280,
+        "caught_by_schema": 0,
+        "named_right_code": 280,
+        "caught_any_error": 280,
+        "recall_named": 1.0
+      }
+    },
+    "total_mutants": 3482,
+    "total_caught_with_right_code": 3482,
+    "total_missed": 0,
+    "examples_of_misses": []
+  },
+  "fuzz": {
+    "plans_compared": 3000,
+    "identical_verdict_and_codes": 2999,
+    "agreement": 0.9997,
+    "same_accept_reject": 3000,
+    "verdict_agreement": 1.0,
+    "share_of_plans_that_pass": 0.2037,
+    "disagreements": [
+      {
+        "production": [
+          "conflicting_actions",
+          "route_blocked",
+          "route_discontinuous",
+          "shelter_capacity_exceeded",
+          "unknown_entity"
+        ],
+        "reference": [
+          "conflicting_actions",
+          "route_blocked",
+          "route_discontinuous",
+          "unknown_entity"
+        ],
+        "plan": [
+          {
+            "action_id": "X0",
+            "start_min": 24,
+            "type": "evacuate_zone",
+            "zone_id": "Z01",
+            "shelter_id": "S01",
+            "route_road_ids": [
+              "R999",
+              "R04",
+              "R16",
+              "R14"
+            ]
+          },
+          {
+            "action_id": "X1",
+            "start_min": 237,
+            "type": "evacuate_zone",
+            "zone_id": "Z16",
+            "shelter_id": "S999",
+            "route_road_ids": [
+              "R09",
+              "R25",
+              "R00"
+            ]
+          },
+          {
+            "action_id": "X2",
+            "start_min": 262,
+            "type": "open_shelter",
+            "shelter_id": "S03"
+          },
+          {
+            "action_id": "X3",
+            "start_min": 228,
+            "type": "evacuate_zone",
+            "zone_id": "Z16",
+            "shelter_id": "S01",
+            "route_road_ids": [
+              "R999",
+              "R15",
+              "R15",
+              "R23"
+            ]
+          },
+          {
+            "action_id": "X4",
+            "start_min": 120,
+            "type": "evacuate_zone",
+            "zone_id": "Z05",
+            "shelter_id": "S00",
+            "route_road_ids": [
+              "R24",
+              "R21"
+            ]
+          },
+          {
+            "action_id": "X5",
+            "start_min": 211,
+            "type": "set_road_rule",
+            "road_id": "R08",
+            "rule": "contraflow",
+            "end_min": null
+          }
+        ],
+        "world": "grid_town:200421"
+      }
+    ]
+  },
+  "vs_simulator": {
+    "plans_simulated": 749,
+    "capacity": {
+      "flagged_by_validator": 50,
+      "sim_overflow_when_flagged": 0.7,
+      "not_flagged": 699,
+      "sim_overflow_when_not_flagged": 0.0
+    },
+    "route": {
+      "flagged_by_validator": 457,
+      "mean_score_when_flagged": 0.4244,
+      "not_flagged": 292,
+      "mean_score_when_not_flagged": 0.4602
+    },
+    "valid_vs_invalid": {
+      "valid": 280,
+      "mean_score_valid": 0.4536,
+      "invalid": 469,
+      "mean_score_invalid": 0.4292
+    }
+  },
+  "sensitivity": {
+    "unknown_entity": {
+      "mutation_misses": 160,
+      "fuzz_disagreements": 54,
+      "noticed": true
+    },
+    "resource_overbooked": {
+      "mutation_misses": 6,
+      "fuzz_disagreements": 5,
+      "noticed": true
+    },
+    "shelter_capacity_exceeded": {
+      "mutation_misses": 8,
+      "fuzz_disagreements": 27,
+      "noticed": true
+    },
+    "shelter_unavailable": {
+      "mutation_misses": 29,
+      "fuzz_disagreements": 13,
+      "noticed": true
+    },
+    "route_blocked": {
+      "mutation_misses": 21,
+      "fuzz_disagreements": 4,
+      "noticed": true
+    },
+    "route_closed_by_plan": {
+      "mutation_misses": 29,
+      "fuzz_disagreements": 11,
+      "noticed": true
+    },
+    "route_discontinuous": {
+      "mutation_misses": 55,
+      "fuzz_disagreements": 55,
+      "noticed": true
+    },
+    "conflicting_actions": {
+      "mutation_misses": 65,
+      "fuzz_disagreements": 27,
+      "noticed": true
+    },
+    "assumption_violated": {
+      "mutation_misses": 36,
+      "fuzz_disagreements": 7,
+      "noticed": true
+    },
+    "stale_world_state": {
+      "mutation_misses": 36,
+      "fuzz_disagreements": 0,
+      "noticed": true
+    }
+  }
+}

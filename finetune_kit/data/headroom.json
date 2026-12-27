@@ -1,0 +1,59 @@
+{
+  "n": 300,
+  "method": "baseline chosen on separate draws; label vs baseline compared on fresh draws",
+  "by_variant": {
+    "A": {
+      "mean": 0.0355,
+      "ci95": [
+        0.0253,
+        0.0463
+      ],
+      "share_better": 0.483,
+      "share_worse": 0.11
+    },
+    "B": {
+      "mean": 0.0417,
+      "ci95": [
+        0.0318,
+        0.0521
+      ],
+      "share_better": 0.487,
+      "share_worse": 0.087
+    },
+    "C": {
+      "mean": 0.0486,
+      "ci95": [
+        0.0352,
+        0.0617
+      ],
+      "share_better": 0.467,
+      "share_worse": 0.093
+    }
+  },
+  "by_group": {
+    "real towns": {
+      "n": 117,
+      "mean_AB": 0.0465
+    },
+    "synthetic": {
+      "n": 183,
+      "mean_AB": 0.0336
+    },
+    "tier trivial": {
+      "n": 19,
+      "mean_AB": 0.0028
+    },
+    "tier moderate": {
+      "n": 96,
+      "mean_AB": 0.016
+    },
+    "tier serious": {
+      "n": 105,
+      "mean_AB": 0.0422
+    },
+    "tier severe": {
+      "n": 80,
+      "mean_AB": 0.0695
+    }
+  }
+}

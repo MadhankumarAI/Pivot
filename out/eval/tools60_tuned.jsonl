@@ -1,0 +1,60 @@
+{"id": "tools-test-0", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-1", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-2", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-3", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-4", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-5", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-6", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-7", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-8", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-9", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-10", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-11", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-12", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_shelter_status\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-13", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-14", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-15", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-16", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_shelter_status\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-17", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-18", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_shelter_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-19", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_shelter_status\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-20", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-21", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_shelter_status\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-22", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_shelter_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-23", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-24", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-25", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-26", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-27", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-28", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-29", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-30", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-31", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-32", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_shelter_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-33", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_shelter_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-34", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-35", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-36", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-37", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-38", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-39", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-40", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-41", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-42", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-43", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-44", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-45", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_shelter_status\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-46", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-47", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-48", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-49", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_shelter_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-50", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-51", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-52", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-53", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_shelter_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-54", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-55", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-56", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_fire_forecast\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-57", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_road_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-58", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_shelter_status\", \"arguments\": {}}\n</tool_call>"}
+{"id": "tools-test-59", "task": "tools", "completion": "<tool_call>\n{\"name\": \"get_shelter_status\", \"arguments\": {}}\n</tool_call>"}

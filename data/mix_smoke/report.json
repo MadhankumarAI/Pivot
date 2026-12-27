@@ -1,0 +1,97 @@
+{
+  "rows": {
+    "sft_train.jsonl": 120,
+    "sft_dev.jsonl": 20,
+    "dpo_train.jsonl": 85,
+    "rl_train.jsonl": 102,
+    "eval_test.jsonl": 17,
+    "eval_ood.jsonl": 17
+  },
+  "per_task": {
+    "plan": {
+      "rows": {
+        "train": 48,
+        "dev": 8,
+        "test": 8,
+        "ood": 8
+      },
+      "tokens": {
+        "mean": 872.1,
+        "p95": 1186.8,
+        "max": 1708
+      }
+    },
+    "replan": {
+      "rows": {
+        "train": 24,
+        "dev": 4,
+        "test": 4,
+        "ood": 4
+      },
+      "tokens": {
+        "mean": 1302.8,
+        "p95": 1699.1,
+        "max": 1953
+      }
+    },
+    "hedge": {
+      "rows": {
+        "train": 18,
+        "dev": 3,
+        "test": 3,
+        "ood": 3
+      },
+      "tokens": {
+        "mean": 1386.7,
+        "p95": 1930.7,
+        "max": 2071
+      }
+    },
+    "tools": {
+      "rows": {
+        "train": 18,
+        "dev": 3,
+        "test": 3,
+        "ood": 3
+      },
+      "tokens": {
+        "mean": 1536.3,
+        "p95": 2287.4,
+        "max": 2375
+      }
+    },
+    "scenario": {
+      "rows": {
+        "train": 12,
+        "dev": 2,
+        "test": 2,
+        "ood": 2
+      },
+      "tokens": {
+        "mean": 227.2,
+        "p95": 236.4,
+        "max": 237
+      }
+    }
+  },
+  "sft_train_total_tokens": 128470,
+  "token_counter": "estimate(chars/2.8)",
+  "token_budget": 4096,
+  "dropped_over_budget": {},
+  "scenarios_without_example": {
+    "replan": 2,
+    "hedge": 1
+  },
+  "build_errors": {},
+  "replan_keep_share": 0.2916666666666667,
+  "tool_calls_per_example": {
+    "0": 6,
+    "1": 9,
+    "2": 3
+  },
+  "notes": [
+    "Labels are simulator-scored heuristics + search (+ imported teacher plans if provided); headroom beyond them needs teacher plans.",
+    "Replan worlds do not advance time: the fire does not progress between the original plan and the delta.",
+    "Decision points inside a plan (do X if Y confirmed by minute T) are not in the schema yet; hedged plans stage uncertain actions later instead."
+  ]
+}

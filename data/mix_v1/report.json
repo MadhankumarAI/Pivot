@@ -1,0 +1,103 @@
+{
+  "rows": {
+    "sft_train.jsonl": 7000,
+    "sft_dev.jsonl": 500,
+    "dpo_train.jsonl": 4979,
+    "rl_train.jsonl": 7000,
+    "eval_test.jsonl": 400,
+    "eval_ood.jsonl": 400
+  },
+  "per_task": {
+    "plan": {
+      "rows": {
+        "train": 2800,
+        "dev": 200,
+        "test": 160,
+        "ood": 160
+      },
+      "tokens": {
+        "mean": 1233.1,
+        "p95": 1766.1,
+        "max": 2751
+      }
+    },
+    "replan": {
+      "rows": {
+        "train": 1400,
+        "dev": 100,
+        "test": 80,
+        "ood": 80
+      },
+      "tokens": {
+        "mean": 1612.5,
+        "p95": 2513.1,
+        "max": 3946
+      }
+    },
+    "hedge": {
+      "rows": {
+        "train": 1050,
+        "dev": 75,
+        "test": 60,
+        "ood": 60
+      },
+      "tokens": {
+        "mean": 1611.2,
+        "p95": 2339.6,
+        "max": 3323
+      }
+    },
+    "tools": {
+      "rows": {
+        "train": 1050,
+        "dev": 75,
+        "test": 60,
+        "ood": 60
+      },
+      "tokens": {
+        "mean": 1761.2,
+        "p95": 2514.0,
+        "max": 3400
+      }
+    },
+    "scenario": {
+      "rows": {
+        "train": 700,
+        "dev": 50,
+        "test": 40,
+        "ood": 40
+      },
+      "tokens": {
+        "mean": 173.2,
+        "p95": 182.0,
+        "max": 186
+      }
+    }
+  },
+  "sft_train_total_tokens": 9372513,
+  "token_counter": "Qwen/Qwen3-8B",
+  "token_budget": 4096,
+  "dropped_over_budget": {
+    "replan": 1
+  },
+  "scenarios_without_example": {
+    "replan": 40,
+    "hedge": 59
+  },
+  "build_errors": {
+    "replan: ValidationError: 1 validation error for WeatherObservation\nwind_dir_deg\n  Input should be less than 360 [type=less_than, input_value=360.0, input_type=float]\n    For further information visit https://": 3
+  },
+  "replan_keep_share": 0.35928571428571426,
+  "tool_calls_per_example": {
+    "0": 364,
+    "1": 467,
+    "2": 166,
+    "3": 49,
+    "4": 4
+  },
+  "notes": [
+    "Labels are simulator-scored heuristics + search (+ imported teacher plans if provided); headroom beyond them needs teacher plans.",
+    "Replan worlds do not advance time: the fire does not progress between the original plan and the delta.",
+    "Decision points inside a plan (do X if Y confirmed by minute T) are not in the schema yet; hedged plans stage uncertain actions later instead."
+  ]
+}

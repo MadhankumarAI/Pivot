@@ -1,0 +1,330 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-26T04:52:58Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 141030071,
+  "lat": 39.7851615,
+  "lon": -121.6199735,
+  "tags": {
+    "ele": "335",
+    "gnis:feature_id": "1659140",
+    "name": "Mineral Slide",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 141039067,
+  "lat": 39.7876615,
+  "lon": -121.6552523,
+  "tags": {
+    "ele": "201",
+    "gnis:feature_id": "1658249",
+    "name": "Centerville",
+    "place": "hamlet",
+    "wikidata": "Q3476103"
+  }
+},
+{
+  "type": "node",
+  "id": 141046428,
+  "lat": 39.7596061,
+  "lon": -121.6219177,
+  "tags": {
+    "ele": "542",
+    "gnis:feature_id": "277573",
+    "name": "Paradise",
+    "name:zh-Hans": "天堂镇",
+    "place": "town",
+    "population": "4764",
+    "population:date": "2020",
+    "source:population": "US Census",
+    "wikidata": "Q387183"
+  }
+},
+{
+  "type": "node",
+  "id": 358802764,
+  "lat": 39.7757171,
+  "lon": -121.5808056,
+  "tags": {
+    "addr:city": "Paradise",
+    "addr:housenumber": "6593",
+    "addr:postcode": "95969",
+    "addr:state": "CA",
+    "addr:street": "Pentz Road",
+    "amenity": "school",
+    "ele": "636",
+    "gnis:feature_id": "276519",
+    "name": "Ponderosa Elementary School"
+  }
+},
+{
+  "type": "node",
+  "id": 358815898,
+  "lat": 39.7551617,
+  "lon": -121.6069172,
+  "tags": {
+    "amenity": "school",
+    "ele": "549",
+    "gnis:feature_id": "1666436",
+    "name": "Paradise Christian School"
+  }
+},
+{
+  "type": "node",
+  "id": 358824446,
+  "lat": 39.7509368,
+  "lon": -121.6133088,
+  "tags": {
+    "addr:city": "Paradise",
+    "addr:housenumber": "5657",
+    "addr:postcode": "95969",
+    "addr:state": "CA",
+    "addr:street": "Recreation Drive",
+    "amenity": "school",
+    "ele": "537",
+    "gnis:feature_id": "1723883",
+    "name": "Paradise Junior High School",
+    "phone": "+1-530-872-6465"
+  }
+},
+{
+  "type": "node",
+  "id": 12366267632,
+  "lat": 39.7620939,
+  "lon": -121.6118840,
+  "tags": {
+    "addr:city": "Paradise",
+    "addr:housenumber": "5944",
+    "addr:postcode": "95969",
+    "addr:state": "CA",
+    "addr:street": "Maxwell Drive",
+    "amenity": "school",
+    "name": "Ridgeview High School",
+    "phone": "+1-530-872-6422"
+  }
+},
+{
+  "type": "node",
+  "id": 12988070213,
+  "lat": 39.7856006,
+  "lon": -121.5903595,
+  "tags": {
+    "addr:city": "Paradise",
+    "addr:housenumber": "1464",
+    "addr:postcode": "95969",
+    "addr:state": "CA",
+    "addr:street": "Forest Service Road",
+    "amenity": "fire_station",
+    "name": "Paradise Station 35"
+  }
+},
+{
+  "type": "node",
+  "id": 14298290313,
+  "lat": 39.7493213,
+  "lon": -121.6144669,
+  "tags": {
+    "amenity": "shelter",
+    "shelter_type": "picnic_shelter"
+  }
+},
+{
+  "type": "way",
+  "id": 577807430,
+  "center": {
+    "lat": 39.7574170,
+    "lon": -121.5703270
+  },
+  "tags": {
+    "addr:city": "Paradise",
+    "addr:housenumber": "5974",
+    "addr:postcode": "95969",
+    "addr:state": "CA",
+    "addr:street": "Pentz Road",
+    "amenity": "hospital",
+    "beds": "100",
+    "gnis:feature_id": "1723854",
+    "healthcare": "hospital",
+    "name": "Adventist Health Feather River",
+    "old_name": "Feather River Hospital",
+    "opening_hours": "24/7",
+    "operator": "Adventist Health",
+    "operator:type": "private",
+    "operator:wikidata": "Q4686452",
+    "phone": "+1 530 877 9361",
+    "short_name": "AHFR",
+    "website": "https://www.adventisthealth.org/feather-river/",
+    "wikidata": "Q5439589",
+    "wikipedia": "en:Adventist Health Feather River"
+  }
+},
+{
+  "type": "way",
+  "id": 601858970,
+  "center": {
+    "lat": 39.7492740,
+    "lon": -121.6129512
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Paradise Recreation District and Park District Swimming Pool",
+    "phone": "+1-530-872-6393",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 601865425,
+  "center": {
+    "lat": 39.7531858,
+    "lon": -121.6235540
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "gazebo",
+    "shelter_type": "gazebo"
+  }
+},
+{
+  "type": "way",
+  "id": 602152529,
+  "center": {
+    "lat": 39.7509386,
+    "lon": -121.6137132
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Paradise Intermediate School"
+  }
+},
+{
+  "type": "way",
+  "id": 604082364,
+  "center": {
+    "lat": 39.7538080,
+    "lon": -121.6246097
+  },
+  "tags": {
+    "addr:city": "Paradise",
+    "addr:housenumber": "767",
+    "addr:postcode": "95969",
+    "addr:state": "CA",
+    "addr:street": "Birch Street",
+    "amenity": "fire_station",
+    "building": "yes",
+    "name": "Paradise Fire Station #81"
+  }
+},
+{
+  "type": "way",
+  "id": 1150312178,
+  "center": {
+    "lat": 39.7617869,
+    "lon": -121.6152395
+  },
+  "tags": {
+    "addr:city": "Paradise",
+    "addr:housenumber": "5911",
+    "addr:postcode": "95969",
+    "addr:state": "CA",
+    "addr:street": "Maxwell Drive",
+    "amenity": "school",
+    "ele": "569",
+    "gnis:feature_id": "1723884",
+    "mascot": "Bobcats",
+    "name": "Paradise High School",
+    "phone": "+1-530-872-6425",
+    "wikidata": "Q85792140"
+  }
+},
+{
+  "type": "way",
+  "id": 1336686583,
+  "center": {
+    "lat": 39.7487908,
+    "lon": -121.5940019
+  },
+  "tags": {
+    "addr:city": "Paradise",
+    "addr:housenumber": "5545",
+    "addr:postcode": "95969",
+    "addr:state": "CA",
+    "addr:street": "S Libby St",
+    "amenity": "fire_station",
+    "building": "fire_station",
+    "name": "Paradise Fire Department #82"
+  }
+},
+{
+  "type": "way",
+  "id": 1336992244,
+  "center": {
+    "lat": 39.7464531,
+    "lon": -121.6406760
+  },
+  "tags": {
+    "addr:city": "Paradise",
+    "addr:housenumber": "5125",
+    "addr:postcode": "95969",
+    "addr:state": "CA",
+    "addr:street": "Skyway",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "healthcare:speciality": "urgent_care;specialty_care;primary_care;paediatrics;psychiatry;dentistry;imaging;laboratory;women's_health;dermatology",
+    "name": "Adventist Health"
+  }
+},
+{
+  "type": "way",
+  "id": 1336992250,
+  "center": {
+    "lat": 39.7464445,
+    "lon": -121.6385498
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1445924411,
+  "center": {
+    "lat": 39.7536481,
+    "lon": -121.6184544
+  },
+  "tags": {
+    "amenity": "school",
+    "ele": "539",
+    "gnis:feature_id": "1666454",
+    "name": "Junior Academy"
+  }
+},
+{
+  "type": "way",
+  "id": 1544967673,
+  "center": {
+    "lat": 39.7606690,
+    "lon": -121.6211505
+  },
+  "tags": {
+    "amenity": "school",
+    "ele": "551",
+    "gnis:feature_id": "276520",
+    "name": "Saint Thomas More School"
+  }
+}
+
+  ]
+}

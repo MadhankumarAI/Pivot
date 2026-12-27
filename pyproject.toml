@@ -1,0 +1,16 @@
+[project]
+name = "pivot"
+version = "0.1.0"
+description = "Pivot: adaptive strategy generation and evaluation for chaotic events"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.7", "numpy>=1.26", "rapidfuzz>=3", "networkx>=3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "jsonschema>=4"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

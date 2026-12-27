@@ -1,0 +1,952 @@
+% =============================================================================
+%  PIVOT -- Project Document
+%  Compile with:  pdflatex Pivot_Project_Document.tex  (run twice for the table of contents)
+%  Figures are drawn with TikZ; no external images are needed.
+% =============================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage[table]{xcolor}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,calc,fit,backgrounds}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+% ------------------------------------------------------------------ look and feel
+\definecolor{ember}{HTML}{E04A12}
+\definecolor{amber}{HTML}{D68A0B}
+\definecolor{leaf}{HTML}{1E8F63}
+\definecolor{ink}{HTML}{1A1612}
+\definecolor{mist}{HTML}{F3EEE6}
+\definecolor{sky}{HTML}{3E7FB0}
+
+\titleformat{\section}{\Large\bfseries\color{ink}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\large\bfseries\color{ink}}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{ink}}{\thesubsubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{2.2ex plus 1ex minus .2ex}{1.2ex}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{ember}{\textbf{PIVOT}} \quad Project Document}
+\fancyhead[R]{\small\leftmark}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlist{itemsep=0.2em,topsep=0.3em}
+\renewcommand{\arraystretch}{1.18}
+
+\lstset{
+  basicstyle=\ttfamily\footnotesize,
+  breaklines=true,
+  frame=single,
+  rulecolor=\color{black!25},
+  backgroundcolor=\color{mist},
+  columns=fullflexible,
+  keepspaces=true,
+  showstringspaces=false,
+  aboveskip=0.6em, belowskip=0.6em
+}
+
+% ------------------------------------------------------------------ helpers
+\newcommand{\pivot}{\textsc{Pivot}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\built}{\textcolor{leaf}{\textbf{Built}}}
+\newcommand{\proto}{\textcolor{amber}{\textbf{Prototype}}}
+\newcommand{\planned}{\textcolor{ember}{\textbf{Planned}}}
+\newenvironment{keybox}[1]{%
+  \par\medskip\noindent\begin{tabular}{|p{0.955\linewidth}|}\hline
+  \rowcolor{mist}\textbf{\textcolor{ember}{#1}}\\ \hline
+}{\\ \hline\end{tabular}\par\medskip}
+
+\tikzset{
+  box/.style={draw=ink!70, rounded corners=2pt, fill=mist, minimum width=23mm, minimum height=10mm, align=center, font=\small},
+  hot/.style={box, fill=ember!15, draw=ember},
+  ok/.style={box, fill=leaf!12, draw=leaf},
+  cool/.style={box, fill=sky!12, draw=sky},
+  arr/.style={-{Stealth[length=2.2mm]}, thick, ink!80}
+}
+
+% =============================================================================
+\begin{document}
+
+% ------------------------------------------------------------------ title page
+\begin{titlepage}
+\centering
+\vspace*{1.2cm}
+{\small\textsc{Dayananda Sagar College of Engineering, Bengaluru}\par
+Department of Artificial Intelligence \& Machine Learning\par}
+\vspace{1.4cm}
+{\fontsize{44}{48}\selectfont\bfseries\textcolor{ember}{PIVOT}\par}
+\vspace{0.4cm}
+{\Large An Adaptive Strategy Generator and Evaluator\\for Chaotic Events\par}
+\vspace{0.9cm}
+{\large\itshape A model that learns how plans are made, tested against reality before anyone acts on them.\par}
+\vspace{1.6cm}
+{\Large\bfseries Project Document}\\[0.3em]
+{\normalsize What Pivot is, how it helps, how it learns to understand strategy-making, and how it grows from wildfires to economies}\par
+\vfill
+\begin{tabular}{ll}
+\textbf{Team} & B Nikhi Tej (1DS23AI014), Abhishek V (1DS23AI004),\\
+              & Madhan Kumar R (1DS23AI035), Nenad Matada (1DS23AI039)\\[0.4em]
+\textbf{Guide} & Dr.\ Reshma, Associate Professor\\[0.2em]
+\textbf{Industry expert} & Irshad Ahmed Mohammed Safeer, Senior Solutions Architect,\\
+                         & Dubai Electric \& Water Authority\\
+\end{tabular}
+\vspace{1.2cm}
+
+{\small November 2026\par}
+\end{titlepage}
+
+% ------------------------------------------------------------------ abstract + contents
+\begin{abstract}
+\noindent
+When a wildfire closes in on a town, or a supply shock hits an economy, people must decide quickly how to use scarce resources under hard constraints while the situation keeps changing. Language models can draft plans in seconds, but a plan that merely sounds right is not a plan that works.
+
+\pivot{} is a decision-support system built around one idea: \emph{make strategy generation testable}. A fine-tuned open model proposes a strategy in a strict machine-readable format. A deterministic validator rejects anything that could not be carried out. A simulator plays the surviving plan forward, a deterministic evaluator scores the outcome, and a person makes the final decision. When the world changes, the loop runs again.
+
+The deeper ambition is that \pivot{} should not become ``another strategy generator'' for one disaster. The project fine-tunes a single model across structurally different chaotic domains, beginning with wildfire evacuation and extending to macro-economic disruption, using verifier-grounded data so that the model learns the \emph{abstract mathematics of constructing a plan}: reading a state, respecting constraints, allocating scarce resources over time, hedging uncertainty, and knowing when a plan has broken. This document describes the complete product, how it helps, how the model is taught to understand strategy-making rather than memorise answers, and the plan for the macro-economic domain.
+\end{abstract}
+
+\tableofcontents
+\clearpage
+
+% =============================================================================
+\section{Introduction}
+\label{sec:intro}
+
+\subsection{The problem}
+Modern societies face events that are sudden, fast-moving and interdependent: wildfires, floods, tsunamis and earthquakes on the physical side; wars, supply-chain breaks and inflation spirals on the economic side. Responding well means making rapid decisions that respect hard constraints (a shelter holds only so many people, a road either connects two places or it does not, a budget runs out) while information keeps arriving and the situation keeps changing.
+
+Three properties make these problems hard:
+\begin{itemize}
+  \item \textbf{The state is changing and only partly observed.} Wind shifts, a road closes, a report turns out to be wrong.
+  \item \textbf{Everything is coupled.} One closed road changes every route, every shelter load and every convoy schedule.
+  \item \textbf{Real events cannot be re-run.} A planner cannot try an idea on a real evacuation, so ideas are rarely compared on equal terms.
+\end{itemize}
+
+\subsection{Why today's tools fall short}
+Language models can analyse a situation and write a plan within seconds, but they produce \emph{plausible} text with nothing that tests whether it would work. Traditional decision-support tools sit at the other extreme: they are specialised simulators with no help in generating strategies, or prediction systems for risk and detection that stop before the response begins. The literature survey in the project synopsis (ten national and fifteen international papers) finds the same gap repeatedly: no integrated loop in which AI-generated strategies are \emph{executed in a representative environment and scored objectively}.
+
+\subsection{The idea in one paragraph}
+\pivot{} lets a model propose and lets verifiable code decide. Nothing the model writes is trusted until it has passed a validator and been measured in a simulator, and the final decision stays with a human. The same loop applies to any domain that can supply a world model, a validator and a simulator.
+
+\begin{keybox}{Core principle}
+\textbf{AI proposes, validation filters, simulation tests, evaluation measures, a human decides.}
+\end{keybox}
+
+% =============================================================================
+\section{What \pivot{} is}
+\label{sec:what}
+
+\pivot{} is a continuous decision-support system. An operator, for example an emergency planner, watches a situation develop and receives AI-drafted plans that have already been checked and tested. The operator compares alternatives, sees how each would play out, and decides.
+
+\subsection{The loop}
+\begin{enumerate}
+  \item \textbf{Observe.} Reports, sensors and tool results become a typed, versioned picture of the world.
+  \item \textbf{Propose.} A fine-tuned open model writes a plan as strict JSON using a closed vocabulary of actions.
+  \item \textbf{Verify.} A deterministic validator rejects anything impossible. If no attempt passes, the system \emph{fails closed} to a safe alert-only plan.
+  \item \textbf{Simulate.} A simulator plays the plan forward under many perturbed conditions.
+  \item \textbf{Evaluate.} A deterministic evaluator scores the outcome. No AI decides whether a plan worked.
+  \item \textbf{Adapt.} When the world changes, the model decides whether to keep or revise the plan in force.
+  \item \textbf{Decide.} A human makes the final call.
+\end{enumerate}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[node distance=6mm and 9mm]
+  \node[box] (src) {External\\sources};
+  \node[box, right=of src] (ing) {Ingest\\adapters};
+  \node[box, right=of ing] (world) {World\\state};
+  \node[box, right=of world] (model) {Strategy\\model};
+  \node[hot, below=of model] (val) {Validator};
+  \node[box, left=of val] (sim) {Simulator};
+  \node[box, left=of sim] (eval) {Evaluator};
+  \node[box, left=of eval] (dash) {Dashboard};
+  \node[ok, below=of dash] (human) {Human\\decision};
+  \draw[arr] (src) -- (ing);
+  \draw[arr] (ing) -- (world);
+  \draw[arr] (world) -- (model);
+  \draw[arr] (model) -- (val);
+  \draw[arr] (val) -- node[above,font=\scriptsize]{valid} (sim);
+  \draw[arr] (sim) -- (eval);
+  \draw[arr] (eval) -- (dash);
+  \draw[arr] (dash) -- (human);
+  \draw[arr, red!60!black] (val.east) -- ++(6mm,0) |- node[pos=0.25,right,font=\scriptsize]{retry} (model.east);
+  \draw[arr, dashed] (human.west) -- ++(-8mm,0) |- node[pos=0.25,left,font=\scriptsize,align=center]{new\\information} (src.west);
+\end{tikzpicture}
+\caption{The \pivot{} loop. Only plans that pass the validator reach the simulator; new information re-enters at the sources and triggers a fresh cycle.}
+\label{fig:loop}
+\end{figure}
+
+\subsection{The complete product, layer by layer}
+\begin{table}[h]
+\centering
+\caption{Product layers and their status.}
+\label{tab:status}
+\small
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.7cm}Xp{2.2cm}}
+\toprule
+Layer & What it does & Status \\
+\midrule
+Ingest and world state & Typed events from any source via declarative mappings; immutable, hash-chained world snapshots & \built \\
+Strategy model (wildfire) & Qwen3-8B with a LoRA adapter; five tasks: plan, replan, hedge, tools, scenario & \built \\
+Validator & Deterministic gate; reports every violated rule with a code and path & \built \\
+Simulator and evaluator (wildfire) & Zone-graph fire and evacuation model; robust scoring across perturbed worlds and three structural variants & \built \\
+Report extraction, gate, hypotheses & Free-text reports become hedged claims; a gate accepts, holds, asks or rejects; competing hypotheses are weighted & \built \\
+Dataset builder and evaluation tooling & Simulator-verified labels, disjoint splits, scorecards, audits & \built \\
+Real-data worlds & OpenStreetMap, census and historical weather for 11 real towns & \built \\
+Dashboard and API & Six pages; live model link with cached fallback & \proto \\
+Live model serving & Merged model on a GPU server behind a private tunnel & \proto \\
+Macro-economic domain pack & State, actions, validator, simulator and evaluator for supply and inflation shocks & \planned \\
+Cross-domain training and transfer test & One model across domains; evaluated on an unseen third domain & \planned \\
+Reinforcement learning on verifier reward & Validator and simulator as the training signal & \planned \\
+Live data feeds, roles, decision log & Satellite and weather feeds, operator roles, an immutable record of decisions & \planned \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% =============================================================================
+\section{How \pivot{} helps}
+\label{sec:helps}
+
+\subsection{What an operator gets}
+\begin{itemize}
+  \item \textbf{A first draft in seconds.} A plan arrives in seconds, so planners spend their time judging options, not typing them.
+  \item \textbf{Plans that are possible by construction.} Plans that name a road that does not exist, overfill a shelter or break a route never appear as ``recommended''.
+  \item \textbf{Consequences before commitment.} The simulator plays each plan forward: where the fire front will be hour by hour, when convoys arrive, how shelters fill. Alternatives can be compared on the same fire.
+  \item \textbf{Honest handling of uncertainty.} An unverified report is held for a second source, not acted on. Ambiguous place names produce a question with probabilities, not a guess.
+  \item \textbf{Adaptation when the world changes.} A blocked road, a full shelter, a wind shift or a new ignition triggers a keep-or-revise decision on the plan in force.
+  \item \textbf{A full audit trail.} Every plan records the exact world state it was written for, the model version, the seed and the checks it passed.
+  \item \textbf{A person decides.} Pivot never executes anything.
+\end{itemize}
+
+\subsection{Who it is for}
+\begin{description}[leftmargin=3.4cm,style=nextline]
+  \item[Incident commanders and disaster-management authorities] Draft and compare evacuation and resource plans under a changing fire.
+  \item[Preparedness and training teams] Generate runnable scenarios from a text description to rehearse responses.
+  \item[Humanitarian logistics planners] Allocate scarce vehicles, supplies and shelter capacity under constraints.
+  \item[Economic and supply-chain planners (next domain)] Compare responses to supply shocks and inflation pressure before committing reserves or policy.
+  \item[Researchers] Evaluate any strategy generator, including other models, against the same validator and simulator.
+\end{description}
+
+\subsection{A day in the life}
+\begin{enumerate}
+  \item A fire report arrives. Pivot extracts a hedged claim and, because one message is not enough, holds it and asks for a second source.
+  \item A second report confirms it. The world state updates, and change detection flags that the plan in force may be stale.
+  \item The model decides to \emph{revise} and writes a new plan. The validator checks it; if it fails, a fresh attempt is made.
+  \item The simulator plays the plan and the dashboard shows the fire front, the convoys, and how many people are safe, on the road, at home or in the fire's path.
+  \item The operator reads the plain-English timeline, compares an alternative, and approves a plan. The decision is recorded.
+\end{enumerate}
+
+\subsection{Benefit to the world}
+\begin{itemize}
+  \item \textbf{Saving time where time is lives.} In fast wildland--urban fires, such as Paradise (2018), Mati (2018), Pedr\'og\~ao Grande (2017) and Lahaina (2023), evacuation time decided outcomes. Pivot tests plans against exactly such towns.
+  \item \textbf{Safer AI in high-stakes settings.} The pattern ``let the model propose, let verifiable code dispose'' lets organisations use AI for planning without trusting it blindly.
+  \item \textbf{Lower cost of covering rare events.} A model that already understands how plans are built needs far less new data for the next kind of crisis, which matters most for rare disasters where data is scarce.
+  \item \textbf{Open and reproducible.} The model, data and tools are open and run on the team's own hardware, so institutions can inspect and adapt them.
+  \item \textbf{Global goals.} In the terms of the 2030 Agenda~\cite{sdg}, \pivot{} supports \textbf{SDG 11} (Targets 11.5 and 11.b: fewer disaster deaths and losses, greater resilience) and \textbf{SDG 13} (Target 13.1: resilience and adaptive capacity to climate-related hazards).
+\end{itemize}
+
+% =============================================================================
+\section{Beyond another strategy generator: teaching the model how plans are made}
+\label{sec:abstraction}
+
+\subsection{The trap to avoid}
+A model fine-tuned on wildfire plans could easily learn wildfire \emph{vocabulary}: which words follow ``evacuate'', which shelters are usually chosen. Such a model would be one more domain-specific strategy generator. Point it at an inflation shock and it would have nothing to offer. \pivot{} is designed to avoid this trap by teaching the \emph{structure} of planning, not the surface of any one domain.
+
+\subsection{The structure underneath every plan}
+Strip the vocabulary away and every plan in this project is a solution to the same abstract problem:
+
+\begin{keybox}{The planning core}
+Given a \textbf{state} that changes over time, a set of \textbf{scarce resources}, a set of \textbf{hard constraints}, and \textbf{uncertainty} about what comes next, choose a \textbf{timed schedule of actions} that optimises an objective, and revise it when new information breaks an assumption.
+\end{keybox}
+
+Table~\ref{tab:analogy} shows the same core appearing in wildfire evacuation and in a macro-economic supply shock. The mathematics is shared: assignment and flow under capacity, scheduling with deadlines, and decisions under uncertainty. The optimiser used to generate wildfire labels is a min-cost flow solver, the standard formulation for allocating limited capacity, and the same formulation applies to routing scarce supplies through a constrained economy.
+
+\begin{table}[h]
+\centering
+\caption{One planning core, two skins. Each wildfire concept has an economic counterpart.}
+\label{tab:analogy}
+\small
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.3cm}XX}
+\toprule
+Core concept & Wildfire evacuation & Macro-economic shock \\
+\midrule
+Demand to be served & People in zones & Households, firms and regions needing goods or liquidity \\
+Capacity & Shelter beds, road throughput & Storage, port and distribution capacity, credit capacity \\
+Network and routes & Roads linking zones to shelters & Supply chains linking suppliers to consumers \\
+Scarce resources & Crews, buses, helicopters & Reserves, budget, foreign exchange, import slots \\
+Hazard propagation & Fire front advancing zone to zone & A shock moving through prices, sectors and regions \\
+Deadline & Fire arrival time & Stock-out date, debt maturity, market deadline \\
+Hard constraint & Do not exceed shelter capacity & Do not breach budget or reserve floor \\
+Soft objective & Minimise casualties and cost & Minimise inflation deviation and supply shortfall \\
+Uncertain report & Unconfirmed fire sighting & Conflicting data release or rumour \\
+Revision trigger & A road closes & A price or rate moves unexpectedly \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[node distance=6mm and 10mm]
+  \node[hot, minimum width=62mm, minimum height=14mm] (core) {\textbf{Planning core}\\state \textperiodcentered{} constraints \textperiodcentered{} resources \textperiodcentered{} time \textperiodcentered{} uncertainty};
+  \node[box, above left=10mm and 5mm of core] (wf) {Wildfire\\skin};
+  \node[box, above=10mm of core] (ec) {Macro-economic\\skin};
+  \node[box, above right=10mm and 5mm of core, dashed] (fl) {Flood, tsunami,\ldots\\skins};
+  \node[ok, below=10mm of core, minimum width=62mm] (model) {One model that has learned the core};
+  \draw[arr] (wf) -- (core);
+  \draw[arr] (ec) -- (core);
+  \draw[arr, dashed] (fl) -- (core);
+  \draw[arr] (core) -- (model);
+\end{tikzpicture}
+\caption{The learning target. Each domain is a ``skin'' over the same planning core. Training on several skins pushes the model toward the core and away from any one skin's vocabulary.}
+\label{fig:core}
+\end{figure}
+
+\subsection{How the training is designed to force understanding}
+\label{sec:mechanisms}
+Several design choices, some already built and some planned, push the model toward the core.
+
+\begin{enumerate}[label=\textbf{M\arabic*.}, leftmargin=1.2cm]
+  \item \textbf{One domain-independent plan envelope (built).} Every plan has the same shape: a rationale written first, machine-checkable assumptions, and timed actions drawn from a closed vocabulary. A new domain adds a vocabulary pack; the envelope, validator machinery and training format do not change. The model therefore practises the same structured reasoning in every domain.
+  \item \textbf{Skills, not facts (built).} The five tasks are domain-neutral skills: \code{plan} (build a schedule), \code{replan} (decide keep or revise when something changes), \code{hedge} (plan when a report is uncertain), \code{tools} (decide which information is worth fetching) and \code{scenario} (turn a description into a testable world). None of them is wildfire knowledge; each is a way of thinking about plans.
+  \item \textbf{Labels from verification, not imitation (built).} A plan becomes a training answer only because a validator accepted it and a simulator measured it. The model is rewarded for \emph{satisfying constraints and achieving outcomes}, not for resembling a human-written text. This is the property that transfers: constraints and outcomes exist in every domain.
+  \item \textbf{Held-out structure (built).} Labels are chosen with simulator variants A and B; a structurally different variant C is used only to grade. A model that exploits one simulator's quirks is caught.
+  \item \textbf{Identifier abstraction and surface randomisation (planned).} Entity names, units and vocabulary are randomised during training (zones renamed, ids shuffled, units changed, descriptions paraphrased) so that a plan cannot be solved by pattern-matching names. Because every answer must use identifiers that exist in the situation, the model must \emph{read} the state to answer.
+  \item \textbf{Reasoning-support tasks (planned).} Additional tasks over the same worlds make the reasoning explicit and checkable:
+  \begin{itemize}
+    \item \emph{Constraint diagnosis:} given a plan and a world, name the violated constraint (labels come directly from the validator).
+    \item \emph{Plan repair:} given a failed plan and its error codes, produce a corrected plan.
+    \item \emph{Consequence prediction:} predict the outcome class of a plan before it is simulated (labels from the simulator).
+    \item \emph{Assumption extraction:} list the facts a plan relies on as machine-checkable predicates.
+  \end{itemize}
+  \item \textbf{Cross-domain ``disguised twin'' problems (planned).} The same abstract allocation problem is rendered once as an evacuation and once as a supply-allocation problem. A model that has learned the core produces structurally equivalent plans for both; a model that has memorised one skin does not. These pairs serve as both training data and a test.
+  \item \textbf{Verifier-reward reinforcement learning across domains (planned).} After supervised training, the validator and simulator of every domain provide the reward (hard validity gates first, then the robust score), so a single policy is optimised against many verifiers and is pushed toward behaviour that satisfies constraints in general.
+\end{enumerate}
+
+\subsection{How we will know it has learned the structure}
+Understanding is a claim, so it is measured, with pass criteria fixed beforehand.
+\begin{enumerate}
+  \item \textbf{Unseen-domain transfer.} Train on wildfire and macro-economics; test on a third domain such as flood response. Compare with a model trained on the third domain alone.
+  \item \textbf{Data efficiency.} How much third-domain data does each model need to reach the same plan quality? A model that understands planning needs far less.
+  \item \textbf{Twin consistency.} On disguised-twin problems, do plans match in structure across skins?
+  \item \textbf{No forgetting.} Does adding the second domain leave wildfire performance intact?
+  \item \textbf{Surface invariance.} Does performance hold when names, units and phrasing are randomised?
+\end{enumerate}
+
+% =============================================================================
+\section{System architecture}
+\label{sec:arch}
+
+Everything between components is a typed, versioned, immutable schema (version \code{0.1.0}). Components exchange validated objects, never free text.
+
+\subsection{Ingestion and world state}
+A \code{CanonicalEvent} is the only shape downstream code sees: source, observation and receipt times (UTC), confidence, GeoJSON geometry, a typed payload, provenance (adapter, raw-data hash, record index) and quality flags. Payload kinds are hazard, weather, road status, population, shelter status, hospital status, resource status, field report (free text) and a generic escape hatch.
+
+Adding a data source means writing a declarative \code{MappingSpec} (field paths, unit conversions, enum maps, timestamp format, coordinates, validity window); no code is needed. Ingestion is idempotent: the event identifier is a hash of the source, the raw bytes and the record index. Bad records are kept as \code{RejectedEvent} objects with a code, never silently dropped. Free text enters as a \code{field\_report} and is applied to the world only after an extractor converts it into typed claims.
+
+The world is an immutable snapshot with a version, a parent hash and a content hash. Referential integrity is enforced on construction. A pure, idempotent reducer applies events and returns the list of changes (entity, attribute, old value, new value) that drives change detection.
+
+\subsection{Strategy representation}
+The model emits a \code{PlanProposal}: \code{rationale} (first, so the reasoning is on the record), \code{strategy\_name}, \code{assumptions} and \code{actions}. The system adds \code{plan\_id}, the hash of the world the plan was written for, and generator metadata (model id, prompt version, seed, repair attempts); the model never writes these.
+
+\begin{table}[h]
+\centering
+\caption{The closed action vocabulary of the wildfire domain pack.}
+\label{tab:actions}
+\small
+\begin{tabularx}{\textwidth}{>{\ttfamily}p{3.4cm}X}
+\toprule
+\textrm{Action} & Meaning \\
+\midrule
+issue\_alert & Warn a set of zones at a stated level \\
+evacuate\_zone & Move a zone to a shelter along a stated chain of roads at a stated time \\
+set\_road\_rule & Make a road evacuation-only (or closed) for a time window \\
+deploy\_resource & Send a quantity of a resource (crews, buses, helicopters) to a zone \\
+open\_shelter & Open a shelter \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Assumptions are predicates of the form \code{entity.attribute op value}, re-evaluated on every new world state so that a plan announces when it is no longer true.
+
+\subsection{Four quality gates, cheapest first}
+\begin{enumerate}
+  \item \textbf{Decode time.} A per-world JSON schema makes every zone, road and shelter identifier an enumeration of identifiers that exist in this world, so a constrained decoder cannot emit a fake identifier.
+  \item \textbf{Parse time.} Closed vocabulary, value ranges, unique action ids, no unknown fields.
+  \item \textbf{Semantic validation.} Returns all problems at once (Section~\ref{sec:validator}).
+  \item \textbf{Simulation.} Metrics, safety flags, score, seed, simulator version and weights identifier. Weights are configuration, not model output.
+\end{enumerate}
+Only plans that pass the first three gates reach the simulator. The system fails closed.
+
+\subsection{Tool architecture}
+The agent reaches the outside world only through a single registry of tools (data, forecast, classifier, simulator, extractor). Each tool has a typed argument model that rejects unknown arguments and a typed result carrying \code{as\_of}, \code{confidence} and \code{source\_ids}. Dispatch never raises: it validates arguments, enforces a per-episode call budget, runs the handler under a timeout, validates the result and returns a typed status (ok, error, timeout, denied, stale) with an error code and a retryable flag. Fast classifiers return calibrated probabilities, and callers act on confidence thresholds, never on a bare label.
+
+\subsection{Simulator and evaluator}
+\label{sec:sim}
+The wildfire simulator is a deliberately compact model built for comparing plans:
+\begin{itemize}
+  \item \textbf{Fire spread.} A zone-graph model in the Rothermel tradition~\cite{rothermel}: elliptical spread driven by wind, a flank and spotting floor, wind shift over time, lognormal noise, and crew suppression with diminishing returns. Fire arrival per zone comes from shortest-path search.
+  \item \textbf{Evacuation.} Cohorts depart on a logistic curve after an alert delay, queue on capacity-limited roads, travel and fill shelters. Fire can catch people at home, on burning roads, or at burning shelters.
+  \item \textbf{Conservation invariant (tested).} Protected + casualties + stranded = total population.
+  \item \textbf{Robust scoring.} Each plan is scored over perturbed worlds (spread, wind, compliance, traffic, delays) by $0.5\cdot\text{mean} + 0.5\cdot\text{CVaR}_{10}$~\cite{cvar}, so a plan is not rewarded for one lucky draw.
+  \item \textbf{Structural variants.} Variants A and B choose labels. Variant C, with a different spread law, departure distribution and road speeds, is never used for labels and acts as the independent grader.
+\end{itemize}
+
+\subsection{Live reports: extraction, the gate and hypotheses}
+\label{sec:reports}
+\begin{enumerate}
+  \item \textbf{Extraction.} A rule-based extractor turns a message into claims: type, negation, hedging, severity, road or shelter status and location through a gazetteer.
+  \item \textbf{Gazetteer.} Built from the world, it returns ranked place candidates with calibrated probabilities. A name that matches two places yields a question, not a guess.
+  \item \textbf{Gate.} Returns \emph{accepted}, \emph{provisional}, \emph{needs clarification} or \emph{rejected}. Chatter is rejected, any all-clear needs confirmation, missing location or status triggers a question, and high-impact road claims need corroboration.
+  \item \textbf{Hypotheses.} Competing world variants (``fire in Z07'', ``fire in Z03'', ``noise'') are reweighted by each report, merged and pruned. Plans are generated once and scored against every hypothesis in parallel; evacuations that all material hypotheses agree on (``no-regret'' moves) are surfaced first.
+\end{enumerate}
+A benchmark generates noisy reports from ground truth and measures wrong-accept rate (required to be zero), ambiguity handling, chatter rejection, calibration and ask rate; it is pinned as a regression test.
+
+\subsection{The dashboard}
+\label{sec:dashboard}
+The dashboard is a React application served by the same API process. Its six pages:
+\begin{description}[leftmargin=2.4cm,style=nextline]
+  \item[01 Overview] Headline results, plan validity by decoding strategy and the three simulator variants.
+  \item[02 Simulation] A tactical map of the town: zones sized by population, roads by status, planned routes, convoys, shelters with fill gauges, hourly fire-arrival isochrones and a live fire front. A story panel narrates the run in plain English with a clickable timeline and a bar showing where everyone is (safe, on the road, at home, in the fire's path). A button asks the live model to generate a plan.
+  \item[03 Validator] Edit a plan and re-check it; see every rule violated; read the audit that supports trust in the checker.
+  \item[04 Incoming] Type a field report and watch it become a hedged claim that the gate accepts, holds, questions or rejects.
+  \item[05 Evaluation] The full scorecards with confidence intervals.
+  \item[06 Data \& Model] How the data was built and what the model is.
+\end{description}
+
+\subsection{Serving and deployment}
+The merged model (Qwen3-8B with the adapter folded in, bf16) runs on a GPU server behind a small HTTP server bound to localhost and is reached through a private SSH tunnel. The API wraps each request as: greedy answer, validate, up to three sampled retries, then fail closed to alert-only. Every finished generation is cached, so if the connection drops the same request replays the last real answer and is labelled as such. One launcher script builds the web app, opens the tunnel, starts the API and opens the browser.
+
+% =============================================================================
+\section{The wildfire domain: data, model and validation}
+\label{sec:wildfire}
+Wildfire evacuation is the first complete domain and the template for every later one.
+
+\subsection{The data}
+No public dataset of ``situation $\rightarrow$ evacuation plan that worked'' exists, so one was built under a single rule: \emph{a plan is only a label if a simulator measured it.}
+
+\paragraph{Worlds.} Synthetic layouts (\code{grid\_town}, \code{valley}, and \code{wui\_sprawl}, a scattered wildland--urban layout reserved for out-of-distribution testing) and \textbf{11 real towns} built from OpenStreetMap~\cite{osm} roads, buildings and facilities, census-based population spread over zones by building density, and historical hourly weather from the Open-Meteo archive~\cite{openmeteo}. Raw responses are stored verbatim with SHA-256 hashes, so every real world can be rebuilt offline.
+
+\begin{table}[h]
+\centering
+\caption{Real towns and how they are split. A town belongs wholly to one split.}
+\label{tab:towns}
+\small
+\begin{tabular}{llr}
+\toprule
+Split & Town (country) & Population used \\
+\midrule
+Train & Shimla (IN) & 169,993 \\
+      & Mussoorie (IN) & 26,603 \\
+      & Lahaina (US) & 12,391 \\
+      & Big Bear (US) & 5,040 \\
+      & Mati (GR) & 4,938 \\
+      & Paradise (US) & 4,760 \\
+      & Gatlinburg (US) & 3,574 \\
+      & Pedr\'og\~ao Grande (PT) & 1,052 \\
+Dev   & Kullu (IN) & 17,994 \\
+Test  & Almora (IN) & 34,117 \\
+      & Estes Park (US) & 6,024 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{How a label is made.}
+\begin{enumerate}
+  \item Generate many candidate plans per world: simple baselines (alert only, nearest shelter, staged by fire arrival), a min-cost-flow optimum (OR-Tools~\cite{ortools}), random valid plans, and a multi-start simulator-guided search.
+  \item Validate every candidate.
+  \item Score each over perturbed worlds with mean and CVaR.
+  \item Choose the best by the mean over simulator variants A and B, with a guard against regressing on either.
+  \item Keep variant C out of label choice; it only grades.
+  \item Stratify by difficulty (do-nothing casualty fraction) into trivial, moderate, serious and severe, so easy cases do not dominate.
+\end{enumerate}
+This follows established practice in verifier-grounded synthetic data and rejection-sampling fine-tuning~\cite{apigen,restem}.
+
+\begin{table}[h]
+\centering
+\caption{Dataset \code{mix\_v2}.}
+\label{tab:dataset}
+\small
+\begin{tabular}{lr}
+\toprule
+Item & Value \\
+\midrule
+SFT training rows & 7,000 (about 9.8 million tokens) \\
+SFT dev rows & 500 \\
+Preference pairs & 4,996 \\
+RL scenario seeds & 7,000 \\
+Held-out test prompts & 400 (towns never seen in training) \\
+Out-of-distribution test prompts & 400 (unseen layout family) \\
+Token budget per example & 4,096 (mean about 1,400; none dropped) \\
+Real-geometry share & train 43\%, dev 49\%, test 60\%, OOD 0\% \\
+Difficulty of training worlds & trivial 201, moderate 1,024, serious 1,244, severe 892 \\
+Repeated prompts & 0 of 7,000 \\
+Label sources (plan task) & simple rule 1,389; search 837; optimiser 574 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{The five tasks, selected by a \code{[TASK:...]} tag in the system prompt.}
+\label{tab:tasks}
+\small
+\begin{tabular}{llp{8.2cm}}
+\toprule
+Task & Share & What it teaches \\
+\midrule
+\code{plan} & 40\% & Situation $\rightarrow$ full plan \\
+\code{replan} & 20\% & Something changed $\rightarrow$ \emph{keep} or \emph{revise} the plan in force \\
+\code{hedge} & 15\% & Plan well when a report is uncertain \\
+\code{tools} & 15\% & Call data tools only when their result would change the plan \\
+\code{scenario} & 10\% & Turn a text description into a small spec that code renders into a runnable world \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{The context loop without heavy latency.} Events and world updates are deterministic code (milliseconds). A cheap change-detection step decides whether to call the model at all. When it does, the prompt is the original situation (a cacheable prefix) plus the plan in force plus a list of changes, not the whole event history.
+
+\paragraph{Tool and source selection.} Labels for the tools task come from a value-of-information oracle: for every subset of withheld information, plan with defaults for the rest, score on the true world, and label with the smallest subset within $\epsilon$ of the best.
+
+\subsection{The model}
+The base is Qwen3-8B~\cite{qwen3}, an open-weights model, fine-tuned with QLoRA~\cite{qlora}: the base is quantised to 4-bit and frozen, and a small LoRA adapter~\cite{lora} is trained on all linear layers. Only the adapter changes, so the job fits on ordinary GPUs and can be reproduced by anyone. Training and inference run on the team's own hardware; no commercial API is needed.
+
+\begin{table}[h]
+\centering
+\caption{Model and training specification.}
+\label{tab:model}
+\small
+\begin{tabular}{ll}
+\toprule
+Base model & Qwen3-8B (open weights) \\
+Method & QLoRA: 4-bit NF4 base, double quantisation, bf16 compute \\
+Adapter & rank 32, alpha 64, dropout 0.05, all linear layers \\
+Schedule (kit defaults) & 2 epochs, learning rate $1\times10^{-4}$, cosine schedule, 3\% warm-up \\
+Effective batch & 8 $\times$ number of GPUs \\
+Maximum length & 4,096 tokens \\
+Loss masking & answer tokens and end token only (verified against the real tokenizer) \\
+Dev loss & 0.0452 $\rightarrow$ 0.0429 \\
+Serving form & adapter merged, bf16 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Input.} A plain-text situation built from the world state: weather, zones (population, vulnerable population, fire presence, forecast fire arrival), roads (endpoints, capacity, status), shelters, hospitals and resources. For replanning it also receives the plan in force and a list of changes.
+
+\paragraph{Output.} Strict JSON for the \code{PlanProposal} schema (Appendix~\ref{app:example}); for \code{replan}, \emph{keep} or \emph{revise} with a plan valid on the current world; for \code{tools}, a set of tool calls; for \code{scenario}, a small scenario specification.
+
+\paragraph{Retry loop.} A failed answer is resampled, so the most effective gain so far has come from placing the validator in the loop rather than from changing the model.
+
+\subsection{The validator}
+\label{sec:validator}
+The validator is a plain Python function, not a model. It reads a plan and a world snapshot and answers one question: \emph{could this plan be carried out?} It returns all problems at once, each with a code and a path:
+\begin{itemize}
+  \item every zone, road, shelter, hospital and resource identifier exists in this world;
+  \item resources are not overbooked;
+  \item shelters are open and have room for the people assigned;
+  \item routes use unblocked roads, form an unbroken chain from the zone, and end in the shelter's zone;
+  \item the plan does not close a road that it also uses;
+  \item no zone is evacuated twice and no road receives contradictory rules;
+  \item each assumption holds on the current world;
+  \item the plan was written for the current world state.
+\end{itemize}
+
+\begin{table}[h]
+\centering
+\caption{Validator versus simulator: two different questions.}
+\label{tab:valsim}
+\small
+\begin{tabularx}{\textwidth}{>{\bfseries}p{2.3cm}XX}
+\toprule
+ & Validator & Simulator \\
+\midrule
+Question & Is this plan \emph{possible}? & Is this plan \emph{good}? \\
+Works on & A plan and a snapshot of the world & A plan with a fire and people evolving over time \\
+Method & Fixed rule checks, pass or fail & Time-stepped model under perturbed conditions \\
+Output & Pass or fail with error codes and paths & Casualties, protected, evacuation time, score \\
+Speed & Instant & Plays the whole fire \\
+Example catch & ``Shelter S99 does not exist'' & ``Valid, but the fire arrived before the buses left'' \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Why the validator can be trusted}
+\label{sec:audit}
+\begin{table}[h]
+\centering
+\caption{Validator audit (40 held-out worlds).}
+\label{tab:audit}
+\small
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.3cm}X}
+\toprule
+Mutation test & 3,482 faults of 17 kinds injected into 280 valid plans: \textbf{all 3,482 caught, each with the right code}. All 280 unmodified plans accepted (false-reject rate 0\%). \\
+Independent reference checker & A separately written checker on plain dictionaries, 3,000 random plans: same accept/reject verdict on 100\%; identical error-code sets on 99.97\%. \\
+Against the simulator & 749 plans $\times$ 3 seeds. Plans passed on capacity (699) showed 0 simulated shelter overflow; flagged plans (50) overflowed in 70\% of runs. \\
+Can the audit fail? & Blinding the validator to any single rule was noticed by the audit in 10 of 10 cases, so a clean pass is not automatic. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Why the simulator can be trusted for comparison}
+In the spirit of verification-and-validation practice, its context of use is stated first: \emph{compare candidate plans on a shared world and generate labels.} Then:
+\begin{itemize}
+  \item \textbf{Verification:} 143 plan runs with zero violations of conservation, determinism, non-negativity, or ``a faster fire never helps''.
+  \item \textbf{Sensitivity:} 18 scenarios with each uncertain input perturbed one at a time. Mean rank agreement across inputs stays at or above 0.794: the \emph{ordering} of plans survives even when absolute scores move.
+  \item \textbf{Structural robustness:} mean Kendall $\tau$ of 0.676 (A vs B), 0.669 (A vs C), 0.628 (B vs C); the top plan from the A+B ensemble is also top under held-out C in 72\% of scenarios.
+  \item \textbf{Plausibility:} evacuating beats doing nothing on casualties in 100\% of 36 threatened scenarios.
+\end{itemize}
+
+\subsection{Contamination controls}
+Splits are disjoint by seed; real towns are split by town; the out-of-distribution split is a layout family absent from training; and held-out simulator C is never used to choose labels. An independent audit script rebuilds sample labels from scratch (200 of 200 re-scored as valid) and checks integrity hashes, leakage, duplicates and token counts.
+
+% =============================================================================
+\section{Evidence so far}
+\label{sec:evidence}
+The measured results below come from held-out worlds, with the simulator and the model graded on data neither saw in training.
+
+\begin{table}[h]
+\centering
+\caption{Selected measured results (held-out worlds).}
+\label{tab:evidence}
+\small
+\begin{tabularx}{\textwidth}{Xr}
+\toprule
+Measure & Result \\
+\midrule
+Untuned base model producing a valid plan & 0\% \\
+Tuned model, plans passing full validation, first attempt & 55\% \\
+Tuned model with validator in the loop (up to four attempts) & 80\% \\
+Plans naming a zone, road or shelter that does not exist & 0\% \\
+Keep-or-revise decision matches the simulator's verdict & 84\% \\
+Text description turned into a correct runnable scenario & 100\% \\
+Plan quality across changing moments, tuned model vs never adapting & 0.29 vs 0.17 \\
+Training labels vs best simple baseline, held-out simulator C & $+0.049$ \\
+Validator: injected faults caught & 3,482 of 3,482 \\
+Independent checker agreeing with the validator on accept/reject & 3,000 of 3,000 \\
+Simulator verification runs with zero rule violations & 143 of 143 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[x=0.06cm]
+  \foreach \lab/\val/\y in {Untuned base model/0/3, Tuned model (first attempt)/55/2, Tuned model + validator loop/80/1}{
+    \fill[ember!75] (0,\y*0.8) rectangle ({\val},{\y*0.8+0.5});
+    \node[anchor=east,font=\small] at (-2,{\y*0.8+0.25}) {\lab};
+    \node[anchor=west,font=\small] at ({\val+1.5},{\y*0.8+0.25}) {\val\%};
+  }
+  \draw[ink!50] (0,0.6) -- (0,3.3);
+\end{tikzpicture}
+\caption{Share of plans passing full validation. Fine-tuning taught the plan format and constraints; placing the validator in the loop raised validity further.}
+\label{fig:validity}
+\end{figure}
+
+\paragraph{What this shows.} Fine-tuning on simulator-verified data teaches an open model to write plans in the required format, to avoid inventing entities, to decide when a plan still holds, and to build runnable scenarios from text. The checking components (validator and simulator) have been audited independently. These are the ingredients needed to extend the same recipe to a second domain.
+
+% =============================================================================
+\section{Extending to macro-economics: the fine-tuning plan}
+\label{sec:macro}
+\emph{This section describes the plan for the second domain; it is a design, not yet built.} The aim is to reuse the entire wildfire recipe, changing only the parts that are specific to the domain (Table~\ref{tab:reuse}).
+
+\begin{table}[h]
+\centering
+\caption{What is reused and what is new when adding a domain.}
+\label{tab:reuse}
+\small
+\begin{tabularx}{\textwidth}{>{\bfseries}p{4.1cm}X}
+\toprule
+Reused as is & The plan envelope (rationale, assumptions, timed actions); the ingestion and world-state machinery; the validator architecture; the four quality gates; the five tasks; the label-making recipe (candidates, perturbed scoring, A/B labels, held-out C); the dashboard shell; the training kit; the evaluation tooling. \\
+New for the domain & A world schema; an action pack; validator rules; a simulator and evaluator; real-data adapters; domain scenarios. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Step 1: define the economic world}
+The state captures what a planner of a supply or inflation shock would see: price indices by sector, supply and stock levels of essential goods, foreign-exchange and commodity reserves, interest rates, fiscal position, trade flows and capacity (ports, storage, distribution), and incoming reports. Scenario families include a commodity supply shock, an inflation spike, currency pressure and a war-driven disruption of trade routes. The \code{scenario} task, which turns a text description into a runnable world, carries over directly.
+
+\subsection{Step 2: define the action pack}
+\begin{table}[h]
+\centering
+\caption{Illustrative macro-economic actions and their wildfire counterparts.}
+\label{tab:macroactions}
+\small
+\begin{tabularx}{\textwidth}{>{\ttfamily}p{3.9cm}X>{\ttfamily}p{3.2cm}}
+\toprule
+\textrm{Economic action} & Meaning & \textrm{Wildfire counterpart} \\
+\midrule
+issue\_guidance & Public communication at a stated level & issue\_alert \\
+allocate\_supply & Route a quantity of a good to a region or sector along a stated supply path at a stated time & evacuate\_zone \\
+set\_trade\_rule & Impose, relax or restrict a tariff, quota or transport rule for a period & set\_road\_rule \\
+deploy\_reserve & Release a reserve (commodity, foreign exchange, budget) to a target & deploy\_resource \\
+open\_facility & Open a liquidity or buffer facility with stated capacity & open\_shelter \\
+set\_policy\_rate & Set an interest rate within allowed step sizes & (new) \\
+place\_import\_order & Order a good from a source with a lead time & (new) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+Most actions have a direct wildfire counterpart, so the model meets familiar structure (a quantity, a path, a time, a capacity) in new vocabulary. A few are new, which exercises generalisation.
+
+\subsection{Step 3: write the validator}
+Hard feasibility rules, checked in the same four-gate structure: the budget is not exceeded; reserves do not fall below their floor; interest-rate moves stay within legal step limits; supply paths are connected and within port and storage capacity; no contradictory actions (for example, raising and cutting a tariff at once); each assumption is true of the current state; and the plan was written for the current world state. Each rule returns a code and a path, as in the wildfire validator, and is audited the same way (mutation test, independent reference checker, comparison with the simulator).
+
+\subsection{Step 4: build the simulator and evaluator}
+A deterministic simulator will propagate a shock through prices, supply and reserves over time. As in wildfire, three structurally different variants are planned: variants A and B to choose labels, and a held-out variant C to grade. Candidate model classes include a stock-flow-consistent model, an agent-based model, and a reduced-form macro model; they are chosen to differ in structure so that a plan that works under one but not the others is detected. The evaluator is deterministic and measures, for example, deviation of inflation from target, shortfall in essential supply, fiscal cost, reserve depletion and tail risk (CVaR) across shocks. The simulator is verified and its sensitivity and rank stability are measured exactly as in the wildfire validation report, and calibrated against historical episodes.
+
+\subsection{Step 5: build the data with the same recipe}
+\begin{enumerate}
+  \item \textbf{Worlds.} Synthetic economies generated at scale, plus worlds built from public macro-economic statistics and historical shock episodes, split by country and episode so that no episode appears in two splits.
+  \item \textbf{Candidates.} Baselines (do nothing; rule-based policy such as a simple rate rule; proportional rationing), an optimisation solution (linear or flow programming over the allocation problem), random valid plans, and a multi-start simulator-guided search.
+  \item \textbf{Validate, simulate, label.} Exactly as in wildfire: validator first, perturbed scoring, best-of-candidates chosen on variants A and B, variant C kept for grading.
+  \item \textbf{Stratify} by difficulty (do-nothing loss) so severe shocks are well represented.
+  \item \textbf{Five tasks.} \code{plan}; \code{replan} (a new data release or an unexpected move: keep or revise); \code{hedge} (conflicting data or a rumour); \code{tools} (which series or reports are worth fetching); \code{scenario} (text to a runnable economy).
+\end{enumerate}
+
+\subsection{Step 6: train one model across both domains}
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[node distance=7mm and 8mm]
+  \node[ok, minimum width=30mm] (s0) {Stage 0\\Wildfire\\(done)};
+  \node[cool, right=of s0, minimum width=30mm] (s1) {Stage 1\\Build economic\\pack};
+  \node[hot, right=of s1, minimum width=30mm] (s2) {Stage 2\\Joint\\fine-tuning};
+  \node[hot, below=of s2, minimum width=30mm] (s3) {Stage 3\\Verifier-reward\\RL};
+  \node[cool, left=of s3, minimum width=30mm] (s4) {Stage 4\\Unseen-domain\\test};
+  \node[ok, left=of s4, minimum width=30mm] (s5) {Stage 5\\Publish\\and extend};
+  \draw[arr] (s0) -- (s1);
+  \draw[arr] (s1) -- (s2);
+  \draw[arr] (s2) -- (s3);
+  \draw[arr] (s3) -- (s4);
+  \draw[arr] (s4) -- (s5);
+\end{tikzpicture}
+\caption{The staged plan for the second domain.}
+\label{fig:stages}
+\end{figure}
+
+\begin{enumerate}[label=\textbf{Stage \arabic*.}, start=0, leftmargin=2cm]
+  \item \textbf{Wildfire (done).} The recipe is built and the first adapter trained.
+  \item \textbf{Economic pack.} Steps 1 to 5 above.
+  \item \textbf{Joint fine-tuning.} Fine-tune one adapter on a mixture of both domains, with an initial proposal of equal shares and with replay of wildfire examples so nothing is forgotten. The mixture includes the reasoning-support tasks and the disguised-twin pairs of Section~\ref{sec:mechanisms}. Variants to compare: joint from the start, sequential (wildfire then economics), and single-domain controls.
+  \item \textbf{Verifier-reward reinforcement learning.} Optimise one policy against both domains' validators and simulators: hard validity gates first, then the robust score. This is where the policy is pushed toward satisfying constraints in general.
+  \item \textbf{Unseen-domain test.} Hold out a third domain, for example flood response, and apply the five measures of Section~\ref{sec:abstraction}: unseen-domain transfer, data efficiency, twin consistency, no forgetting, and surface invariance.
+  \item \textbf{Publish and extend.} Release the domain-pack contract so a new hazard or economy can be added by supplying a world schema, an action pack, validator rules and a simulator.
+\end{enumerate}
+
+\subsection{How the economic domain helps the model understand strategy-making}
+The wildfire and economic skins differ in nearly every surface feature (words, units, entities, time scales) while sharing the planning core. A model that scores well on both, and then on a third, can only be doing so by learning what the two have in common: how to read a constrained state, allocate scarce resources over time, hedge uncertainty and revise when an assumption breaks. This is precisely the capability the project is named for.
+
+% =============================================================================
+\section{Technology stack}
+\label{sec:stack}
+\begin{table}[h]
+\centering
+\caption{Technology choices and why.}
+\label{tab:stack}
+\small
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.4cm}p{4.6cm}X}
+\toprule
+Layer & Choice & Reason \\
+\midrule
+Frontend & React 19, TypeScript, Vite, Tailwind, motion & Interactive dashboards \\
+Visuals & Canvas 2D tactical map; WebGL for the landing page & A map that is realistic and moves only with meaning \\
+Backend & FastAPI (Python) & Natural fit with the AI and simulation code \\
+Structured output & Pydantic v2 & Validates model output into a predictable contract \\
+Strategy model & Qwen3-8B + QLoRA, merged bf16 for serving & Open; own the model; no API dependency \\
+Training & PyTorch, Transformers, PEFT, bitsandbytes, TRL & Standard open stack \\
+Constrained decoding & xgrammar~\cite{xgrammar} & Makes invented identifiers impossible at decode time \\
+Simulation & Python, NumPy, custom zone-graph model, networkx & Control, determinism, repeatability \\
+Optimisation & OR-Tools min-cost flow & Standard allocation formulation; strong label source \\
+Real-world data & OpenStreetMap, census tags, Open-Meteo & Open and reproducible \\
+Text matching & rapidfuzz gazetteer & Place resolution with calibrated ambiguity \\
+Serving & Standard-library HTTP server, SSH tunnel & Keeps the model on own hardware \\
+Reliability & Disk cache of real answers, fail-closed fallback & Graceful failure \\
+Testing & pytest (113 tests passing) & Contracts, conservation, validator, API \\
+\bottomrule
+\end{tabularx}
+\end{table}
+The original synopsis proposed calling a commercial LLM API. The project moved to training and hosting an open model, which makes the system reproducible, inspectable and independent of any vendor.
+
+% =============================================================================
+\section{Roadmap}
+\label{sec:roadmap}
+\begin{enumerate}[label=\textbf{Phase \arabic*.}, leftmargin=2cm]
+  \item \textbf{Wildfire, complete (now).} Data, model, validator, simulator, evaluator, dashboard and live serving working end to end.
+  \item \textbf{Strengthen the wildfire phase.} More on-policy preference data and reinforcement learning with the validator and simulator as the reward; stronger teacher plans and expert-written rationales; live replans and tool calls; faster serving.
+  \item \textbf{Make the simulator credible.} Dock against independent simulators (Cell2Fire and SimFire for spread, SUMO for traffic), calibrate against historical fires, and obtain review of the validator rules from emergency-management experts.
+  \item \textbf{Second domain: macro-economics.} Build the domain pack and co-train (Section~\ref{sec:macro}).
+  \item \textbf{The transfer experiment.} Train on two domains, test on a third, with bars fixed in advance.
+  \item \textbf{Operations.} Live data feeds (satellite detections, weather), operator roles, an immutable decision log, multilingual reports, and a smaller model that runs on a laptop.
+  \item \textbf{More hazards and economies.} Tsunami, flood and others through the domain-pack contract.
+\end{enumerate}
+
+% =============================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+\pivot{} turns strategy generation from an act of persuasion into an act of verification. A fine-tuned open model proposes; a deterministic validator filters; a simulator tests; an evaluator measures; a person decides. The first domain, wildfire evacuation, shows the whole loop working: data built from measured, held-out, reproducible evidence; a model that learned the plan format and the keep-or-revise judgment; and a validator and simulator that have been audited independently.
+
+The larger idea is what makes \pivot{} more than another strategy generator. By teaching one model across structurally different domains, using labels that come from verifiers rather than from imitation, and by designing the training so that vocabulary cannot be memorised while constraints and outcomes must be understood, \pivot{} aims at a model that has learned \emph{how plans are made}. Macro-economics is the next domain on that path, a third unseen domain is the test, and the domain-pack contract makes every further crisis cheaper to cover than the last.
+
+% =============================================================================
+\appendix
+\section{Worked example: situation and plan}
+\label{app:example}
+\paragraph{Situation (shortened; a real Almora world).}
+\begin{lstlisting}
+[TASK:plan] You are Pivot, a wildfire response planner. ...
+SITUATION WS-real:almora_in:200736 v0 t=0min
+WEATHER wind=5.4m/s from 279deg temp=31C rh=21% fuel_moisture=4%
+ZONES id pop vulnerable fire_now fire_eta_min(-1=not within horizon)
+Z06 2518 302 1 49
+Z01 10852 1302 0 239
+ROADS id from to length_m capacity_vph status
+R04 Z01 Z06 1386 2400 blocked
+R08 Z04 Z05 2595 2400 open
+R09 Z04 Z06 2741 900 open
+R10 Z05 Z07 1909 2400 open
+SHELTERS id zone free_capacity status
+S00 Z07 8117 open
+RESOURCES id type quantity zone
+RES00 fire_crew 10 Z01
+\end{lstlisting}
+
+\paragraph{Plan (validated against that world by the real validator).}
+\begin{lstlisting}
+{
+  "rationale": "Fire is already in Z06 and R04 is blocked, so move Z06
+                out via R09, R08, R10 to shelter S00 and send crews.",
+  "strategy_name": "Evacuate Z06 first",
+  "assumptions": [],
+  "actions": [
+    {"action_id": "A0", "start_min": 0, "type": "issue_alert",
+     "zone_ids": ["Z06"], "level": "order"},
+    {"action_id": "E1", "start_min": 0, "type": "evacuate_zone",
+     "zone_id": "Z06", "shelter_id": "S00",
+     "route_road_ids": ["R09", "R08", "R10"]},
+    {"action_id": "R_R09", "start_min": 0, "type": "set_road_rule",
+     "road_id": "R09", "rule": "evacuation_only", "end_min": null},
+    {"action_id": "D0", "start_min": 0, "type": "deploy_resource",
+     "resource_id": "RES00", "quantity": 4, "target_zone_id": "Z06"}
+  ]
+}
+\end{lstlisting}
+Route check: R09 joins Z04--Z06, R08 joins Z04--Z05, R10 joins Z05--Z07, so the chain is unbroken from the evacuated zone Z06 to the shelter's zone Z07. Shelter S00 has 8,117 free places for 2,518 people, and four crews are within the ten available.
+
+\section{Illustrative economic scenario (design example)}
+\label{app:econ}
+The following sketches how the same envelope would look in the economic domain. It is an \emph{illustration of the planned format}, not output from a built system.
+\begin{lstlisting}
+SITUATION (supply shock, t=0)
+INDICES  sector  price_idx  supply_days_left  shock
+FOOD     grains  118        21                import route closed
+ENERGY   fuel    131        14                price spike
+RESERVES id      type       quantity   floor
+RSV0     grain   900000 t   300000 t
+BUDGET   available 4.2bn  committed 3.9bn
+SUPPLY PATHS id from to capacity status
+P1 PORT_A CITY_N 40000/wk open
+P2 PORT_B CITY_N 25000/wk blocked
+
+PLAN
+{ "rationale": "Release grain to bridge until imports resume via P1.",
+  "assumptions": ["path P1 stays open", "budget available >= 0.3bn"],
+  "actions": [
+   {"type": "deploy_reserve", "reserve_id": "RSV0",
+    "quantity": 200000, "target": "CITY_N", "start_min": 0},
+   {"type": "place_import_order", "good": "grain",
+    "quantity": 150000, "route": ["P1"], "start_min": 0},
+   {"type": "issue_guidance", "level": "advisory"} ] }
+\end{lstlisting}
+The validator would check that reserve quantity stays above the floor (900,000 minus 200,000 is above 300,000), that path P1 exists, is open and has capacity, that the cost is within budget, and that the assumptions hold. The simulator would then play the shock forward.
+
+\section{Validator error codes (wildfire pack)}
+\begin{longtable}{>{\ttfamily}p{4.8cm}p{9.6cm}}
+\toprule
+\textrm{Code} & Meaning \\
+\midrule
+\endhead
+unknown\_entity & A zone, road, shelter, hospital or resource identifier does not exist in this world \\
+resource\_overbooked & More of a resource is requested than exists \\
+shelter\_capacity\_exceeded & More people are assigned to a shelter than it has room for \\
+shelter\_unavailable & A shelter is closed or full \\
+route\_blocked & A route uses a blocked road \\
+route\_discontinuous & The roads of a route do not form an unbroken chain \\
+route\_closed\_by\_plan & The plan closes a road that one of its own routes uses \\
+conflicting\_actions & Contradictory actions (for example a zone evacuated twice) \\
+assumption\_false & An assumption is not true on the current world \\
+stale\_world\_hash & The plan was written for a different world state \\
+\bottomrule
+\end{longtable}
+
+\section{Where each fact lives, and how to reproduce}
+\label{app:repo}
+\begin{longtable}{>{\ttfamily}p{6.3cm}p{8.1cm}}
+\toprule
+\textrm{File or command} & Contents \\
+\midrule
+\endhead
+ARCHITECTURE.md & Contracts, data flow, gates, simulator, tool architecture \\
+WORKLOG.md & Chronological record of what was done and measured \\
+data/mix\_v2/DATASHEET.md & Dataset design, composition and quality checks \\
+data/mix\_v2/report.json & Row counts, token statistics, design allocation \\
+data/mix\_v2/REVIEW\_PACK.md & 24 plain-English examples for expert review \\
+data/validation/validation\_report.md & Simulator verification and sensitivity \\
+finetune\_kit/ & Training, evaluation, merge and serving scripts \\
+out/eval/validator\_audit/AUDIT.md & Validator audit \\
+DEMO.md & Six-minute demonstration script \\
+\midrule
+python -m pivot.dataset.build & Rebuild the dataset \\
+python -m pivot.dataset.audit & Independent label audit \\
+python -m pivot.eval.validator\_audit & Re-run the validator audit \\
+python -m pivot.nlp.bench & Report-gate benchmark \\
+python -m pivot.api.server & Start the API (port 8000) \\
+scripts/demo.ps1 & Build, open the tunnel, start the API, open the browser \\
+.venv\textbackslash Scripts\textbackslash python -m pytest & Run the 113 tests \\
+\bottomrule
+\end{longtable}
+
+\section{Glossary}
+\begin{description}[leftmargin=3.2cm,style=nextline]
+  \item[Baseline] A simple, non-AI rule (for example, send everyone to the nearest shelter) used as a comparison.
+  \item[CVaR] Conditional value at risk: the average outcome in the worst tail of cases, so a plan is judged on bad luck as well as good.
+  \item[Domain pack] The world schema, action vocabulary, validator rules and simulator that define one kind of event.
+  \item[DPO] Direct preference optimisation: training a model to prefer the better of two answers.
+  \item[Fail closed] When no valid plan is found, show a safe fallback (alert only) rather than an unchecked plan.
+  \item[Held-out] Data or a simulator never used in training or in choosing labels.
+  \item[Isochrone] A line joining places the fire reaches at the same time.
+  \item[LoRA / QLoRA] Training a small adapter on top of a frozen (and, for QLoRA, 4-bit-compressed) model.
+  \item[Planning core] The structure shared by all chaotic planning problems: state, constraints, resources, time and uncertainty.
+  \item[Validator] The deterministic checker that decides whether a plan could be carried out.
+\end{description}
+
+% =============================================================================
+\begin{thebibliography}{99}
+\bibitem{rothermel} R.\ C.\ Rothermel, \emph{A mathematical model for predicting fire spread in wildland fuels}, USDA Forest Service Research Paper INT-115, 1972.
+\bibitem{cvar} R.\ T.\ Rockafellar and S.\ Uryasev, ``Optimization of conditional value-at-risk,'' \emph{Journal of Risk}, 2(3):21--41, 2000.
+\bibitem{lora} E.\ J.\ Hu et al., ``LoRA: Low-rank adaptation of large language models,'' arXiv:2106.09685, 2021.
+\bibitem{qlora} T.\ Dettmers et al., ``QLoRA: Efficient finetuning of quantized LLMs,'' arXiv:2305.14314, 2023.
+\bibitem{qwen3} Qwen Team, ``Qwen3 technical report,'' arXiv:2505.09388, 2025.
+\bibitem{xgrammar} Y.\ Dong et al., ``XGrammar: Flexible and efficient structured generation engine for large language models,'' arXiv:2411.15100, 2024.
+\bibitem{apigen} Z.\ Liu et al., ``APIGen: Automated pipeline for generating verifiable and diverse function-calling datasets,'' arXiv:2406.18518, 2024.
+\bibitem{restem} A.\ Singh et al., ``Beyond human data: Scaling self-training for problem-solving with language models,'' arXiv:2312.06585, 2023.
+\bibitem{ortools} L.\ Perron and V.\ Furnon, \emph{OR-Tools}, Google. \url{https://developers.google.com/optimization}
+\bibitem{osm} OpenStreetMap contributors, \emph{OpenStreetMap}. \url{https://www.openstreetmap.org}
+\bibitem{openmeteo} Open-Meteo, \emph{Historical weather API}. \url{https://open-meteo.com}
+\bibitem{sdg} United Nations, \emph{Transforming our world: the 2030 Agenda for Sustainable Development}, 2015.
+\end{thebibliography}
+
+\end{document}

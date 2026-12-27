@@ -1,0 +1,173 @@
+{
+  "rows": {
+    "sft_train.jsonl": 7000,
+    "sft_dev.jsonl": 500,
+    "dpo_train.jsonl": 4996,
+    "rl_train.jsonl": 7000,
+    "eval_test.jsonl": 400,
+    "eval_ood.jsonl": 400
+  },
+  "per_task": {
+    "plan": {
+      "rows": {
+        "train": 2800,
+        "dev": 200,
+        "test": 160,
+        "ood": 160
+      },
+      "tokens": {
+        "mean": 1321.9,
+        "p95": 2119.2,
+        "max": 2985
+      }
+    },
+    "replan": {
+      "rows": {
+        "train": 1400,
+        "dev": 100,
+        "test": 80,
+        "ood": 80
+      },
+      "tokens": {
+        "mean": 1730.8,
+        "p95": 2877.4,
+        "max": 4055
+      }
+    },
+    "hedge": {
+      "rows": {
+        "train": 1050,
+        "dev": 75,
+        "test": 60,
+        "ood": 60
+      },
+      "tokens": {
+        "mean": 1585.8,
+        "p95": 2498.8,
+        "max": 3280
+      }
+    },
+    "tools": {
+      "rows": {
+        "train": 1050,
+        "dev": 75,
+        "test": 60,
+        "ood": 60
+      },
+      "tokens": {
+        "mean": 1819.4,
+        "p95": 2762.1,
+        "max": 3737
+      }
+    },
+    "scenario": {
+      "rows": {
+        "train": 700,
+        "dev": 50,
+        "test": 40,
+        "ood": 40
+      },
+      "tokens": {
+        "mean": 173.2,
+        "p95": 182.0,
+        "max": 186
+      }
+    }
+  },
+  "sft_train_total_tokens": 9821244,
+  "token_counter": "Qwen/Qwen3-8B",
+  "token_budget": 4096,
+  "dropped_over_budget": {},
+  "scenarios_without_example": {
+    "replan": 25,
+    "hedge": 314
+  },
+  "build_errors": {},
+  "design": {
+    "tier_counts_by_split": {
+      "train": {
+        "moderate": 1024,
+        "serious": 1244,
+        "severe": 892,
+        "trivial": 201
+      },
+      "dev": {
+        "serious": 92,
+        "severe": 67,
+        "moderate": 79,
+        "trivial": 9
+      },
+      "test": {
+        "severe": 55,
+        "serious": 74,
+        "trivial": 12,
+        "moderate": 61
+      },
+      "ood": {
+        "serious": 73,
+        "severe": 51,
+        "trivial": 18,
+        "moderate": 61
+      }
+    },
+    "real_world_share_by_split": {
+      "train": 0.427,
+      "dev": 0.486,
+      "test": 0.599,
+      "ood": 0.0
+    },
+    "allocation": {
+      "train": {
+        "real:paradise_us": 197,
+        "real:lahaina_us": 197,
+        "real:mati_gr": 197,
+        "real:gatlinburg_us": 197,
+        "real:pedrogao_pt": 197,
+        "real:big_bear_us": 197,
+        "real:mussoorie_in": 197,
+        "real:shimla_in": 197,
+        "grid_town": 964,
+        "valley": 963
+      },
+      "dev": {
+        "real:kullu_in": 126,
+        "grid_town": 64,
+        "valley": 63
+      },
+      "test": {
+        "real:almora_in": 61,
+        "real:estes_park_us": 61,
+        "grid_town": 41,
+        "valley": 40
+      },
+      "ood": {
+        "wui_sprawl": 203
+      }
+    }
+  },
+  "label_headroom_plan_train": {
+    "mean_label_minus_best_baseline_AB": 0.0407,
+    "share_label_strictly_better_AB": 0.5,
+    "mean_label_minus_best_baseline_C_heldout": 0.0484,
+    "share_label_strictly_better_C_heldout": 0.43,
+    "label_source_counts": {
+      "search": 837,
+      "or": 574,
+      "baseline": 1389
+    }
+  },
+  "replan_keep_share": 0.37214285714285716,
+  "tool_calls_per_example": {
+    "0": 416,
+    "1": 425,
+    "2": 169,
+    "3": 36,
+    "4": 4
+  },
+  "notes": [
+    "Labels are the best candidate by mean robust score over simulator variants A and B (OR optimum, multi-start search, baselines, optional teacher plans), subject to a non-regression guard.",
+    "Variant C is never used to choose labels; label_headroom_*_C_heldout is the unbiased estimate of label quality.",
+    "Real-geometry worlds use today's OpenStreetMap, so towns are as mapped now (e.g. post-fire Paradise), not as on a historical fire date.",
+    "Replan worlds do not advance time; plans have no decision points; the simulator is not calibrated to a real incident."
+  ]
+}

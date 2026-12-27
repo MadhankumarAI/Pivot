@@ -1,0 +1,32 @@
+# Python
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Web
+web/node_modules/
+web/dist/
+
+# Local machine settings (GPU host for the SSH tunnel)
+scripts/.gpu_host
+
+# Model weights and checkpoints (GBs; publish the adapter on Hugging Face instead)
+out/sft/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Run logs
+*.log
+out/*.err
+out/*.out
+
+# Datasets: the large JSONL splits are rebuilt deterministically by
+# `python -m pivot.dataset.build_mix` (hashes in each manifest.json).
+# Kept: raw_cache (needed for offline reproducible builds), datasheets, reports, manifests.
+data/**/*.jsonl
+finetune_kit/data/*.jsonl

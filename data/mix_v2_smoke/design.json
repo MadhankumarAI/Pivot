@@ -1,0 +1,567 @@
+{
+ "allocation": {
+  "train": {
+   "real:paradise_us": 2,
+   "real:lahaina_us": 2,
+   "real:mati_gr": 2,
+   "real:gatlinburg_us": 2,
+   "real:pedrogao_pt": 2,
+   "real:big_bear_us": 2,
+   "real:mussoorie_in": 2,
+   "real:shimla_in": 1,
+   "grid_town": 9,
+   "valley": 9
+  },
+  "dev": {
+   "real:kullu_in": 5,
+   "grid_town": 3,
+   "valley": 2
+  },
+  "test": {
+   "real:almora_in": 3,
+   "real:estes_park_us": 3,
+   "grid_town": 2,
+   "valley": 2
+  },
+  "ood": {
+   "wui_sprawl": 9
+  }
+ },
+ "per_source": {
+  "train/real:paradise_us": {
+   "n": 2,
+   "tiers": {
+    "serious": 1,
+    "severe": 1
+   },
+   "scanned": 4
+  },
+  "train/real:lahaina_us": {
+   "n": 2,
+   "tiers": {
+    "severe": 1,
+    "serious": 1
+   },
+   "scanned": 2
+  },
+  "train/real:mati_gr": {
+   "n": 2,
+   "tiers": {
+    "severe": 1,
+    "serious": 1
+   },
+   "scanned": 2
+  },
+  "train/real:gatlinburg_us": {
+   "n": 2,
+   "tiers": {
+    "moderate": 1,
+    "severe": 1
+   },
+   "scanned": 2
+  },
+  "train/real:pedrogao_pt": {
+   "n": 2,
+   "tiers": {
+    "serious": 1,
+    "severe": 1
+   },
+   "scanned": 2
+  },
+  "train/real:big_bear_us": {
+   "n": 2,
+   "tiers": {
+    "severe": 1,
+    "serious": 1
+   },
+   "scanned": 5
+  },
+  "train/real:mussoorie_in": {
+   "n": 2,
+   "tiers": {
+    "serious": 1,
+    "moderate": 1
+   },
+   "scanned": 4
+  },
+  "train/real:shimla_in": {
+   "n": 1,
+   "tiers": {
+    "severe": 1
+   },
+   "scanned": 1
+  },
+  "train/grid_town": {
+   "n": 9,
+   "tiers": {
+    "severe": 2,
+    "moderate": 3,
+    "serious": 3,
+    "trivial": 1
+   },
+   "scanned": 18
+  },
+  "train/valley": {
+   "n": 9,
+   "tiers": {
+    "moderate": 3,
+    "serious": 3,
+    "severe": 2,
+    "trivial": 1
+   },
+   "scanned": 47
+  },
+  "dev/real:kullu_in": {
+   "n": 5,
+   "tiers": {
+    "serious": 1,
+    "moderate": 2,
+    "severe": 2
+   },
+   "scanned": 62
+  },
+  "dev/grid_town": {
+   "n": 3,
+   "tiers": {
+    "moderate": 1,
+    "serious": 1,
+    "severe": 1
+   },
+   "scanned": 13
+  },
+  "dev/valley": {
+   "n": 2,
+   "tiers": {
+    "serious": 1,
+    "moderate": 1
+   },
+   "scanned": 2
+  },
+  "test/real:almora_in": {
+   "n": 3,
+   "tiers": {
+    "severe": 1,
+    "moderate": 1,
+    "serious": 1
+   },
+   "scanned": 26
+  },
+  "test/real:estes_park_us": {
+   "n": 3,
+   "tiers": {
+    "trivial": 1,
+    "severe": 1,
+    "serious": 1
+   },
+   "scanned": 4
+  },
+  "test/grid_town": {
+   "n": 2,
+   "tiers": {
+    "moderate": 1,
+    "severe": 1
+   },
+   "scanned": 2
+  },
+  "test/valley": {
+   "n": 2,
+   "tiers": {
+    "moderate": 1,
+    "serious": 1
+   },
+   "scanned": 2
+  },
+  "ood/wui_sprawl": {
+   "n": 9,
+   "tiers": {
+    "serious": 3,
+    "severe": 2,
+    "moderate": 3,
+    "trivial": 1
+   },
+   "scanned": 89
+  }
+ },
+ "worlds": {
+  "train": [
+   {
+    "family": "real:mussoorie_in",
+    "seed": 3,
+    "difficulty": 0.02296,
+    "tier": "moderate"
+   },
+   {
+    "family": "valley",
+    "seed": 3,
+    "difficulty": 0.02011,
+    "tier": "moderate"
+   },
+   {
+    "family": "real:big_bear_us",
+    "seed": 0,
+    "difficulty": 0.13446,
+    "tier": "severe"
+   },
+   {
+    "family": "real:pedrogao_pt",
+    "seed": 0,
+    "difficulty": 0.05972,
+    "tier": "serious"
+   },
+   {
+    "family": "grid_town",
+    "seed": 4,
+    "difficulty": 0.11713,
+    "tier": "serious"
+   },
+   {
+    "family": "grid_town",
+    "seed": 10,
+    "difficulty": 0.25993,
+    "tier": "severe"
+   },
+   {
+    "family": "grid_town",
+    "seed": 8,
+    "difficulty": 0.04333,
+    "tier": "serious"
+   },
+   {
+    "family": "grid_town",
+    "seed": 12,
+    "difficulty": 0.00441,
+    "tier": "trivial"
+   },
+   {
+    "family": "real:mussoorie_in",
+    "seed": 0,
+    "difficulty": 0.10265,
+    "tier": "serious"
+   },
+   {
+    "family": "grid_town",
+    "seed": 2,
+    "difficulty": 0.01137,
+    "tier": "moderate"
+   },
+   {
+    "family": "valley",
+    "seed": 4,
+    "difficulty": 0.00781,
+    "tier": "moderate"
+   },
+   {
+    "family": "valley",
+    "seed": 7,
+    "difficulty": 0.12514,
+    "tier": "severe"
+   },
+   {
+    "family": "valley",
+    "seed": 1,
+    "difficulty": 0.07561,
+    "tier": "serious"
+   },
+   {
+    "family": "real:shimla_in",
+    "seed": 0,
+    "difficulty": 0.28175,
+    "tier": "severe"
+   },
+   {
+    "family": "valley",
+    "seed": 46,
+    "difficulty": 0.00424,
+    "tier": "trivial"
+   },
+   {
+    "family": "valley",
+    "seed": 6,
+    "difficulty": 0.28107,
+    "tier": "severe"
+   },
+   {
+    "family": "real:paradise_us",
+    "seed": 0,
+    "difficulty": 0.0559,
+    "tier": "serious"
+   },
+   {
+    "family": "valley",
+    "seed": 0,
+    "difficulty": 0.01303,
+    "tier": "moderate"
+   },
+   {
+    "family": "real:lahaina_us",
+    "seed": 0,
+    "difficulty": 0.21042,
+    "tier": "severe"
+   },
+   {
+    "family": "valley",
+    "seed": 13,
+    "difficulty": 0.08707,
+    "tier": "serious"
+   },
+   {
+    "family": "grid_town",
+    "seed": 3,
+    "difficulty": 0.01111,
+    "tier": "moderate"
+   },
+   {
+    "family": "real:mati_gr",
+    "seed": 0,
+    "difficulty": 0.16164,
+    "tier": "severe"
+   },
+   {
+    "family": "real:gatlinburg_us",
+    "seed": 0,
+    "difficulty": 0.03789,
+    "tier": "moderate"
+   },
+   {
+    "family": "grid_town",
+    "seed": 6,
+    "difficulty": 0.07761,
+    "tier": "serious"
+   },
+   {
+    "family": "grid_town",
+    "seed": 17,
+    "difficulty": 0.01586,
+    "tier": "moderate"
+   },
+   {
+    "family": "real:mati_gr",
+    "seed": 1,
+    "difficulty": 0.08699,
+    "tier": "serious"
+   },
+   {
+    "family": "grid_town",
+    "seed": 0,
+    "difficulty": 0.19997,
+    "tier": "severe"
+   },
+   {
+    "family": "real:pedrogao_pt",
+    "seed": 1,
+    "difficulty": 0.2035,
+    "tier": "severe"
+   },
+   {
+    "family": "valley",
+    "seed": 2,
+    "difficulty": 0.05615,
+    "tier": "serious"
+   },
+   {
+    "family": "real:big_bear_us",
+    "seed": 4,
+    "difficulty": 0.09354,
+    "tier": "serious"
+   },
+   {
+    "family": "real:paradise_us",
+    "seed": 3,
+    "difficulty": 0.1451,
+    "tier": "severe"
+   },
+   {
+    "family": "real:lahaina_us",
+    "seed": 1,
+    "difficulty": 0.06518,
+    "tier": "serious"
+   },
+   {
+    "family": "real:gatlinburg_us",
+    "seed": 1,
+    "difficulty": 0.13038,
+    "tier": "severe"
+   }
+  ],
+  "dev": [
+   {
+    "family": "valley",
+    "seed": 100000,
+    "difficulty": 0.08858,
+    "tier": "serious"
+   },
+   {
+    "family": "real:kullu_in",
+    "seed": 100001,
+    "difficulty": 0.01788,
+    "tier": "moderate"
+   },
+   {
+    "family": "real:kullu_in",
+    "seed": 100008,
+    "difficulty": 0.19677,
+    "tier": "severe"
+   },
+   {
+    "family": "grid_town",
+    "seed": 100001,
+    "difficulty": 0.05844,
+    "tier": "serious"
+   },
+   {
+    "family": "grid_town",
+    "seed": 100000,
+    "difficulty": 0.01242,
+    "tier": "moderate"
+   },
+   {
+    "family": "valley",
+    "seed": 100001,
+    "difficulty": 0.02465,
+    "tier": "moderate"
+   },
+   {
+    "family": "real:kullu_in",
+    "seed": 100000,
+    "difficulty": 0.05542,
+    "tier": "serious"
+   },
+   {
+    "family": "real:kullu_in",
+    "seed": 100060,
+    "difficulty": 0.01029,
+    "tier": "moderate"
+   },
+   {
+    "family": "grid_town",
+    "seed": 100012,
+    "difficulty": 0.45,
+    "tier": "severe"
+   },
+   {
+    "family": "real:kullu_in",
+    "seed": 100061,
+    "difficulty": 0.34716,
+    "tier": "severe"
+   }
+  ],
+  "test": [
+   {
+    "family": "grid_town",
+    "seed": 200001,
+    "difficulty": 0.17377,
+    "tier": "severe"
+   },
+   {
+    "family": "real:almora_in",
+    "seed": 200009,
+    "difficulty": 0.0224,
+    "tier": "moderate"
+   },
+   {
+    "family": "valley",
+    "seed": 200000,
+    "difficulty": 0.01794,
+    "tier": "moderate"
+   },
+   {
+    "family": "real:estes_park_us",
+    "seed": 200003,
+    "difficulty": 0.09385,
+    "tier": "serious"
+   },
+   {
+    "family": "real:almora_in",
+    "seed": 200025,
+    "difficulty": 0.04029,
+    "tier": "serious"
+   },
+   {
+    "family": "real:almora_in",
+    "seed": 200000,
+    "difficulty": 0.20146,
+    "tier": "severe"
+   },
+   {
+    "family": "valley",
+    "seed": 200001,
+    "difficulty": 0.05136,
+    "tier": "serious"
+   },
+   {
+    "family": "real:estes_park_us",
+    "seed": 200000,
+    "difficulty": 0.00219,
+    "tier": "trivial"
+   },
+   {
+    "family": "grid_town",
+    "seed": 200000,
+    "difficulty": 0.01244,
+    "tier": "moderate"
+   },
+   {
+    "family": "real:estes_park_us",
+    "seed": 200001,
+    "difficulty": 0.24581,
+    "tier": "severe"
+   }
+  ],
+  "ood": [
+   {
+    "family": "wui_sprawl",
+    "seed": 300018,
+    "difficulty": 0.03855,
+    "tier": "moderate"
+   },
+   {
+    "family": "wui_sprawl",
+    "seed": 300006,
+    "difficulty": 0.066,
+    "tier": "serious"
+   },
+   {
+    "family": "wui_sprawl",
+    "seed": 300000,
+    "difficulty": 0.05617,
+    "tier": "serious"
+   },
+   {
+    "family": "wui_sprawl",
+    "seed": 300088,
+    "difficulty": 0.00281,
+    "tier": "trivial"
+   },
+   {
+    "family": "wui_sprawl",
+    "seed": 300008,
+    "difficulty": 0.02176,
+    "tier": "moderate"
+   },
+   {
+    "family": "wui_sprawl",
+    "seed": 300026,
+    "difficulty": 0.10436,
+    "tier": "serious"
+   },
+   {
+    "family": "wui_sprawl",
+    "seed": 300001,
+    "difficulty": 0.13079,
+    "tier": "severe"
+   },
+   {
+    "family": "wui_sprawl",
+    "seed": 300002,
+    "difficulty": 0.13225,
+    "tier": "severe"
+   },
+   {
+    "family": "wui_sprawl",
+    "seed": 300020,
+    "difficulty": 0.02045,
+    "tier": "moderate"
+   }
+  ]
+ }
+}

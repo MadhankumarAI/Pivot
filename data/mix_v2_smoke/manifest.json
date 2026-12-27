@@ -1,0 +1,395 @@
+{
+  "config": {
+    "out_dir": "data/mix_v2_smoke",
+    "seed": 0,
+    "sizes": {
+      "train": 60,
+      "dev": 16,
+      "test": 16,
+      "ood": 12
+    },
+    "shares": {
+      "plan": 0.4,
+      "replan": 0.2,
+      "hedge": 0.15,
+      "tools": 0.15,
+      "scenario": 0.1
+    },
+    "real_share": {
+      "train": 0.45,
+      "dev": 0.5,
+      "test": 0.6,
+      "ood": 0.0
+    },
+    "train_families": [
+      "grid_town",
+      "valley"
+    ],
+    "ood_family": "wui_sprawl",
+    "real_cache": "D:\\Pivot\\data\\raw_cache",
+    "use_real": true,
+    "n_random": 2,
+    "search_iters": 12,
+    "hedge_search_iters": 8,
+    "n_runs": 2,
+    "token_budget": 4096,
+    "workers": 10,
+    "tokenizer": null,
+    "imported_candidates": null
+  },
+  "schema_version": "0.1.0",
+  "sim_version": "0.1.0",
+  "raw_data": {
+    "almora_in": {
+      "osm_sha256": {
+        "roads": "33c41de1fe5927aa457a8db1e8085a346bee564386912a52eae6a4eea01a2ed6",
+        "amenities": "fb99a553f5d5bb4c601d20d53c14b0cf64c7f84502ff04d0234724985c11779b",
+        "buildings": "4602f07d02a461c1c3339340029661165530bbb4dfe32eda1b824f0673337976"
+      },
+      "overpass_timestamp": "2026-10-26T05:34:40Z",
+      "weather_sha256": "5e3da90c372ca1c725d9891e8b07013632c102a07a2c9ef47af59b2cfd6530ab",
+      "stats": {
+        "population_basis": "census_tag_dasymetric",
+        "population_census_tag": {
+          "population": 34122,
+          "date": null,
+          "source": null,
+          "name": "Almora"
+        },
+        "population_estimate_from_buildings": 1395,
+        "census_over_estimate_ratio": 24.448,
+        "osm_building_coverage": 0.041,
+        "residential_buildings": 528,
+        "zones": 8,
+        "roads": 11,
+        "population_total": 34117,
+        "population_dropped_unconnected": 0,
+        "shelters_tagged": 0,
+        "hospitals_tagged": 13,
+        "fire_stations": 0
+      },
+      "split": "test"
+    },
+    "big_bear_us": {
+      "osm_sha256": {
+        "roads": "61a0fbc1f811ff2c633c414abb46209b6d5090ab193235dd4576d908f162af3e",
+        "amenities": "e2d4ffd0640432d6bfd9171d3881949ee96dc909c4eca4b6ef3809d6b4b883b2",
+        "buildings": "bab03206a34708eb54b6a35e5f031229eb2aac3e4b34fb96197190aa4fac4f1a"
+      },
+      "overpass_timestamp": "2026-10-26T05:14:20Z",
+      "weather_sha256": "dc541b7bf6f5212d8aeaf72c6a5ab9ebacf8f7496c4e0fbd2725ac4936370720",
+      "stats": {
+        "population_basis": "census_tag_dasymetric",
+        "population_census_tag": {
+          "population": 5046,
+          "date": "2020",
+          "source": "US Census Bureau",
+          "name": "Big Bear Lake"
+        },
+        "population_estimate_from_buildings": 9350,
+        "census_over_estimate_ratio": 0.54,
+        "osm_building_coverage": 1.853,
+        "residential_buildings": 6465,
+        "zones": 16,
+        "roads": 23,
+        "population_total": 5040,
+        "population_dropped_unconnected": 0,
+        "shelters_tagged": 7,
+        "hospitals_tagged": 1,
+        "fire_stations": 4
+      },
+      "split": "train"
+    },
+    "estes_park_us": {
+      "osm_sha256": {
+        "roads": "23a073a1d31b3de193228ee0704ba05b3e65864f7d71d7b1af9224ebcd77fd9c",
+        "amenities": "f1b2145090385fbdad0a8fe59d05efda9a9a65a3ae736896be493f9ff68b5365",
+        "buildings": "2ebac7e354f0149173c2af90db27cca75e064f68f45c7319f73e916f337512e6"
+      },
+      "overpass_timestamp": "2026-10-26T05:37:51Z",
+      "weather_sha256": "7a9b7e2c8e3d9cc02a7a3168ab40421db33ad8ce1576e06059fd5a121467266b",
+      "stats": {
+        "population_basis": "census_tag_dasymetric",
+        "population_census_tag": {
+          "population": 6006,
+          "date": "2006",
+          "source": "US Census",
+          "name": "Estes Park"
+        },
+        "population_estimate_from_buildings": 8581,
+        "census_over_estimate_ratio": 0.7,
+        "osm_building_coverage": 1.429,
+        "residential_buildings": 5166,
+        "zones": 16,
+        "roads": 27,
+        "population_total": 6024,
+        "population_dropped_unconnected": 0,
+        "shelters_tagged": 9,
+        "hospitals_tagged": 2,
+        "fire_stations": 0
+      },
+      "split": "test"
+    },
+    "gatlinburg_us": {
+      "osm_sha256": {
+        "roads": "070dbc7c360bf7aebfb74295e133b15a59116f00893514c2521f0a109029c228",
+        "amenities": "0fa36e1c7fad60914371dc83291db588f5aefb9d32d22cc24e6bb2eeb55a7b5a",
+        "buildings": "e04b614134a65f12076d7f09d40285d08f88fa5eac359536e4f9b40b2968db85"
+      },
+      "overpass_timestamp": "2026-10-26T05:10:15Z",
+      "weather_sha256": "87251b71b197cd9eb856fe95255a0351fed380db1129b08c414bc43f45ebef38",
+      "stats": {
+        "population_basis": "census_tag_dasymetric",
+        "population_census_tag": {
+          "population": 3577,
+          "date": "2020",
+          "source": "US Census",
+          "name": "Gatlinburg"
+        },
+        "population_estimate_from_buildings": 3971,
+        "census_over_estimate_ratio": 0.901,
+        "osm_building_coverage": 1.11,
+        "residential_buildings": 1201,
+        "zones": 8,
+        "roads": 13,
+        "population_total": 3574,
+        "population_dropped_unconnected": 0,
+        "shelters_tagged": 6,
+        "hospitals_tagged": 1,
+        "fire_stations": 3
+      },
+      "split": "train"
+    },
+    "kullu_in": {
+      "osm_sha256": {
+        "roads": "b61a4b87f2fe8fee7de537a5834cb1f24d783269b1bb8f9ceb0d93ba07a21daa",
+        "amenities": "5def400d557144d5b049488ba4e7ec2e451ca9364ca5b55ee7d7b240c670bebb",
+        "buildings": "a10dc6371c80d045ec968997e4c93085529dff343a70c84e9338d8f38407f27d"
+      },
+      "overpass_timestamp": "2026-10-26T05:25:18Z",
+      "weather_sha256": "a0d2c8e15c08181b6d20280f6edb5aec4599a5bdfda7e83bdaf123a4fefdac55",
+      "stats": {
+        "population_basis": "census_tag_roads_proxy",
+        "population_census_tag": {
+          "population": 18000,
+          "date": null,
+          "source": null,
+          "name": "Kullu"
+        },
+        "population_estimate_from_buildings": null,
+        "census_over_estimate_ratio": null,
+        "osm_building_coverage": null,
+        "residential_buildings": 43,
+        "zones": 14,
+        "roads": 21,
+        "population_total": 17994,
+        "population_dropped_unconnected": 0,
+        "shelters_tagged": 2,
+        "hospitals_tagged": 12,
+        "fire_stations": 0
+      },
+      "split": "dev"
+    },
+    "lahaina_us": {
+      "osm_sha256": {
+        "roads": "c3c066cf383c8add0b74066ae8a1051d9ee55094b4ec4203a6ce8f5658dfb3ee",
+        "amenities": "6efa6d54dfaaa7720cbccd4ca02872b8194ab26353b446dd4b774317d276a237",
+        "buildings": "beed5f7e2b46ef7172fbe290479613f88e4930ae8528488a6a7a8b3bdb60ca0a"
+      },
+      "overpass_timestamp": "2026-10-26T05:04:09Z",
+      "weather_sha256": "891aec5e5254fbc8a76af7fa014016d6e361a0d154bd7d0a0d716ac7dfb10e6d",
+      "stats": {
+        "population_basis": "census_tag_dasymetric",
+        "population_census_tag": {
+          "population": 12702,
+          "date": "2020",
+          "source": null,
+          "name": "Lahaina"
+        },
+        "population_estimate_from_buildings": 2978,
+        "census_over_estimate_ratio": 4.265,
+        "osm_building_coverage": 0.234,
+        "residential_buildings": 1503,
+        "zones": 9,
+        "roads": 11,
+        "population_total": 12391,
+        "population_dropped_unconnected": 307,
+        "shelters_tagged": 12,
+        "hospitals_tagged": 0,
+        "fire_stations": 1
+      },
+      "split": "train"
+    },
+    "mati_gr": {
+      "osm_sha256": {
+        "roads": "6125273073063bcea4cef3f0bdbc2fac60fc78798fcc45c49d7d80bfe7195891",
+        "amenities": "15b4ea2ec027f253075bb76ff9d543fdc3b43e3042966e2ad3258eccd20cc39d",
+        "buildings": "b22b8b659c78ce5bd1f0d2cd35cfb4b2d24fdc3326b969bb48b0451e2b3a65e7"
+      },
+      "overpass_timestamp": "2026-10-26T05:06:55Z",
+      "weather_sha256": "8aa2108cfe6e77ce78fbe6ee0a08fe083cb1dcdc66dc08ee26e469a079b0749b",
+      "stats": {
+        "population_basis": "buildings_assumed",
+        "population_census_tag": null,
+        "population_estimate_from_buildings": 4947,
+        "census_over_estimate_ratio": null,
+        "osm_building_coverage": null,
+        "residential_buildings": 2997,
+        "zones": 16,
+        "roads": 28,
+        "population_total": 4938,
+        "population_dropped_unconnected": 0,
+        "shelters_tagged": 9,
+        "hospitals_tagged": 1,
+        "fire_stations": 3
+      },
+      "split": "train"
+    },
+    "mussoorie_in": {
+      "osm_sha256": {
+        "roads": "46f3bf315b9a306d7454faa000cab2c4c68543e011978dd5c811b5b8fc643275",
+        "amenities": "885a51eaa089b4f9bd13ad45c1528f35e4639c728be449a76ca612bf11bca306",
+        "buildings": "cffcd360925e0655e013342f23db7303af2b6fb598ca5f328c909b72985dfaba"
+      },
+      "overpass_timestamp": "2026-10-26T05:18:21Z",
+      "weather_sha256": "a79fcab57bea70aa48fba259620d4be60678452802b10173d525d356390f7c65",
+      "stats": {
+        "population_basis": "census_tag_roads_proxy",
+        "population_census_tag": {
+          "population": 26609,
+          "date": null,
+          "source": null,
+          "name": "Mussoorie"
+        },
+        "population_estimate_from_buildings": null,
+        "census_over_estimate_ratio": null,
+        "osm_building_coverage": null,
+        "residential_buildings": 155,
+        "zones": 14,
+        "roads": 20,
+        "population_total": 26603,
+        "population_dropped_unconnected": 0,
+        "shelters_tagged": 15,
+        "hospitals_tagged": 3,
+        "fire_stations": 1
+      },
+      "split": "train"
+    },
+    "paradise_us": {
+      "osm_sha256": {
+        "roads": "6af7ca00dcfb5b9ca9dab66c83e3a9ab777e35294e8ddd4c871b90618597b7e7",
+        "amenities": "32f58f03b244d7788d32a884e084b9e2cc14b5b851166699d04550895d604d62",
+        "buildings": "a23762578fc88a2e28a52ba150d0965a5010e5619ff4994ff8dcfb79eaf1e007"
+      },
+      "overpass_timestamp": "2026-10-26T04:51:51Z",
+      "weather_sha256": "9f7eaf0a28ed04d660e60e2ad9f2843c844596c54f15d1bf921cbf50f4a2d61d",
+      "stats": {
+        "population_basis": "census_tag_dasymetric",
+        "population_census_tag": {
+          "population": 4764,
+          "date": "2020",
+          "source": "US Census",
+          "name": "Paradise"
+        },
+        "population_estimate_from_buildings": 2304,
+        "census_over_estimate_ratio": 2.068,
+        "osm_building_coverage": 0.484,
+        "residential_buildings": 1254,
+        "zones": 8,
+        "roads": 13,
+        "population_total": 4760,
+        "population_dropped_unconnected": 0,
+        "shelters_tagged": 11,
+        "hospitals_tagged": 3,
+        "fire_stations": 3
+      },
+      "split": "train"
+    },
+    "pedrogao_pt": {
+      "osm_sha256": {
+        "roads": "f4be9562c291fc4d2108d1b4977bb3175afc3355491f30f339070c73154e0a90",
+        "amenities": "402fbf770b10122879619a40f44664e8a4054e8de12c17ba26635597bbeb8e63",
+        "buildings": "26af8cf9061f483a93afedbded2f035e7963cbd0302a7fba89c05ee87a5dc046"
+      },
+      "overpass_timestamp": "2026-10-26T05:12:14Z",
+      "weather_sha256": "154ef35b46de7593bfae1c595b6cf74896971207d0a049f7e16548fa0fcfecce",
+      "stats": {
+        "population_basis": "census_tag_dasymetric",
+        "population_census_tag": {
+          "population": 1046,
+          "date": "2021",
+          "source": "INE",
+          "name": "Pedr\u00f3g\u00e3o Grande"
+        },
+        "population_estimate_from_buildings": 687,
+        "census_over_estimate_ratio": 1.522,
+        "osm_building_coverage": 0.657,
+        "residential_buildings": 476,
+        "zones": 8,
+        "roads": 12,
+        "population_total": 1052,
+        "population_dropped_unconnected": 0,
+        "shelters_tagged": 9,
+        "hospitals_tagged": 0,
+        "fire_stations": 1
+      },
+      "split": "train"
+    },
+    "shimla_in": {
+      "osm_sha256": {
+        "roads": "12ca8b1913076368190af56e9161533641b4e4b439bc67712cfb06345db62aee",
+        "amenities": "ee7b82221d3fe16ae5314b7313e169978ad0bca8e79e0484382d514509bc0352",
+        "buildings": "603bb0020b9142675fe2872859f6bc79bcc6627d89baa4ba56a49166a7473f7a"
+      },
+      "overpass_timestamp": "2026-10-26T05:22:13Z",
+      "weather_sha256": "fb028f27112897510c72804751247ed604a3c1d95be5fdf782b9834b5880b445",
+      "stats": {
+        "population_basis": "census_tag_dasymetric",
+        "population_census_tag": {
+          "population": 170000,
+          "date": null,
+          "source": null,
+          "name": "Shimla"
+        },
+        "population_estimate_from_buildings": 15978,
+        "census_over_estimate_ratio": 10.639,
+        "osm_building_coverage": 0.094,
+        "residential_buildings": 6644,
+        "zones": 16,
+        "roads": 28,
+        "population_total": 169993,
+        "population_dropped_unconnected": 0,
+        "shelters_tagged": 25,
+        "hospitals_tagged": 30,
+        "fire_stations": 1
+      },
+      "split": "train"
+    }
+  },
+  "files": {
+    "sft_train.jsonl": {
+      "rows": 60,
+      "sha256": "bd115ece697b203cecf2426890b0a49e6101cd696888d4c330bfce67e02ecad4"
+    },
+    "sft_dev.jsonl": {
+      "rows": 15,
+      "sha256": "0f48d6ab03edeae5720f9b10d85021c85b5763a3ec1c3379408207549395200a"
+    },
+    "dpo_train.jsonl": {
+      "rows": 44,
+      "sha256": "4406ef1ea3f6c39c8ab47f8e800037f3ab2526158c16aeabfa58bd966cf62e1f"
+    },
+    "rl_train.jsonl": {
+      "rows": 60,
+      "sha256": "a18344becaa4f334ca89c0cf94836f26c437ac9d27f997c52d2a1730b730c812"
+    },
+    "eval_test.jsonl": {
+      "rows": 15,
+      "sha256": "53563ad4a19de53aabe689b9d879e080d87481c83f07bafca2602d11a1649ccd"
+    },
+    "eval_ood.jsonl": {
+      "rows": 12,
+      "sha256": "586fe4aa451bf62deab47431d6403eb54bc78e19d72f57f0e6c2c650d6bb0681"
+    }
+  }
+}

@@ -1,0 +1,553 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-26T05:29:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 146758959,
+  "center": {
+    "lat": 31.9613844,
+    "lon": 77.1110215
+  },
+  "tags": {
+    "building": "transportation"
+  }
+},
+{
+  "type": "way",
+  "id": 354604150,
+  "center": {
+    "lat": 31.9593645,
+    "lon": 77.1095368
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 354604152,
+  "center": {
+    "lat": 31.9589554,
+    "lon": 77.1094143
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 354604155,
+  "center": {
+    "lat": 31.9603070,
+    "lon": 77.1140650
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 420326139,
+  "center": {
+    "lat": 31.9557891,
+    "lon": 77.1094510
+  },
+  "tags": {
+    "addr:city": "Kullu",
+    "addr:postcode": "175101",
+    "addr:street": "Dhalpur",
+    "amenity": "community_centre",
+    "building": "yes",
+    "name": "Lal Chand Prarthi Kala Kendra",
+    "operator": "MC Kullu"
+  }
+},
+{
+  "type": "way",
+  "id": 420330548,
+  "center": {
+    "lat": 31.9558202,
+    "lon": 77.1080911
+  },
+  "tags": {
+    "addr:city": "Kullu",
+    "addr:housenumber": "OLS School",
+    "addr:postcode": "175101",
+    "addr:street": "Upper Dhalpur",
+    "building": "school",
+    "building:levels": "3",
+    "name": "Our Lady of the Snows"
+  }
+},
+{
+  "type": "way",
+  "id": 437648088,
+  "center": {
+    "lat": 31.9617445,
+    "lon": 77.1106720
+  },
+  "tags": {
+    "amenity": "fuel",
+    "building": "roof",
+    "fuel:diesel": "yes",
+    "name": "Kullu bus station fuel station"
+  }
+},
+{
+  "type": "way",
+  "id": 437648089,
+  "center": {
+    "lat": 31.9616965,
+    "lon": 77.1104336
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "toilets",
+    "building": "yes",
+    "changing_table": "no",
+    "fee": "no",
+    "name": "Sulabh Toilets and Bathrooms",
+    "operator": "Sulabh",
+    "toilets:disposal": "flush"
+  }
+},
+{
+  "type": "way",
+  "id": 444066248,
+  "center": {
+    "lat": 31.9564256,
+    "lon": 77.1118837
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066249,
+  "center": {
+    "lat": 31.9564108,
+    "lon": 77.1122864
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066250,
+  "center": {
+    "lat": 31.9569191,
+    "lon": 77.1124204
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066251,
+  "center": {
+    "lat": 31.9569511,
+    "lon": 77.1121572
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066252,
+  "center": {
+    "lat": 31.9597006,
+    "lon": 77.1150334
+  },
+  "tags": {
+    "amenity": "crematorium",
+    "building": "roof",
+    "note": "This is a burning ghat with a roof. This is the best tagging I could come up with."
+  }
+},
+{
+  "type": "way",
+  "id": 444066253,
+  "center": {
+    "lat": 31.9566145,
+    "lon": 77.1123278
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066254,
+  "center": {
+    "lat": 31.9568038,
+    "lon": 77.1125948
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066255,
+  "center": {
+    "lat": 31.9574005,
+    "lon": 77.1115904
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066256,
+  "center": {
+    "lat": 31.9568616,
+    "lon": 77.1120783
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066257,
+  "center": {
+    "lat": 31.9565069,
+    "lon": 77.1123078
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066258,
+  "center": {
+    "lat": 31.9568537,
+    "lon": 77.1118829
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066259,
+  "center": {
+    "lat": 31.9566801,
+    "lon": 77.1123247
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066260,
+  "center": {
+    "lat": 31.9570286,
+    "lon": 77.1113080
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066261,
+  "center": {
+    "lat": 31.9567758,
+    "lon": 77.1124026
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066262,
+  "center": {
+    "lat": 31.9562680,
+    "lon": 77.1122664
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066263,
+  "center": {
+    "lat": 31.9574826,
+    "lon": 77.1112445
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066264,
+  "center": {
+    "lat": 31.9570756,
+    "lon": 77.1122193
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 444066265,
+  "center": {
+    "lat": 31.9570900,
+    "lon": 77.1116912
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 615429900,
+  "center": {
+    "lat": 31.9622795,
+    "lon": 77.1131253
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 747087255,
+  "center": {
+    "lat": 31.9443511,
+    "lon": 77.1093719
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 749323922,
+  "center": {
+    "lat": 31.9384456,
+    "lon": 77.1111822
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 818296966,
+  "center": {
+    "lat": 31.9614891,
+    "lon": 77.1115157
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 818296967,
+  "center": {
+    "lat": 31.9480061,
+    "lon": 77.1250258
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 818296991,
+  "center": {
+    "lat": 31.9535918,
+    "lon": 77.1110362
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 818296992,
+  "center": {
+    "lat": 31.9534694,
+    "lon": 77.1097309
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 818296994,
+  "center": {
+    "lat": 31.9550588,
+    "lon": 77.1119118
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 818297016,
+  "center": {
+    "lat": 31.9452015,
+    "lon": 77.1097800
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 818297017,
+  "center": {
+    "lat": 31.9451208,
+    "lon": 77.1098288
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 818297018,
+  "center": {
+    "lat": 31.9540886,
+    "lon": 77.1113708
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 818297019,
+  "center": {
+    "lat": 31.9543043,
+    "lon": 77.1112672
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 818297022,
+  "center": {
+    "lat": 31.9562591,
+    "lon": 77.1129021
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1065033319,
+  "center": {
+    "lat": 31.9621930,
+    "lon": 77.1086464
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1065033320,
+  "center": {
+    "lat": 31.9625969,
+    "lon": 77.1087683
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1065033321,
+  "center": {
+    "lat": 31.9627318,
+    "lon": 77.1085297
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1065033322,
+  "center": {
+    "lat": 31.9626026,
+    "lon": 77.1084479
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1065033323,
+  "center": {
+    "lat": 31.9632062,
+    "lon": 77.1072985
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1065033324,
+  "center": {
+    "lat": 31.9635185,
+    "lon": 77.1071556
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1065033325,
+  "center": {
+    "lat": 31.9639429,
+    "lon": 77.1065475
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1065033326,
+  "center": {
+    "lat": 31.9640168,
+    "lon": 77.1069183
+  },
+  "tags": {
+    "building": "yes"
+  }
+}
+
+  ]
+}

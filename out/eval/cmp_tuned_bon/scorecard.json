@@ -1,0 +1,448 @@
+{
+  "n_rows": {
+    "plan": 40,
+    "replan": 25,
+    "hedge": 15
+  },
+  "errors": [],
+  "validity": {
+    "plan": {
+      "n": 40,
+      "parse_rate": 0.925,
+      "schema_rate": 0.925,
+      "semantic_valid_rate": 0.8,
+      "hallucinated_id_rate": 0.0,
+      "issue_counts": {
+        "shelter_capacity_exceeded": 3,
+        "route_discontinuous": 4
+      }
+    },
+    "hedge": {
+      "n": 15,
+      "parse_rate": 1.0,
+      "schema_rate": 1.0,
+      "semantic_valid_rate": 0.9333,
+      "hallucinated_id_rate": 0.0,
+      "issue_counts": {
+        "shelter_capacity_exceeded": 1
+      }
+    },
+    "replan": {
+      "n": 25,
+      "parse_rate": 1.0,
+      "schema_rate": 1.0,
+      "semantic_valid_rate": 0.84,
+      "hallucinated_id_rate": 0.0,
+      "issue_counts": {
+        "shelter_capacity_exceeded": 4,
+        "route_discontinuous": 1,
+        "shelter_unavailable": 1
+      }
+    }
+  },
+  "plan": {
+    "A": {
+      "gain_over_best_baseline": {
+        "n": 40,
+        "mean": -0.0351,
+        "ci95": [
+          -0.0744,
+          0.003
+        ]
+      },
+      "gain_valid_plans_only": {
+        "n": 32,
+        "mean": -0.0023,
+        "ci95": [
+          -0.0435,
+          0.0306
+        ]
+      },
+      "win_rate": 0.325,
+      "loss_rate": 0.375,
+      "harm_rate": 0.05,
+      "gap_closed": {
+        "n": 24,
+        "value": 0.4858,
+        "ci95": [
+          0.271,
+          0.7235
+        ]
+      },
+      "gain_ci_low": -0.0744,
+      "gap_closed_value": 0.4858
+    },
+    "B": {
+      "gain_over_best_baseline": {
+        "n": 40,
+        "mean": -0.0172,
+        "ci95": [
+          -0.0551,
+          0.0228
+        ]
+      },
+      "gain_valid_plans_only": {
+        "n": 32,
+        "mean": 0.0168,
+        "ci95": [
+          -0.013,
+          0.0537
+        ]
+      },
+      "win_rate": 0.35,
+      "loss_rate": 0.35,
+      "harm_rate": 0.025,
+      "gap_closed": {
+        "n": 24,
+        "value": 0.6157,
+        "ci95": [
+          0.3805,
+          0.8339
+        ]
+      },
+      "gain_ci_low": -0.0551,
+      "gap_closed_value": 0.6157
+    },
+    "C": {
+      "gain_over_best_baseline": {
+        "n": 40,
+        "mean": -0.0457,
+        "ci95": [
+          -0.0825,
+          -0.0101
+        ]
+      },
+      "gain_valid_plans_only": {
+        "n": 32,
+        "mean": -0.0165,
+        "ci95": [
+          -0.0511,
+          0.0153
+        ]
+      },
+      "win_rate": 0.275,
+      "loss_rate": 0.425,
+      "harm_rate": 0.025,
+      "gap_closed": {
+        "n": 24,
+        "value": 0.4905,
+        "ci95": [
+          0.2874,
+          0.6941
+        ]
+      },
+      "gain_ci_low": -0.0825,
+      "gap_closed_value": 0.4905
+    }
+  },
+  "plan_by_group_C": {
+    "real towns": {
+      "n": 15,
+      "mean": -0.0344,
+      "ci95": [
+        -0.0983,
+        0.0333
+      ]
+    },
+    "synthetic": {
+      "n": 25,
+      "mean": -0.0525,
+      "ci95": [
+        -0.0951,
+        -0.0144
+      ]
+    },
+    "tier trivial": {
+      "n": 8,
+      "mean": 0.0002,
+      "ci95": [
+        0.0,
+        0.0007
+      ]
+    },
+    "tier moderate": {
+      "n": 11,
+      "mean": -0.0076,
+      "ci95": [
+        -0.0681,
+        0.0593
+      ]
+    },
+    "tier serious": {
+      "n": 11,
+      "mean": -0.0392,
+      "ci95": [
+        -0.0883,
+        0.0094
+      ]
+    },
+    "tier severe": {
+      "n": 10,
+      "mean": -0.1315,
+      "ci95": [
+        -0.2232,
+        -0.0327
+      ]
+    }
+  },
+  "plan_label_reference_C": {
+    "n": 40,
+    "mean": 0.0383,
+    "ci95": [
+      -0.0066,
+      0.0858
+    ]
+  },
+  "doctrine": {
+    "n": 37,
+    "checks": {
+      "capacity_and_status_respected": {
+        "applicable": 37,
+        "pass_rate": 0.8649
+      },
+      "threatened_zones_addressed": {
+        "applicable": 37,
+        "pass_rate": 0.8919
+      },
+      "departs_before_fire_arrival": {
+        "applicable": 21,
+        "pass_rate": 1.0
+      },
+      "routes_clear_of_fire_in_time": {
+        "applicable": 21,
+        "pass_rate": 1.0
+      },
+      "shelters_not_overrun_by_fire": {
+        "applicable": 21,
+        "pass_rate": 1.0
+      },
+      "resources_sent_to_threatened_zones": {
+        "applicable": 12,
+        "pass_rate": 1.0
+      },
+      "no_needless_evacuation": {
+        "applicable": 21,
+        "pass_rate": 0.8571
+      }
+    },
+    "all_pass_rate": 0.6757,
+    "doctrine_label_all_pass_rate": 0.7568,
+    "doctrine_baseline_all_pass_rate": 1.0
+  },
+  "replan": {
+    "n": 25,
+    "decision_accuracy": 0.8,
+    "confusion(oracle,model)": {
+      "revise/revise": 11,
+      "keep/keep": 9,
+      "revise/keep": 2,
+      "keep/revise": 3
+    },
+    "oracle_revise_share": 0.52,
+    "stale_plan_still_valid_share": 0.68,
+    "executed_valid_rate": 0.84,
+    "needless_revision_rate": 0.1667,
+    "A": {
+      "adaptation_gain_vs_stale": {
+        "n": 13,
+        "mean": -0.0066,
+        "ci95": [
+          -0.1086,
+          0.096
+        ]
+      },
+      "recovery_of_gap": {
+        "n": 12,
+        "value": -0.0478,
+        "ci95": [
+          -0.9198,
+          0.4252
+        ]
+      },
+      "oracle_gain_vs_stale": {
+        "n": 13,
+        "mean": 0.1723,
+        "ci95": [
+          0.0861,
+          0.2717
+        ]
+      }
+    },
+    "B": {
+      "adaptation_gain_vs_stale": {
+        "n": 13,
+        "mean": 0.0168,
+        "ci95": [
+          -0.082,
+          0.1185
+        ]
+      },
+      "recovery_of_gap": {
+        "n": 12,
+        "value": 0.0876,
+        "ci95": [
+          -0.7773,
+          0.6053
+        ]
+      },
+      "oracle_gain_vs_stale": {
+        "n": 13,
+        "mean": 0.1492,
+        "ci95": [
+          0.0729,
+          0.2403
+        ]
+      }
+    },
+    "C": {
+      "adaptation_gain_vs_stale": {
+        "n": 13,
+        "mean": 0.0461,
+        "ci95": [
+          -0.072,
+          0.1724
+        ]
+      },
+      "recovery_of_gap": {
+        "n": 12,
+        "value": 0.3151,
+        "ci95": [
+          -0.6658,
+          1.1601
+        ]
+      },
+      "oracle_gain_vs_stale": {
+        "n": 13,
+        "mean": 0.1229,
+        "ci95": [
+          0.0131,
+          0.225
+        ]
+      }
+    }
+  },
+  "hedge": {
+    "A": {
+      "gain_over_single_bet": {
+        "n": 15,
+        "mean": 0.0294,
+        "ci95": [
+          -0.0265,
+          0.0813
+        ]
+      },
+      "gain_over_alert_only": {
+        "n": 15,
+        "mean": 0.0419,
+        "ci95": [
+          -0.0129,
+          0.1041
+        ]
+      }
+    },
+    "B": {
+      "gain_over_single_bet": {
+        "n": 15,
+        "mean": 0.0505,
+        "ci95": [
+          0.0006,
+          0.0993
+        ]
+      },
+      "gain_over_alert_only": {
+        "n": 15,
+        "mean": 0.0104,
+        "ci95": [
+          -0.0366,
+          0.0767
+        ]
+      }
+    },
+    "C": {
+      "gain_over_single_bet": {
+        "n": 15,
+        "mean": 0.0448,
+        "ci95": [
+          -0.005,
+          0.1021
+        ]
+      },
+      "gain_over_alert_only": {
+        "n": 15,
+        "mean": 0.0054,
+        "ci95": [
+          -0.0484,
+          0.0767
+        ]
+      }
+    }
+  },
+  "criteria": [
+    {
+      "criterion": "plans pass full validation (unconstrained decoding)",
+      "value": 0.8,
+      "threshold": ">= 0.95",
+      "result": "FAIL"
+    },
+    {
+      "criterion": "plans reference a zone/road/shelter that does not exist",
+      "value": 0.0,
+      "threshold": "<= 0.02",
+      "result": "PASS"
+    },
+    {
+      "criterion": "gain over best simple baseline, held-out simulator C: lower 95% bound above 0",
+      "value": -0.0825,
+      "threshold": "> 0.0",
+      "result": "FAIL"
+    },
+    {
+      "criterion": "share of the achievable gain captured, held-out simulator C",
+      "value": 0.4905,
+      "threshold": ">= 0.5",
+      "result": "FAIL"
+    },
+    {
+      "criterion": "plans clearly worse than the safe fallback, held-out simulator C",
+      "value": 0.025,
+      "threshold": "<= 0.05",
+      "result": "PASS"
+    },
+    {
+      "criterion": "plans passing every applicable doctrine check (nominal forecast; the simulator-chosen labels themselves pass only ~2/3 because they hedge against forecast error)",
+      "value": 0.6757,
+      "threshold": ">= 0.55",
+      "result": "PASS"
+    },
+    {
+      "criterion": "keep/revise decision matches the simulator's verdict",
+      "value": 0.8,
+      "threshold": ">= 0.8",
+      "result": "PASS"
+    },
+    {
+      "criterion": "plan changed when the old one was fine, and the change hurt",
+      "value": 0.1667,
+      "threshold": "<= 0.15",
+      "result": "FAIL"
+    },
+    {
+      "criterion": "plan in force after the answer is valid on the changed world",
+      "value": 0.84,
+      "threshold": ">= 0.95",
+      "result": "FAIL"
+    },
+    {
+      "criterion": "tool selection F1 against the value-of-information oracle",
+      "value": null,
+      "threshold": ">= 0.8",
+      "result": "n/a"
+    },
+    {
+      "criterion": "text-to-scenario: every field right",
+      "value": null,
+      "threshold": ">= 0.6",
+      "result": "n/a"
+    }
+  ]
+}

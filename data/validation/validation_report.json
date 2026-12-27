@@ -1,0 +1,112 @@
+{
+  "worlds_used": [
+    "grid_town",
+    "valley",
+    "wui_sprawl",
+    "real:paradise_us",
+    "real:lahaina_us",
+    "real:mati_gr",
+    "real:gatlinburg_us",
+    "real:pedrogao_pt",
+    "real:big_bear_us",
+    "real:mussoorie_in",
+    "real:shimla_in",
+    "real:kullu_in",
+    "real:almora_in",
+    "real:estes_park_us"
+  ],
+  "context_of_use": "Compare candidate response plans on a shared world and generate training labels. Not a predictor of real casualties.",
+  "verification": {
+    "runs_checked": 143,
+    "violations": {
+      "conservation": 0,
+      "determinism": 0,
+      "negative_values": 0,
+      "casualties_exceed_population": 0,
+      "faster_fire_helps": 0
+    },
+    "passed": true
+  },
+  "sensitivity": {
+    "scenarios": 18,
+    "inputs_ranked_by_mean_abs_score_change": [
+      {
+        "input": "spread_multiplier",
+        "mean_abs_score_change": 0.2839,
+        "mean_rank_agreement_tau": 0.837
+      },
+      {
+        "input": "wind_dir_offset_deg",
+        "mean_abs_score_change": 0.2737,
+        "mean_rank_agreement_tau": 0.798
+      },
+      {
+        "input": "wind_speed_factor",
+        "mean_abs_score_change": 0.1747,
+        "mean_rank_agreement_tau": 0.885
+      },
+      {
+        "input": "ignition_delay_min",
+        "mean_abs_score_change": 0.1417,
+        "mean_rank_agreement_tau": 0.794
+      },
+      {
+        "input": "p_casualty_stay",
+        "mean_abs_score_change": 0.0764,
+        "mean_rank_agreement_tau": 0.957
+      },
+      {
+        "input": "departure_spread_min",
+        "mean_abs_score_change": 0.035,
+        "mean_rank_agreement_tau": 0.883
+      },
+      {
+        "input": "alert_delay_min",
+        "mean_abs_score_change": 0.0195,
+        "mean_rank_agreement_tau": 0.935
+      },
+      {
+        "input": "compliance",
+        "mean_abs_score_change": 0.0169,
+        "mean_rank_agreement_tau": 1.0
+      },
+      {
+        "input": "p_casualty_road",
+        "mean_abs_score_change": 0.0104,
+        "mean_rank_agreement_tau": 0.991
+      },
+      {
+        "input": "background_traffic",
+        "mean_abs_score_change": 0.0058,
+        "mean_rank_agreement_tau": 1.0
+      },
+      {
+        "input": "free_speed_kmh",
+        "mean_abs_score_change": 0.0048,
+        "mean_rank_agreement_tau": 0.991
+      }
+    ],
+    "worst_rank_agreement": 0.7944444444444446
+  },
+  "structural_robustness": {
+    "scenarios": 36,
+    "mean_kendall_tau": {
+      "A_vs_B": 0.676,
+      "A_vs_C": 0.669,
+      "B_vs_C": 0.628
+    },
+    "min_kendall_tau": {
+      "A_vs_B": -1.0,
+      "A_vs_C": -1.0,
+      "B_vs_C": -1.0
+    },
+    "share_top1_agrees_A_vs_B": 0.75,
+    "share_top1_of_AB_ensemble_equals_top1_of_C": 0.722
+  },
+  "plausibility": {
+    "scenarios_with_fire_threat": 36,
+    "evacuating_beats_doing_nothing_on_casualties": 1.0,
+    "median_casualty_ratio_evacuate_over_nothing": 0.538,
+    "leave_now_at_least_as_good_as_staged": 0.833
+  }
+}

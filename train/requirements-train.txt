@@ -1,0 +1,16 @@
+# Training machine (2x 16 GB, Blackwell). Versions are intentionally NOT pinned: they were not
+# installed or tested on the build machine. After the first successful run, freeze them:
+#     pip freeze > train/requirements-lock.txt
+#
+# 1) PyTorch with a CUDA 12.8+ build (Blackwell / sm_120 needs it), e.g.:
+#     pip install torch --index-url https://download.pytorch.org/whl/cu128
+# 2) The rest:
+transformers
+peft
+trl
+accelerate
+datasets
+bitsandbytes
+# Optional, fast constrained generation / GRPO rollouts:
+# vllm
+# Pivot itself (from the repo root):  pip install -e .

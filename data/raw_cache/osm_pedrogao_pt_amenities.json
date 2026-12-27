@@ -1,0 +1,1038 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-26T05:13:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 25278373,
+  "lat": 39.9169584,
+  "lon": -8.1455640,
+  "tags": {
+    "capital": "7",
+    "name": "Pedrógão Grande",
+    "place": "town",
+    "population": "1046",
+    "population:date": "2021",
+    "source:population": "INE",
+    "start_date": "1206",
+    "wikidata": "Q1013094",
+    "wikipedia": "pt:Pedrógão Grande"
+  }
+},
+{
+  "type": "node",
+  "id": 2871208573,
+  "lat": 39.9370318,
+  "lon": -8.1849652,
+  "tags": {
+    "name": "Mosteiro",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 2887112267,
+  "lat": 39.9465073,
+  "lon": -8.2079282,
+  "tags": {
+    "name": "Salaborda Nova",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 2887112268,
+  "lat": 39.9460037,
+  "lon": -8.1978538,
+  "tags": {
+    "name": "Salaborda Velha",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4378932046,
+  "lat": 39.8947954,
+  "lon": -8.2157536,
+  "tags": {
+    "capital": "8",
+    "name": "Graça",
+    "place": "village",
+    "wikidata": "Q1263548",
+    "wikipedia": "pt:Graça (Pedrógão Grande)"
+  }
+},
+{
+  "type": "node",
+  "id": 4924791880,
+  "lat": 39.9129128,
+  "lon": -8.1923354,
+  "tags": {
+    "name": "Mó Pequena",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 4924791881,
+  "lat": 39.9102394,
+  "lon": -8.1795413,
+  "tags": {
+    "name": "Mó Grande",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6641309639,
+  "lat": 39.9418845,
+  "lon": -8.1485180,
+  "tags": {
+    "name": "Valongo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 6653728528,
+  "lat": 39.9487307,
+  "lon": -8.1438747,
+  "tags": {
+    "name": "Tojeira",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8306585125,
+  "lat": 39.8944301,
+  "lon": -8.1982422,
+  "tags": {
+    "name": "Lapa",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8306585153,
+  "lat": 39.8991998,
+  "lon": -8.1794852,
+  "tags": {
+    "name": "Romão",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8306585191,
+  "lat": 39.9055274,
+  "lon": -8.1977202,
+  "tags": {
+    "name": "Carreira",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8306585192,
+  "lat": 39.9056395,
+  "lon": -8.1945198,
+  "tags": {
+    "name": "Marroquil",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8306585286,
+  "lat": 39.9174050,
+  "lon": -8.2172401,
+  "tags": {
+    "name": "Outão",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8306585287,
+  "lat": 39.9186728,
+  "lon": -8.2048812,
+  "tags": {
+    "name": "Pinheiro do Bolim",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8306585289,
+  "lat": 39.9252277,
+  "lon": -8.2195177,
+  "tags": {
+    "name": "Adega",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8306585290,
+  "lat": 39.9255400,
+  "lon": -8.2069922,
+  "tags": {
+    "name": "Casal do Cume",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8448309064,
+  "lat": 39.8828716,
+  "lon": -8.2116577,
+  "tags": {
+    "name": "Casal da Francisca",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8448309066,
+  "lat": 39.8887723,
+  "lon": -8.2162023,
+  "tags": {
+    "name": "Casal dos Ferreiros",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8448309069,
+  "lat": 39.8924299,
+  "lon": -8.2191669,
+  "tags": {
+    "name": "Pereira",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8450960617,
+  "lat": 39.9200904,
+  "lon": -8.2207648,
+  "tags": {
+    "name": "Cumeada",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8451063717,
+  "lat": 39.9214482,
+  "lon": -8.2159722,
+  "tags": {
+    "name": "Casal da Valada",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8451158709,
+  "lat": 39.9026302,
+  "lon": -8.2203459,
+  "tags": {
+    "name": "Altardo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8451158710,
+  "lat": 39.9127391,
+  "lon": -8.2177418,
+  "tags": {
+    "name": "Brogueira",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8451158711,
+  "lat": 39.9094365,
+  "lon": -8.2140533,
+  "tags": {
+    "name": "Tojeira",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8451158712,
+  "lat": 39.9075753,
+  "lon": -8.2127630,
+  "tags": {
+    "name": "Criveiro",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8451173434,
+  "lat": 39.8959165,
+  "lon": -8.2082541,
+  "tags": {
+    "name": "Casal da Graça",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8451173435,
+  "lat": 39.8987555,
+  "lon": -8.2095357,
+  "tags": {
+    "name": "Casal da Marinha",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8451173436,
+  "lat": 39.8964926,
+  "lon": -8.2035396,
+  "tags": {
+    "name": "Marinha",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8451173437,
+  "lat": 39.8913264,
+  "lon": -8.2018399,
+  "tags": {
+    "name": "Cotalaio",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8464170582,
+  "lat": 39.8988851,
+  "lon": -8.1750596,
+  "tags": {
+    "name": "Agria",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8464170583,
+  "lat": 39.9297737,
+  "lon": -8.1830184,
+  "tags": {
+    "name": "Alagoas",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8464170584,
+  "lat": 39.9199204,
+  "lon": -8.2005875,
+  "tags": {
+    "name": "Aldeia das Freiras",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8464267006,
+  "lat": 39.9434691,
+  "lon": -8.2092782,
+  "tags": {
+    "name": "Almas da Cruz",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8464267007,
+  "lat": 39.9263374,
+  "lon": -8.1846507,
+  "tags": {
+    "name": "Alto da Graciola",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8477444242,
+  "lat": 39.9500509,
+  "lon": -8.1998929,
+  "tags": {
+    "name": "Bajancas",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8477444243,
+  "lat": 39.9203332,
+  "lon": -8.1536830,
+  "tags": {
+    "name": "Balvão",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8477465938,
+  "lat": 39.9099734,
+  "lon": -8.2169777,
+  "tags": {
+    "name": "Barrocão",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8477470734,
+  "lat": 39.9423989,
+  "lon": -8.1867710,
+  "tags": {
+    "name": "Boiça",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8483696779,
+  "lat": 39.9394416,
+  "lon": -8.2079150,
+  "tags": {
+    "name": "Campelos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8483696780,
+  "lat": 39.9377700,
+  "lon": -8.2205230,
+  "tags": {
+    "name": "Casal de Além",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8483696781,
+  "lat": 39.9394876,
+  "lon": -8.2156521,
+  "tags": {
+    "name": "Vale da Nogueira",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8483696782,
+  "lat": 39.9324922,
+  "lon": -8.1662050,
+  "tags": {
+    "name": "Troviscais Fundeiros",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8508743527,
+  "lat": 39.9304757,
+  "lon": -8.2232702,
+  "tags": {
+    "name": "Pé da Lomba",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8508743539,
+  "lat": 39.9258085,
+  "lon": -8.2112671,
+  "tags": {
+    "name": "Souto de Cima",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8508743540,
+  "lat": 39.9294301,
+  "lon": -8.2090043,
+  "tags": {
+    "name": "Vale das Silvas",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8508743551,
+  "lat": 39.9300289,
+  "lon": -8.1952661,
+  "tags": {
+    "name": "Rabigordo",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8508755422,
+  "lat": 39.9330467,
+  "lon": -8.2018529,
+  "tags": {
+    "name": "Lomba do Seixo",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8508755424,
+  "lat": 39.9300940,
+  "lon": -8.1742673,
+  "tags": {
+    "name": "Vale Dianteiro",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8508755425,
+  "lat": 39.9397395,
+  "lon": -8.1666982,
+  "tags": {
+    "name": "Troviscais Cimeiros",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8508755510,
+  "lat": 39.9344270,
+  "lon": -8.1614741,
+  "tags": {
+    "name": "Ferreirinhos",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8508755512,
+  "lat": 39.9388899,
+  "lon": -8.1548039,
+  "tags": {
+    "name": "Lameira",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8508755515,
+  "lat": 39.9489097,
+  "lon": -8.1730599,
+  "tags": {
+    "name": "Pai Souso",
+    "place": "hamlet",
+    "postal_code": "3270-079",
+    "website": "https://www.jf-pedrogaogrande.pt/a-freguesia/aldeias-da-freguesia/pai-souso/"
+  }
+},
+{
+  "type": "node",
+  "id": 8508755516,
+  "lat": 39.9513584,
+  "lon": -8.1756665,
+  "tags": {
+    "name": "Souto",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8508755546,
+  "lat": 39.9485836,
+  "lon": -8.1880289,
+  "tags": {
+    "name": "Lapão",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8508755547,
+  "lat": 39.9497635,
+  "lon": -8.1860343,
+  "tags": {
+    "name": "Espigão da Pena",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8522793497,
+  "lat": 39.9106766,
+  "lon": -8.1434882,
+  "tags": {
+    "name": "Cotovia",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8522850619,
+  "lat": 39.9028163,
+  "lon": -8.1831963,
+  "tags": {
+    "name": "Torneira",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8522856546,
+  "lat": 39.9029409,
+  "lon": -8.1749354,
+  "tags": {
+    "name": "Terra das Almas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8522856617,
+  "lat": 39.9120906,
+  "lon": -8.2031946,
+  "tags": {
+    "name": "Lameira Fundeira",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8522856618,
+  "lat": 39.8963522,
+  "lon": -8.1627843,
+  "tags": {
+    "name": "Sobreiro",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8522856650,
+  "lat": 39.8972356,
+  "lon": -8.1564002,
+  "tags": {
+    "name": "Mingacho",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8522879120,
+  "lat": 39.9215755,
+  "lon": -8.2104204,
+  "tags": {
+    "name": "Ramalho",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8522879121,
+  "lat": 39.9156333,
+  "lon": -8.2042769,
+  "tags": {
+    "name": "Lameira Cimeira",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8522879122,
+  "lat": 39.9119496,
+  "lon": -8.1858608,
+  "tags": {
+    "name": "Casalinho",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8534811895,
+  "lat": 39.8879743,
+  "lon": -8.1651817,
+  "tags": {
+    "name": "Gavião",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8534811896,
+  "lat": 39.8895169,
+  "lon": -8.1586865,
+  "tags": {
+    "name": "Hortas do Vale",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8534811897,
+  "lat": 39.8858815,
+  "lon": -8.1564933,
+  "tags": {
+    "name": "Reguenga",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8534811898,
+  "lat": 39.8955070,
+  "lon": -8.1445898,
+  "tags": {
+    "name": "Vale Crespo",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8534811899,
+  "lat": 39.9002396,
+  "lon": -8.1580984,
+  "tags": {
+    "name": "Vale Manhão",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8534811900,
+  "lat": 39.8986648,
+  "lon": -8.1471886,
+  "tags": {
+    "name": "Pena",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8534811901,
+  "lat": 39.9029009,
+  "lon": -8.1464181,
+  "tags": {
+    "name": "Costas do Cabril",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8534811902,
+  "lat": 39.9069276,
+  "lon": -8.1515255,
+  "tags": {
+    "name": "Lameiras",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8534811905,
+  "lat": 39.9214671,
+  "lon": -8.1779619,
+  "tags": {
+    "name": "Mingaleiro",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8534811907,
+  "lat": 39.9150310,
+  "lon": -8.1842057,
+  "tags": {
+    "name": "Cavada",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8534811908,
+  "lat": 39.9173426,
+  "lon": -8.1891403,
+  "tags": {
+    "name": "Vale Longo",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8534811909,
+  "lat": 39.9233780,
+  "lon": -8.2027642,
+  "tags": {
+    "name": "Lameirão",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8534811913,
+  "lat": 39.9457625,
+  "lon": -8.1476466,
+  "tags": {
+    "name": "Revolta",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8547898542,
+  "lat": 39.9157318,
+  "lon": -8.2108176,
+  "tags": {
+    "name": "Pinheiro da Piedade",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8552060778,
+  "lat": 39.9264788,
+  "lon": -8.1464785,
+  "tags": {
+    "name": "Vale da Manta",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8552060779,
+  "lat": 39.9285578,
+  "lon": -8.1545252,
+  "tags": {
+    "alt_name": "Fontaínhas",
+    "name": "Fontainhas",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8552073689,
+  "lat": 39.9384884,
+  "lon": -8.1453598,
+  "tags": {
+    "name": "Senhor dos Aflitos",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8584201743,
+  "lat": 39.9187641,
+  "lon": -8.1502883,
+  "tags": {
+    "leisure": "sports_centre",
+    "sport": "climbing"
+  }
+},
+{
+  "type": "node",
+  "id": 8593769414,
+  "lat": 39.9087194,
+  "lon": -8.1692024,
+  "tags": {
+    "name": "São Vicente dos Pinheirais",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 12077215695,
+  "lat": 39.9224968,
+  "lon": -8.1880576,
+  "tags": {
+    "addr:city": "Pedrógão Grande",
+    "addr:housenumber": "96",
+    "addr:postcode": "3270-351",
+    "addr:street": "Rua do Gravito",
+    "amenity": "community_centre",
+    "description": "Associação Gravito\nCentro de Desenvolvimento Pessoal e de Preservação do Patrimonio Natural",
+    "name": "Gravito",
+    "website": "https://gravito.co.uk/"
+  }
+},
+{
+  "type": "way",
+  "id": 515091218,
+  "center": {
+    "lat": 39.9146530,
+    "lon": -8.1493907
+  },
+  "tags": {
+    "addr:postcode": "3270-116",
+    "addr:street": "Rua Doutor Júlio Baeta Barroso",
+    "amenity": "fire_station",
+    "building": "fire_station",
+    "contact:email": "direcao@bvpedrogaogrande.com \"Direção\";comandopedrogao@gmail.com \"Comando\";secretaria@bvpedrogaogrande.com \"Secretaria\"",
+    "contact:facebook": "bvpedrogaogrande",
+    "contact:fax": "+351 236 488 137",
+    "contact:phone": "+351 236 486 122;+351 236 486 225",
+    "name": "Bombeiros Voluntários de Pedrógão Grande",
+    "official_name": "Associação Humanitária dos Bombeiros Voluntários de Pedrógão Grande",
+    "website": "https://bvpedrogaogrande.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 604766927,
+  "center": {
+    "lat": 39.9179417,
+    "lon": -8.1454139
+  },
+  "tags": {
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "Câmara Municipal de Pedrógão Grande",
+    "wikidata": "Q73496095"
+  }
+},
+{
+  "type": "way",
+  "id": 922977854,
+  "center": {
+    "lat": 39.8966376,
+    "lon": -8.2174952
+  },
+  "tags": {
+    "addr:city": "Graça",
+    "addr:postcode": "3270-022",
+    "addr:street": "Rua da Escola",
+    "amenity": "school",
+    "contact:email": "eb1.graca@escolas.min-edu.pt",
+    "contact:phone": "+351 236550358",
+    "grades": "6-9",
+    "name": "Escola Básica de Graça",
+    "operator": "Agrupamento de Escolas de Pedrógão Grande",
+    "operator:ref": "160659",
+    "operator:type": "public",
+    "ref": "226154",
+    "ref:qzp": "QZP.30"
+  }
+},
+{
+  "type": "way",
+  "id": 924939372,
+  "center": {
+    "lat": 39.9193240,
+    "lon": -8.1494968
+  },
+  "tags": {
+    "building": "yes",
+    "fee": "yes",
+    "leisure": "sports_centre",
+    "name": "Piscina Municipal de Pedrogão Grande",
+    "opening_hours": "Mo-Fr 10:00-13:00,16:00-21:00; Sa 10:00-13:00,16:00-18:00",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 924939374,
+  "center": {
+    "lat": 39.9188790,
+    "lon": -8.1506626
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Parque Radical",
+    "sport": "skating;climbing;cycling"
+  }
+},
+{
+  "type": "way",
+  "id": 1274251898,
+  "center": {
+    "lat": 39.9201121,
+    "lon": -8.1512288
+  },
+  "tags": {
+    "addr:city": "Pedrógão Grande",
+    "addr:housenumber": "10",
+    "addr:postcode": "3270-182",
+    "addr:street": "Avenida Manuel Jacinto Nunes",
+    "amenity": "school",
+    "contact:email": "direcao@agpedrogao.edu.gov.pt;servicos@agpedrogao.edu.gov.pt",
+    "contact:fax": "+351 236486113",
+    "contact:phone": "+351 236486267",
+    "contact:website": "http://www.agpedrogao.pt/",
+    "grades": "10-14",
+    "name": "Escola Básica Miguel Leitão de Andrada",
+    "operator": "Agrupamento de Escolas de Pedrógão Grande",
+    "operator:ref": "160659",
+    "operator:type": "public",
+    "ref": "345933",
+    "ref:qzp": "QZP.30"
+  }
+},
+{
+  "type": "way",
+  "id": 1274251899,
+  "center": {
+    "lat": 39.9199262,
+    "lon": -8.1503957
+  },
+  "tags": {
+    "addr:city": "Pedrógão Grande",
+    "addr:place": "Zona Industrial de Pedrógão Grande",
+    "addr:postcode": "3270-162",
+    "amenity": "school",
+    "contact:phone": "+351 236486267",
+    "grades": "3-9",
+    "name": "Escola Básica de Pedrógão Grande",
+    "operator": "Agrupamento de Escolas de Pedrógão Grande",
+    "operator:ref": "160659",
+    "operator:type": "public",
+    "ref": "295759",
+    "ref:qzp": "QZP.30"
+  }
+},
+{
+  "type": "way",
+  "id": 1290802374,
+  "center": {
+    "lat": 39.9206180,
+    "lon": -8.1497178
+  },
+  "tags": {
+    "addr:city": "Pedrógão Grande",
+    "addr:postcode": "3270-162",
+    "addr:street": "Avenida 25 de Abril",
+    "amenity": "school",
+    "contact:email": "esc.tpzonapinhal@escolas.min-edu.pt",
+    "contact:fax": "+351 236486334",
+    "contact:phone": "+351 236480100;+351 236480101",
+    "grades": "15-17",
+    "name": "Escola Tecnológica e Profissional da Zona do Pinhal (Sede)",
+    "operator:type": "private",
+    "ref": "802880",
+    "ref:qzp": "QZP.30"
+  }
+}
+
+  ]
+}

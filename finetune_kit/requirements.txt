@@ -1,0 +1,20 @@
+# Python 3.10 - 3.12.   Install PyTorch FIRST with a CUDA 12.8+ build (needed for RTX 50-series / Blackwell):
+#
+#     pip install torch --index-url https://download.pytorch.org/whl/cu128
+#
+# then:  pip install -r requirements.txt
+#
+# Versions are deliberately NOT pinned to exact numbers: pip will pick a mutually compatible set of the
+# newest releases (new GPUs need new bitsandbytes / torch builds). After your first successful run, freeze them:
+#     pip freeze > requirements-lock.txt
+
+transformers>=4.51      # Qwen3 support; newer is fine
+peft>=0.14              # LoRA
+accelerate>=1.0
+bitsandbytes>=0.45      # 4-bit quantisation (QLoRA). Use the NEWEST release on RTX 50-series.
+safetensors
+numpy
+
+# Only for the optional DPO stage (train_dpo.py):
+trl>=0.15
+datasets
