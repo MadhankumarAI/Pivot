@@ -33,6 +33,47 @@ observe  →  propose  →  verify  →  simulate  →  adapt  →  a human deci
 
 ---
 
+## See it
+
+<p align="center">
+  <img src="assets/screenshots/landing.png" width="100%" alt="Landing page — the page is the simulation, a fire front advances as you scroll" />
+</p>
+
+<table>
+<tr>
+<td width="50%">
+<img src="assets/screenshots/simulation.png" width="100%" alt="Simulation page — live fire and evacuation on a real town" />
+<p align="center"><sub><b>Simulation</b> — a real town (Estes Park), fire front, planned routes, shelters filling, replayed minute by minute.</sub></p>
+</td>
+<td width="50%">
+<img src="assets/screenshots/plan-draft.png" width="100%" alt="The model drafting a plan as strict JSON" />
+<p align="center"><sub><b>Propose</b> — the fine-tuned model writes the plan as strict JSON: rationale first, closed action vocabulary, zero invented ids.</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<img src="assets/screenshots/validator.png" width="100%" alt="Validator page — deterministic checks and a try-your-own-plan editor" />
+<p align="center"><sub><b>Validator</b> — plain code rejects anything that can't run, and lets you edit a plan live to see it get rejected.</sub></p>
+</td>
+<td width="50%">
+<img src="assets/screenshots/incoming.png" width="100%" alt="Incoming data page — free-text field reports turned into structured, gated claims" />
+<p align="center"><sub><b>Incoming</b> — messy field reports become structured claims, gated on confidence, held as competing hypotheses.</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<img src="assets/screenshots/overview.png" width="100%" alt="Overview page — measured results against pre-set bars" />
+<p align="center"><sub><b>Overview</b> — every headline number, against a bar fixed before results were seen.</sub></p>
+</td>
+<td width="50%">
+<img src="assets/screenshots/data-and-model.png" width="100%" alt="Data & Model page — how the dataset and the model were built" />
+<p align="center"><sub><b>Data & Model</b> — how the dataset was built, and why the numbers can be trusted.</sub></p>
+</td>
+</tr>
+</table>
+
+---
+
 ## How it works
 
 ```
